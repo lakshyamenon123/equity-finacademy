@@ -122,6 +122,11 @@ export default function OnlineForexCourseUaePage() {
               <li>Nobody guarantees profit. More than 2,000 students trained means people taught, through YouTube and live mentorship. It does not mean 2,000 profitable traders.</li>
             </ul>
             <p>
+              If you are choosing between a playlist, a live seat, and a private hour, read{" "}
+              <Link href="/blog-forex-mentorship-vs-self-study-dubai">forex mentorship, self-study, and online courses in Dubai</Link> before you pay. Expats who are mixing a visa, a bank, and a trading account should read{" "}
+              <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link> first. That page is not legal or tax advice.
+            </p>
+            <p>
               If the page will not show a curriculum, start with ours: <Link href="/courses">two tracks, topic by topic</Link>.
               Fees for the live course are quoted when you enquire. <Link href="/pricing">See what is included</Link> before you call.
             </p>

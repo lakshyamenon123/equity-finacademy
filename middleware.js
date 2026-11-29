@@ -94,6 +94,11 @@ const LEGACY = {
   "/blog-market-structure.html": "/blog-market-structure",
   "/blog-risk-management.html": "/blog-risk-management",
   "/blog-smart-money-concepts.html": "/blog-smart-money-concepts",
+  // Old static-site assets and crawler paths that 404. One hop to a live URL.
+  "/css/style.css": "/",
+  "/js/main.js": "/",
+  "/feed": "/blog",
+  "/sitemap": "/sitemap.xml",
 };
 
 // Live paths, including public files. A different case, a .html copy, or a
@@ -128,9 +133,11 @@ const PAGES = new Set([
   "/blog-executive-forex-study-schedule-dubai",
   "/blog-forex-education-senior-executives-dubai",
   "/blog-forex-education-uae",
+  "/blog-forex-expats-uae-residency-banking",
   "/blog-forex-leverage-margin-mt5-uae",
   "/blog-forex-market-hours-dubai",
   "/blog-forex-mentorship-difc-professionals",
+  "/blog-forex-mentorship-vs-self-study-dubai",
   "/blog-forex-performance-review-dubai",
   "/blog-forex-portfolio-diversification-uae",
   "/blog-forex-risk-framework-business-owners-dubai",

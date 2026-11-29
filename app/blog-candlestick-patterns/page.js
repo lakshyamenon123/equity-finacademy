@@ -137,6 +137,44 @@ export default function BlogCandlestickPatternsPage() {
                 <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. The tracks are on <Link href="/courses">forex trading courses</Link>. Send the symbol and the timeframe through <Link href="/contact">contact</Link>. More notes are on the <Link href="/blog">blog</Link>. The 5.0 Google listing is explained on the <Link href="/success-stories">reviews page</Link>. It is not a claim about a candle pattern.
               </p>
 
+              <h2>One candle after a Dubai workday</h2>
+              <p>
+                A named pattern is a poor use of a tired evening. The drill that fits a Sunday-to-Thursday job is
+                smaller. When the platform is already closed, open the one-hour chart of one symbol you already follow.
+                Select the last closed candle. Write the open, the high, the low, and the close. Write whether the
+                close is above or below the open, and which wick is longer. Stop. If you still have ten minutes, say
+                where that candle sits: after a push, in the middle of a range, or at a level you marked on a clearer
+                day. That second sentence is context. It is not a trade.
+              </p>
+              <p>
+                Do this in Gulf Standard Time and note the broker clock beside it, because they are often not the same
+                hour. A candle you call &quot;the London close&quot; without converting the stamp is a story. The
+                conversion sits on the <Link href="/blog-forex-market-hours-dubai">Dubai market-hours page</Link>.
+                Which button you pressed is part of the note, and the reason is on{" "}
+                <Link href="/blog-forex-chart-timeframes-dubai">which timeframe to open before a class</Link>.
+              </p>
+              <p>
+                File the four prices in the same place every night. A camera roll of unmarked screenshots will not
+                survive a week in DIFC, Business Bay, or on a site. The container is{" "}
+                <Link href="/blog-trading-journal-system-dubai">a trading journal system a short evening can finish</Link>.
+                If the evening disappeared, write &quot;missing&quot; the next time you are honest. Do not invent a
+                hammer three days later because the move looked obvious after the fact.
+              </p>
+              <p>
+                Expats who are still mixing a salary account with a practice chart should pause the pattern list and
+                read <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link>. A candle
+                drill does not answer a bank. People choosing between videos and a live seat should read{" "}
+                <Link href="/blog-forex-mentorship-vs-self-study-dubai">mentorship, self-study, and online courses in Dubai</Link>.
+                The free recordings can show you the platform. They cannot check the four prices you wrote. A{" "}
+                <Link href="/free-demo">free demo class</Link> can, if you bring the scrap of paper.
+              </p>
+              <p>
+                When the four prices are easy, the next reading is structure, not a longer list of pattern names.
+                Support and resistance, once you can point at a level the candle actually rejected, is{" "}
+                <Link href="/blog-support-and-resistance-forex">the support and resistance note</Link>. The tracks
+                that teach this in order are on <Link href="/courses">forex courses</Link>.
+              </p>
+
               <h2>Next step</h2>
               <p>
                 Once candlestick reading feels comfortable, the natural next topic is market structure —

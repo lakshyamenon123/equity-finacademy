@@ -64,6 +64,10 @@ const nextConfig = {
       ["/blog-smart-money-concepts.html", `${CANONICAL_ORIGIN}/blog-smart-money-concepts`],
       ["/sitemap.xml/", `${CANONICAL_ORIGIN}/sitemap.xml`],
       ["/robots.txt/", `${CANONICAL_ORIGIN}/robots.txt`],
+      ["/css/style.css", `${CANONICAL_ORIGIN}/`],
+      ["/js/main.js", `${CANONICAL_ORIGIN}/`],
+      ["/feed", `${CANONICAL_ORIGIN}/blog`],
+      ["/sitemap", `${CANONICAL_ORIGIN}/sitemap.xml`],
     ];
     return pairs.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },
@@ -73,6 +77,13 @@ const nextConfig = {
       {
         source: "/why-choose-us",
         headers: [{ key: "Link", value: `<${WHY_CHOOSE_US}>; rel="canonical"` }],
+      },
+      // Printable sheet of the trading plan. Thin on its own, and the HTML
+      // already sends noindex. The header keeps a crawler from treating the
+      // sheet as a separate article. It is not in the sitemap.
+      {
+        source: "/free-trading-plan/print",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
       },
       // /contact?course= and any other query string are the same document.
       // The header does not depend on the query, so the canonical stays the

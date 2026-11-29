@@ -163,6 +163,24 @@ export default function SupportResistancePost() {
                 mentorship. The Equity Global channel has 200+ YouTube reviews and comments. Open the reviews on
                 Google rather than treating this paragraph as one of them.
               </p>
+              <h2>A zone is a place, not a reason to deposit</h2>
+              <p>
+                Support and resistance are marks on a chart. They are not a reason to move salary, rent, or company
+                cash onto a platform. If the urge to fund an account arrived in the same hour as a clean level, wait.
+                Expats who are still sorting a bank transfer from a learning balance should read{" "}
+                <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link> before the
+                next deposit. That note is not legal advice and it is not tax advice. The level can stay on the chart
+                while the money question is unanswered.
+              </p>
+              <p>
+                If you have been drawing zones from videos and nobody has said whether the zone is wide enough, the
+                format is the gap. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live course</Link>{" "}
+                separates a recording from a seat where someone can see the line. Bring one symbol and one timeframe
+                to a <Link href="/free-demo">free demo class</Link>. Leave the rest of the watchlist at home. The
+                order of topics, from a candle to a level to a risk line, is on <Link href="/courses">forex courses</Link>.
+                What the ticket must contain once a level is a stop, not a decoration, is{" "}
+                <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>.
+              </p>
               <p>
                 Ask about the next group cohort or a private lesson on the <Link href="/contact">contact page</Link>,
                 or call <a href="tel:+971559047030">+971 55 904 7030</a>.

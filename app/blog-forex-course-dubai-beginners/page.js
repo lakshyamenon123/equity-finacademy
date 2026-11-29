@@ -147,6 +147,37 @@ export default function BeginnersCoursePost() {
                 of the subject, not as a disclaimer under a setup.
               </p>
 
+              <h2>Self-study, a live seat, or a mentor, before you enrol</h2>
+              <p>
+                A beginner in Dubai usually arrives with a playlist and a question about which course to buy. Those
+                are different decisions. Self-study can teach you the words on this page: a pair, a candle, a swing,
+                a stop. It cannot see whether you marked them. A live class, in the room or online on Gulf Standard
+                Time, keeps the sequence with other people and a date. A private hour is for a chart you can already
+                point at, or for a person who will not speak in a group. The comparison, without a slogan, is{" "}
+                <Link href="/blog-forex-mentorship-vs-self-study-dubai">forex mentorship, self-study, and online courses in Dubai</Link>.
+              </p>
+              <p>
+                If you are an expat, do the admin split before the format split. A visa question, a bank transfer, and
+                a learning account are not one enrolment form. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link>{" "}
+                keeps them apart. It is not legal advice and it is not tax advice. What to ask about the broker,
+                after the bank has answered in writing, is <Link href="/blog-forex-broker-due-diligence-uae">the broker checklist</Link>.
+                The install itself is <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link>.
+              </p>
+              <p>
+                Use the free lessons below as the self-study half. Bring one closed candle, with four prices written
+                by hand, if you book a <Link href="/free-demo">free demo class</Link>. The hour can tell you the wick
+                you called long is not the long one. A video will not. How a busy week holds that demo, as a weekend
+                review or a weekday evening, is <Link href="/blog-executive-forex-study-schedule-dubai">the executive study schedule</Link>.
+                What the first private sitting contains, if you skip the group, is{" "}
+                <Link href="/blog-first-private-forex-lesson-dubai">your first private lesson in Dubai</Link>.
+              </p>
+              <p>
+                Courses start from AED 1,500. Ask for the fee in AED for the track and the format you named. The
+                inclusions are on <Link href="/pricing">pricing</Link>. The course fee and any money at a broker are
+                separate payments. Forex trading can lose the money in the trading account. A beginner cohort does
+                not remove that loss. It decides the order in which you meet the subject.
+              </p>
+
               <h2>After the cohort</h2>
               <p>
                 You leave with a way to read structure and a way to size risk. You do not leave with a finished trading

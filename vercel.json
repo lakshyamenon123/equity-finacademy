@@ -134,12 +134,56 @@
       "source": "/robots.txt/",
       "destination": "https://www.equityfinacademy.com/robots.txt",
       "statusCode": 301
+    },
+    {
+      "source": "/css/style.css",
+      "destination": "https://www.equityfinacademy.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/css/style.css/",
+      "destination": "https://www.equityfinacademy.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/js/main.js",
+      "destination": "https://www.equityfinacademy.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/js/main.js/",
+      "destination": "https://www.equityfinacademy.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed",
+      "destination": "https://www.equityfinacademy.com/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed/",
+      "destination": "https://www.equityfinacademy.com/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap",
+      "destination": "https://www.equityfinacademy.com/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap/",
+      "destination": "https://www.equityfinacademy.com/sitemap.xml",
+      "statusCode": 301
     }
   ],
   "headers": [
     {
       "source": "/contact",
       "headers": [{ "key": "Link", "value": "<https://www.equityfinacademy.com/contact>; rel=\"canonical\"" }]
+    },
+    {
+      "source": "/free-trading-plan/print",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
     },
     {
       "source": "/favicon.ico",

@@ -122,14 +122,51 @@ export default function ChooseAcademyPost() {
                 skips that sentence is selling you something else.
               </p>
 
-              <h2>6. The fee is explainable, even if it is not printed</h2>
+              <h2>6. The fee is explainable</h2>
               <p>
-                We do not publish a price, because it moves with the cohort. That is only acceptable if you can see what
-                the fee buys. <Link href="/pricing">Pricing</Link> lists the inclusions: live instruction in Dubai,
-                the syllabus, practical sessions on Star Trader, and — on the advanced track only — lifetime WhatsApp
-                access for questions. Broker-account funding is separate. Ask the current number when you{" "}
-                <Link href="/contact">enquire</Link>. A school that will not say what is included, or that takes payment
-                only as a “deposit” inside a trading account, has failed the check.
+                Courses start from AED 1,500. The fee for a particular seat is quoted in AED when you enquire, because
+                the track and the format change the number. You should still be able to see what the fee buys.{" "}
+                <Link href="/pricing">Pricing</Link> lists the inclusions: live instruction in Dubai, the syllabus,
+                practical sessions on StarTrader, and lifetime WhatsApp access for questions on the advanced track after
+                the course. Broker-account funding is separate. Ask the current number when you{" "}
+                <Link href="/contact">enquire</Link>. A school that will not say what is included, or that takes the
+                teaching fee as a deposit inside a trading account, has failed the check.
+              </p>
+
+              <h2>Where an expat, and a self-taught reader, should go next</h2>
+              <p>
+                Two searches reach this checklist and then stall. The first is an expat who has a visa question, a bank
+                question, and a chart question in the same sentence. Split them before you compare schools. Residency
+                belongs with a qualified adviser. A transfer belongs with your own bank, in writing. A learning
+                account is a balance you might lose at a broker you open yourself. That separation is written in{" "}
+                <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link>. It is
+                education. It is not legal advice and it is not tax advice. The folder for broker statements, kept
+                apart from a journal, is{" "}
+                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits</Link>.
+              </p>
+              <p>
+                The second search is a person who has already watched hours of video and cannot tell a playlist from a
+                live seat from a private hour. Give each path one job. A recording can define a word. A live class on
+                Gulf Standard Time can keep a sequence. A mentor can look at the chart you brought. The comparison is{" "}
+                <Link href="/blog-forex-mentorship-vs-self-study-dubai">mentorship, self-study, and online courses in Dubai</Link>.
+                What to watch once you are in a demo, rather than on a sales page, is{" "}
+                <Link href="/blog-evaluate-forex-mentor-teaching-uae">how to evaluate a mentor&apos;s teaching process</Link>.
+              </p>
+              <p>
+                Bring one artefact either way. A self-taught reader can bring four prices from one closed candle, or a
+                journal row with a missing line marked as missing. The file for that row is{" "}
+                <Link href="/blog-trading-journal-system-dubai">a trading journal system for a short evening</Link>.
+                A business owner should also bring the dirham line that a tight company week is not allowed to rewrite,
+                from <Link href="/blog-forex-risk-framework-business-owners-dubai">the risk framework for business owners</Link>.
+                An executive who has not yet found the hour should read{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a Dubai work week can hold the study</Link>{" "}
+                before promising a seat they will skip.
+              </p>
+              <p>
+                None of those notes replaces the six checks above. They stop the comparison from being a mood. You
+                still want a named teacher, a syllabus you can read, a broker you can look up, reviews you open
+                yourself, and a fee you can explain. Then you book a <Link href="/free-demo">free demo class</Link>{" "}
+                or you do not.
               </p>
 
               <h2>What we will not claim while you compare us</h2>
