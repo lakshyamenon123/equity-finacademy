@@ -158,6 +158,37 @@ export default function BlogCommonMistakesPage() {
                 <Link href="/blog-smart-money-concepts">smart money concepts</Link>. A 5.0 Google rating from 30+ reviews describes the academy. It does not mean these seven mistakes stop happening on their own. How to read the listing is on the <Link href="/success-stories">reviews page</Link>.
               </p>
 
+              <h2>A salary account is not a seventh mistake you can ignore</h2>
+              <p>
+                The seven mistakes above happen on a ticket. A mistake that happens before the ticket is funding the
+                ticket from money that was already promised. Rent, school fees, a remittance, payroll. An expat salary
+                in the UAE often lands in one bank account that already has those claims on it. Moving that money to
+                a broker because a candle looked clear is not confidence. It is a mix-up of two objects.
+              </p>
+              <p>
+                Write three figures before the next deposit. Money already promised stays in the bank. Savings you
+                would not put to work this quarter stay in the bank. A third amount, which you can lose without
+                changing the first two, is the learning balance. If the third line is blank, stay on a demo. The
+                longer note for people who have just arrived, or who have lived here for years and still mix the visa,
+                the bank, and the chart, is <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link>.
+                That page is not legal advice and it is not tax advice. The statements you would later hand an adviser
+                belong in <Link href="/blog-forex-tax-record-keeping-uae">a separate record-keeping folder</Link>.
+              </p>
+              <p>
+                Owners who can move company cash with the same login should read{" "}
+                <Link href="/blog-forex-risk-framework-business-owners-dubai">the risk framework for a business in Dubai</Link>{" "}
+                before they treat a quiet month as permission to increase size. The weekly look at whether the size
+                matched the stop is <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link>.
+                It reads the rows you wrote. It does not repair a deposit that should not have left the bank.
+              </p>
+              <p>
+                If the videos are where these mistakes keep restarting, the format is the problem, not the next
+                playlist. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live course</Link>{" "}
+                gives each path one job. A <Link href="/free-demo">free demo</Link> is the hour where you can show one
+                of the seven, with the dirham figure written down, and ask for it to be redone properly. The topic
+                order is on <Link href="/courses">the courses page</Link>.
+              </p>
+
               <h2>The pattern behind all seven</h2>
               <p>
                 Every mistake on this list comes back to the same root cause: skipping structure and risk management

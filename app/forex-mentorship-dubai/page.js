@@ -139,7 +139,7 @@ export default function ForexMentorshipDubaiPage() {
 
             <h2>Who should ask for a coach, and who should start in the group</h2>
             <p>
-              Ask for a private mentoring hour if you already take trades and you want them reviewed, or if you know you will stay quiet in a group. Ask for the group if you are new and you want candles, structure, and the rest of the first track in order. Plenty of students do the group first and book a private hour later, once they have a journal worth looking at. That sequence is allowed. You do not have to pretend you are advanced to get a coach&apos;s attention. What to write on the plan itself is in{" "}
+              If you are still deciding between learning alone, a live course, and a private hour, read <Link href="/blog-forex-mentorship-vs-self-study-dubai">mentorship, self-study, and online courses in Dubai</Link> before you book the longer seat. Ask for a private mentoring hour if you already take trades and you want them reviewed, or if you know you will stay quiet in a group. Ask for the group if you are new and you want candles, structure, and the rest of the first track in order. Plenty of students do the group first and book a private hour later, once they have a journal worth looking at. That sequence is allowed. You do not have to pretend you are advanced to get a coach&apos;s attention. What to write on the plan itself is in{" "}
               <Link href="/blog-personal-forex-coaching-uae">personal forex coaching in the UAE</Link>. The journal those later hours review is in{" "}
               <Link href="/blog-forex-trading-plan-uae">the trading plan and journal guide</Link>.
             </p>

@@ -20,6 +20,31 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-forex-expats-uae-residency-banking",
+    icon: (
+      <>
+        <circle cx="12" cy="8" r="3" />
+        <path d="M5 19c.8-3 3-5 7-5s6.2 2 7 5" />
+      </>
+    ),
+    cat: "Expats",
+    title: "Forex Trading for Expats in the UAE: Residency, Banking, and Account Basics",
+    desc: "Three questions that should not share one answer: the visa, the bank, and a forex learning account. Education, not legal or tax advice.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-forex-mentorship-vs-self-study-dubai",
+    icon: (
+      <>
+        <path d="M5 6h14v4H5zM5 14h6v4H5zM13 14h6v4h-6z" />
+      </>
+    ),
+    cat: "How to Study",
+    title: "Forex Mentorship, Self-Study, and Online Courses in Dubai",
+    desc: "Give each path one job: a definition you can reread, a live seat on Gulf Standard Time, or a private hour on your own chart.",
+    time: "14 min read",
+  },
+  {
     href: "/blog-trading-journal-system-dubai",
     icon: (
       <>
@@ -925,7 +950,7 @@ export default function BlogIndexPage() {
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
             <p>
-              <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link> is one file a short evening can finish. <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link> is a different folder: broker statements you could hand an adviser. That page is education. It is not tax advice. <Link href="/blog-forex-risk-framework-business-owners-dubai">A forex risk framework for business owners in Dubai</Link> is the weekly loss line a company week is not allowed to rewrite.               <Link href="/blog-executive-forex-study-schedule-dubai">How to fit forex learning around a busy executive schedule</Link> is the choice between a weekend one-to-one review and a weekday evening hour. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> keeps a learning amount apart from capital that already has a job.
+              <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> separates a residency question, a bank transfer, and a learning account. It is education. It is not legal or tax advice. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses in Dubai</Link> gives each format one job before you pay. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link> is one file a short evening can finish. <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link> is a different folder: broker statements you could hand an adviser. That page is education. It is not tax advice. <Link href="/blog-forex-risk-framework-business-owners-dubai">A forex risk framework for business owners in Dubai</Link> is the weekly loss line a company week is not allowed to rewrite.               <Link href="/blog-executive-forex-study-schedule-dubai">How to fit forex learning around a busy executive schedule</Link> is the choice between a weekend one-to-one review and a weekday evening hour. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> keeps a learning amount apart from capital that already has a job.
             </p>
             <p>
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list of currencies you may already live with, before a trading account. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-mt5-order-ticket-dubai">The MetaTrader 5 order ticket</Link> is the window that hour will point at. If the constraint is a rota, read <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link> before you promise a weekly seat.
@@ -971,6 +996,14 @@ export default function BlogIndexPage() {
                   </tr>
                 </thead>
                 <tbody>
+                  <tr>
+                    <td>Residency, a bank account, and a forex account, kept as three questions</td>
+                    <td><Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link></td>
+                  </tr>
+                  <tr>
+                    <td>Whether to self-study, take a live online course, or book a mentor</td>
+                    <td><Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses</Link></td>
+                  </tr>
                   <tr>
                     <td>One journal file a short evening in Dubai can finish</td>
                     <td><Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link></td>

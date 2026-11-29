@@ -146,6 +146,28 @@ export default function BlogMarketStructurePage() {
                 After the drill, keep the note. The next class should be able to see the same highs you circled, on the same timeframe, without you redrawing them from memory. If the marks moved because you changed your mind overnight, write that down too. A changed mind is a better brief than a tidy chart you cannot explain. The dirham side of the same decision, once the swing is marked, stays in the risk note rather than inside the arrows.
               </p>
 
+              <h2>A swing you can explain without the chart open</h2>
+              <p>
+                The test of this page is not a new arrow. It is a sentence. &quot;On the one-hour chart, the last two
+                highs are descending, and I marked them before London.&quot; If you need the picture to remember which
+                high you meant, the mark was not a structure. It was a decoration. Write the sentence in the same file
+                as the rest of the week, described in{" "}
+                <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>.
+                Once a week, read the sentences back. That meeting is{" "}
+                <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link>, and it should
+                notice when the arrows moved after the fact.
+              </p>
+              <p>
+                Self-study can get you to the first honest swing. It will not tell you that you redrew it. A live
+                class or a private hour can. Which of those you need is in{" "}
+                <Link href="/blog-forex-mentorship-vs-self-study-dubai">mentorship, self-study, and online courses in Dubai</Link>.
+                If the account you would trade from is still mixed up with salary or with a visa question, stop the
+                arrows and read <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link>.
+                Structure does not answer a bank. A <Link href="/free-demo">free demo class</Link> can look at the
+                two highs you circled, on the timeframe you named, and say whether they are highs. The syllabus that
+                teaches this before the advanced names is on <Link href="/courses">the courses page</Link>.
+              </p>
+
               <AcademyLinks lead="Structure is taught live at the" />
               <PostCta path="/blog-market-structure" />
             </div>

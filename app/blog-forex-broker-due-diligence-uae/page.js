@@ -98,7 +98,8 @@ export default function BrokerDueDiligencePost() {
               </p>
               <p>
                 The teacher is <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Practical sessions use StarTrader, a firm the academy describes as regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. Run the checklist on that name the same way you would run it on any other name. The account link and the affiliate disclosure sit on{" "}
-                <Link href="/blog-forex-spreads-swaps-pip-value-uae">spreads, swaps, and pip value</Link>, because that is where the specification is explained. This page does not repeat the link.
+                <Link href="/blog-forex-spreads-swaps-pip-value-uae">spreads, swaps, and pip value</Link>, because that is where the specification is explained. This page does not repeat the link. If the deposit would leave a salary account, and a visa or a tax question is still mixed into the same decision, read{" "}
+                <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link> first. That note is not legal advice and it is not tax advice. It keeps the bank, the residency file, and this checklist as three different readings.
               </p>
 
               <h2>Write the legal name, then open the register yourself</h2>

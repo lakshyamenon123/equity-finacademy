@@ -1,6 +1,12 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/blog-forex-expats-uae-residency-banking", label: "Forex for expats in the UAE" },
+  { href: "/blog-forex-mentorship-vs-self-study-dubai", label: "Mentorship, self-study, and online courses" },
+  { href: "/blog-trading-journal-system-dubai", label: "Trading journal system for a busy week" },
+  { href: "/blog-forex-tax-record-keeping-uae", label: "Forex record-keeping habits" },
+  { href: "/blog-forex-risk-framework-business-owners-dubai", label: "Risk framework for business owners" },
+  { href: "/blog-executive-forex-study-schedule-dubai", label: "Study schedule for an executive week" },
   { href: "/blog-currency-exposure-abu-dhabi-professionals", label: "Currency exposure for Abu Dhabi professionals" },
   { href: "/blog-private-forex-mentorship-hour-dubai", label: "What one private mentorship hour contains" },
   { href: "/blog-forex-position-sizing-high-capital-uae", label: "Position size for a large account" },

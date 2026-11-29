@@ -76,6 +76,11 @@ export default function HowToStartForexTradingDubaiPost() {
               <h2>The first month, in order</h2>
               <p>
                 Do these in sequence. Skipping to a strategy name is how the first class is spent defining a candle.
+                If you are an expat, separate the visa, the bank, and the learning account before day one. That split is{" "}
+                <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link>, and it is not legal or tax advice.
+                If you are choosing a playlist, a live seat, or a mentor, read{" "}
+                <Link href="/blog-forex-mentorship-vs-self-study-dubai">mentorship, self-study, and online courses in Dubai</Link>{" "}
+                before you pay for the longest option on a page. A <Link href="/free-demo">free demo class</Link> shows the teaching either way.
               </p>
               <div className="table-wrap">
                 <table>

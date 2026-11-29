@@ -417,6 +417,9 @@ export default function HomePage() {
                 <Link href="/blog-first-private-forex-lesson-dubai">A first private lesson in Dubai</Link> is what to bring and what to ask. <Link href="/blog-evening-group-forex-classes-dubai">Evening group classes</Link> are the shared hour after work on Gulf Standard Time.
               </li>
               <li>
+                <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a residency question, a bank transfer, and a learning account apart. It is not legal or tax advice. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses</Link> says what each path is for before you pay.
+              </li>
+              <li>
                 <Link href="/blog-forex-position-sizing-high-capital-uae">Position sizing for a high-capital account</Link> is the volume after a learning slice is written in dirhams. <Link href="/blog-forex-broker-due-diligence-uae">A forex broker checklist for UAE residents</Link> is what to read before that slice is deposited.
               </li>
               <li>
@@ -458,6 +461,8 @@ export default function HomePage() {
         <section className="tight">
           <div className="container">
             <div className="topics-row reveal">
+              <Link href="/blog-forex-expats-uae-residency-banking" className="topic-chip">Forex for expats in the UAE</Link>
+              <Link href="/blog-forex-mentorship-vs-self-study-dubai" className="topic-chip">Mentorship or self-study</Link>
               <Link href="/blog-currency-exposure-abu-dhabi-professionals" className="topic-chip">Currency exposure in Abu Dhabi</Link>
               <Link href="/blog-private-forex-mentorship-hour-dubai" className="topic-chip">One private mentorship hour</Link>
               <Link href="/blog-forex-position-sizing-high-capital-uae" className="topic-chip">Position size for a large account</Link>
