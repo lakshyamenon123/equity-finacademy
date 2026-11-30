@@ -13,12 +13,12 @@ import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, web
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 
-const coursesTitle = "Forex trading course in Dubai";
+const coursesTitle = "Forex trading courses in Dubai";
 const coursesDescription =
-  "Forex trading course in Dubai, UAE. Private and group classes, in person or online across the emirates. Free demo. From AED 1,500.";
+  "Forex trading courses in Dubai, UAE. Private, group, weekend, or online. Compare the format, then ask for the fee in AED. Free demo. From AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Course in Dubai | Private & Group",
+  title: "Forex Trading Courses in Dubai | Private and Group",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -96,7 +96,7 @@ export default function CoursesPage() {
               </nav>
               <span className="eyebrow">CURRICULUM</span>
               <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3rem)", maxWidth: "18ch" }}>
-                Forex trading course in Dubai
+                Forex trading courses in Dubai
               </h1>
               <p style={{ maxWidth: "46ch", marginTop: 18 }}>
                 Book a free demo class. Private one-to-one or small group classes, in Dubai or online. Courses from AED 1,500, with the programme tailored to your experience, schedule and goals.
@@ -124,7 +124,9 @@ export default function CoursesPage() {
               <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
-              If you searched for forex trading courses in Dubai, or a forex trading course in Dubai, this page is the topic order. Read <Link href="/blog-currency-pairs-uae">how a pair is quoted</Link>, <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin on MT5</Link>, and <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link> before the first ticket. A month that books a private hour and a group seat is <Link href="/blog-private-and-group-forex-classes-dubai">how to use both</Link>. The choice between them is <Link href="/blog-private-vs-group-forex-classes-dubai">private versus group</Link>. The first month in the city is{" "}
+              If you searched for forex trading courses in Dubai, or trading classes in Dubai, this page is the topic order. How the formats and the fee quote compare is in{" "}
+              <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai: formats and fees</Link>. What a fuller programme should contain before you pay is in{" "}
+              <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Read <Link href="/blog-currency-pairs-uae">how a pair is quoted</Link>, <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin on MT5</Link>, and <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link> before the first ticket. A month that books a private hour and a group seat is <Link href="/blog-private-and-group-forex-classes-dubai">how to use both</Link>. The choice between them is <Link href="/blog-private-vs-group-forex-classes-dubai">private versus group</Link>. The first month in the city is{" "}
               <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. What the fee includes is on{" "}
               <Link href="/pricing">pricing</Link>. The city page is{" "}
               <Link href="/forex-academy-in-dubai">forex courses in Dubai</Link>.

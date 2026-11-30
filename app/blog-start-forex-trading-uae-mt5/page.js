@@ -174,6 +174,23 @@ export default function StartForexMt5Post() {
                 reviews and comments. More than 2,000 students have been trained through that channel and live
                 mentorship. Those figures are reach and a public rating. They are not a promise about your trades.
               </p>
+              <h2>One sitting that does not place an order</h2>
+              <p>
+                Before any money moves, spend one sitting on a demo login and write three lines. The symbol you opened. The server clock on the chart, which is often not Gulf Standard Time. The account currency the terminal shows. A salary paid in dirhams, a broker balance in another currency, and the course fee quoted in AED are three amounts. Adding them into one figure hides which one you are deciding.
+              </p>
+              <p>
+                Do not place a ticket in that sitting. The point is to see Market Watch, one chart, and the Toolbox without a position attached. When those panels are familiar, the fields a live hour will point at are in{" "}
+                <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>. The difference between a demo fill and a live fill is{" "}
+                <Link href="/blog-demo-vs-live-mt5-uae">demo versus live on MT5</Link>. People who want the same panels corrected in the room book a{" "}
+                <Link href="/free-demo">free demo class</Link>, then choose a track on the{" "}
+                <Link href="/courses">courses page</Link>. The first month in the city, including which evenings exist, is{" "}
+                <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>.
+              </p>
+              <p>
+                If the sitting shows you cannot yet name a swing high, you are on Basic to Intermediate. Saying so in the first message saves a week. Send it from the{" "}
+                <Link href="/contact">contact page</Link> and ask for the fee in AED. Training starts from AED 1,500. The quote is the number that applies to you.
+              </p>
+
               <AcademyLinks lead="When the platform is installed, the class itself is the" />
               <PostCta path="/blog-start-forex-trading-uae-mt5" />
             </div>

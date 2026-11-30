@@ -123,6 +123,25 @@ export default function GroupForexClassesFriendsPost() {
               <p>
                 The reply should name the track, whether a shared cohort is available for that time, and the fee. It should not ask for a broker password. Read how students talk about the academy on Google via the <Link href="/success-stories">reviews page</Link> if the group wants third-party comments first. The academy is rated 5.0 on Google from 30+ reviews. The in-person school is the <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> page. Study from another emirate is the <Link href="/forex-training-academy-uae">forex training academy UAE</Link> page. The <Link href="/blog">blog</Link> is the reading list if someone in the group wants a week of notes before you write.
               </p>
+              <h2>What the group should write down before anyone pays</h2>
+              <p>
+                A shared class fails for ordinary reasons. One person wanted gold, another wanted a currency, and nobody said so. One person already marks swings and spends the hour bored. One person offers to pay for the others and then wants the notes. Write four lines in the same message, before a fee is discussed.
+              </p>
+              <ul>
+                <li>How many people, and whether each of them will attend or some will share a login. Sharing a login is a poor plan. Each person needs their own chart.</li>
+                <li>The track. If anyone cannot mark a swing high, the group starts on Basic to Intermediate. The experienced person brings one question for the last ten minutes. They do not get a second syllabus.</li>
+                <li>The hour on Gulf Standard Time that every person can keep for a month, and whether that seat is in Dubai or online.</li>
+                <li>That each person pays their own seat. The quote is in AED, per person, when you enquire. Training starts from AED 1,500. A broker balance is not part of that quote.</li>
+              </ul>
+              <p>
+                How the formats differ, including a weekend seat and a private hour for the person who should not be in the cohort, is{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai: formats and fees</Link>. Preparation once the time is agreed is{" "}
+                <Link href="/blog-prepare-group-forex-class-dubai">how to prepare for a group class</Link>. Book the cohort from the{" "}
+                <Link href="/courses">courses page</Link> or a{" "}
+                <Link href="/free-demo">free demo</Link> if the group wants to see the teaching first. The message goes to{" "}
+                <Link href="/contact">contact</Link>.
+              </p>
+
               <AcademyLinks lead="Book the live cohort through the" />
               <PostCta path="/blog-group-forex-classes-friends-dubai" />
             </div>

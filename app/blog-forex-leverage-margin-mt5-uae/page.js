@@ -125,6 +125,19 @@ export default function ForexLeverageMarginPost() {
                 Send the message from <Link href="/contact">contact</Link> or WhatsApp +971 55 904 7030. The English lesson below shows an account opening and the MT5 layout, so the first live hour can stay on the margin figure you wrote down.
               </p>
 
+              <h2>Recompute the margin line before you ask what it means</h2>
+              <p>
+                Pick a volume small enough that the exercise is reading, not trading. On a demo, write the margin MetaTrader 5 shows for that volume on one symbol. Then do the arithmetic the specification implies: contract size, price, and the leverage the account states. If your figure and the terminal&apos;s figure are far apart, you have misread the contract size or the account currency. Bring that mismatch to class. Do not &quot;repair&quot; it by asking for higher leverage.
+              </p>
+              <p>
+                The margin line is cash the position is using. It is not a measure of how much you can afford to lose. That second number is a dirham amount you choose before the ticket, which is the subject of{" "}
+                <Link href="/blog-risk-management">how much to risk per trade</Link> and, for a larger balance,{" "}
+                <Link href="/blog-forex-position-sizing-high-capital-uae">position sizing for a high-capital account</Link>. A class in Dubai can check the line you wrote. It cannot choose the loss for you. Book that check as a{" "}
+                <Link href="/free-demo">free demo</Link> or on the{" "}
+                <Link href="/courses">courses page</Link>, and send the symbol from{" "}
+                <Link href="/contact">contact</Link>. Training starts from AED 1,500. The broker balance is a separate amount.
+              </p>
+
               <AcademyLinks lead="The live class that can check the line with you is the" />
               <PostCta path="/blog-forex-leverage-margin-mt5-uae" />
             </div>

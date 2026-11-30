@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-trading-classes-dubai-formats-fees",
+    icon: (
+      <>
+        <path d="M4 7h16M4 12h16M4 17h10" />
+        <path d="M4 7h.01M4 12h.01M4 17h.01" />
+      </>
+    ),
+    cat: "Formats and Fees",
+    title: "Trading Classes in Dubai: How to Compare Formats and Fees Honestly",
+    desc: "Private, group, weekend, and online seats, and the five lines a fee quote in AED should name. Training starts from AED 1,500.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-premium-forex-programme-dubai",
+    icon: (
+      <>
+        <path d="M12 3l7 3v5c0 4.5-2.8 7.6-7 9-4.2-1.4-7-4.5-7-9V6l7-3z" />
+        <path d="M9 12l2 2 4-4" />
+      </>
+    ),
+    cat: "Forex Courses",
+    title: "Forex Trading Courses in Dubai: What a Premium Programme Should Include",
+    desc: "A named teacher, a written topic order, a live chart hour, and a fee in AED that is not the broker balance.",
+    time: "15 min read",
+  },
+  {
     href: "/blog-forex-expats-uae-residency-banking",
     icon: (
       <>
@@ -524,7 +550,7 @@ const posts = [
     ),
     cat: "Investing Classes",
     title: "Investing Classes Near Me in Dubai",
-    desc: "Private and group investing classes in Dubai and the UAE. Stocks, gold, and forex. Free demo. From AED 1,500.",
+    desc: "A live hour on forex, a share, or gold. Name the symbol before you cross Dubai. Free demo. From AED 1,500.",
     time: "8 min read",
   },
   {
@@ -709,8 +735,8 @@ const posts = [
       </>
     ),
     cat: "Courses",
-    title: "How to Read a Forex Trading Course Syllabus in Dubai",
-    desc: "Topic order, live sessions, and what a fee quote should include before you enrol.",
+    title: "Forex Trading Courses in Dubai: How to Read the Syllabus",
+    desc: "Topic order, the live hour, and what a fee quote in AED should list before you enrol.",
     time: "8 min read",
   },
   {

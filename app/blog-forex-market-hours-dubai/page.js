@@ -193,6 +193,21 @@ export default function ForexMarketHoursPost() {
                 To ask about the next group seat or a private hour, <Link href="/contact">contact the academy</Link> or
                 call <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
+              <h2>An hour a Dubai office can repeat</h2>
+              <p>
+                You do not have to sit the London cash open to learn the session. When the United Kingdom is on Greenwich Mean Time, that open falls in the early afternoon in Dubai. When the United Kingdom is on British Summer Time, it falls an hour later by the UAE clock, because Gulf Standard Time does not move. A weekday class after 7pm Gulf Standard Time often lands inside the London and New York overlap, or just after New York has opened, depending on the season. A Saturday class falls while the market is shut. It can review a chart. It cannot show a new London candle.
+              </p>
+              <p>
+                Pick the hour you can keep for a month, then use the tables above to know which session you will be looking at. An evening seat is{" "}
+                <Link href="/blog-evening-group-forex-classes-dubai">evening group classes in Dubai</Link>. A Saturday seat is{" "}
+                <Link href="/weekend-forex-classes-dubai">weekend forex classes</Link>. A diary that already belongs to a company is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">a study schedule for executives</Link>. The formats, and what a fee quote should name, are{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>. Book a{" "}
+                <Link href="/free-demo">free demo</Link> on the hour you chose, from the{" "}
+                <Link href="/courses">courses page</Link> or{" "}
+                <Link href="/contact">contact</Link>.
+              </p>
+
               <AcademyLinks lead="Book the live class through the" />
               <PostCta path="/blog-forex-market-hours-dubai" />
             </div>

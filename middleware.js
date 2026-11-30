@@ -99,6 +99,12 @@ const LEGACY = {
   "/js/main.js": "/",
   "/feed": "/blog",
   "/sitemap": "/sitemap.xml",
+  // Old static folders. A trailing slash was stripped to /css, /js, or
+  // /images, and that URL 404ed. One hop to the homepage, with or without
+  // the slash. /css/style.css and /js/main.js stay on their own keys.
+  "/css": "/",
+  "/js": "/",
+  "/images": "/",
 };
 
 // Live paths, including public files. A different case, a .html copy, or a
@@ -160,6 +166,7 @@ const PAGES = new Set([
   "/blog-personal-finance-classes-near-me-dubai",
   "/blog-personal-forex-coaching-uae",
   "/blog-premium-executive-forex-mentorship-dubai",
+  "/blog-premium-forex-programme-dubai",
   "/blog-prepare-group-forex-class-dubai",
   "/blog-private-and-group-forex-classes-dubai",
   "/blog-private-forex-mentorship-abu-dhabi",
@@ -173,6 +180,7 @@ const PAGES = new Set([
   "/blog-stock-market-course-dubai-first-weeks",
   "/blog-stock-trading-classes-near-me-dubai",
   "/blog-support-and-resistance-forex",
+  "/blog-trading-classes-dubai-formats-fees",
   "/blog-trading-journal-system-dubai",
   "/blog-vip-forex-mentorship-downtown-dubai-marina",
   "/contact",
