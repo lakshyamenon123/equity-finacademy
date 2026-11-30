@@ -144,6 +144,19 @@ export default function LiveForexSessionPost() {
                 <Link href="/success-stories">reviews page</Link> if you want third-party comments before you book. The study index is the <Link href="/blog">blog</Link>. Read <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link> if the window is still new, and <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link> if a rota is the constraint.
               </p>
 
+              <h2>Decide three things before the platform opens</h2>
+              <p>
+                A live hour wastes its first half when the symbol is still a negotiation. In the first two minutes, say three decisions out loud. The symbol. The timeframe. Whether an order is allowed in that hour. A group session stays on the cohort&apos;s symbol. A private hour can move to the chart you named when you booked. Discovering that you wanted gold, while the group is on a currency, is a booking problem, not a teaching problem.
+              </p>
+              <p>
+                Write the three decisions at the top of the note you will finish in the last ten minutes. The file those rows belong in is{" "}
+                <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. The tracks the hour follows are on the{" "}
+                <Link href="/courses">courses page</Link>. If you have not seen the teaching, book a{" "}
+                <Link href="/free-demo">free demo</Link> before you book a month. The message, with the symbol and the hour on Gulf Standard Time, goes to{" "}
+                <Link href="/contact">contact</Link>. What you should have open on the desk is{" "}
+                <Link href="/blog-prepare-group-forex-class-dubai">how to prepare for a group class</Link>.
+              </p>
+
               <AcademyLinks lead="Book the session through the" />
               <PostCta path="/blog-live-forex-trading-session-dubai" />
             </div>

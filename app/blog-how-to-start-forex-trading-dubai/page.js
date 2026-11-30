@@ -182,6 +182,26 @@ export default function HowToStartForexTradingDubaiPost() {
                 Send the four facts from <Link href="/contact">contact</Link> or WhatsApp +971 55 904 7030. The English lesson below shows an account opening and the MetaTrader 5 layout, so the first live hour can stay on your chart rather than on the download.
               </p>
 
+              <h2>Fourteen days, then a seat</h2>
+              <p>
+                A first month in Dubai is easier to keep if the first fortnight has a job for each week, and the job is small.
+              </p>
+              <ul>
+                <li>Days one to three. Install MetaTrader 5, open one symbol, and place no order. Write the server clock and the account currency.</li>
+                <li>Days four to seven. Mark one swing high and one swing low. Write one sentence on why each mark is there. If you cannot, that is the lesson. It is not a reason to skip to a strategy name.</li>
+                <li>Days eight to fourteen. One demo ticket, with the stop chosen before the click. Afterwards, write whether you moved the stop. Leave the profit figure off the page.</li>
+              </ul>
+              <p>
+                If work deletes the fortnight, the problem is the calendar. The note for that is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how to fit forex learning around a busy executive schedule</Link>, and the clock the chart uses is{" "}
+                <Link href="/blog-forex-market-hours-dubai">forex market hours in Dubai</Link>. The topic order for a beginner is{" "}
+                <Link href="/blog-forex-course-dubai-beginners">a forex course in Dubai for beginners</Link>. When the fortnight is done, or when it clearly will not be, book a{" "}
+                <Link href="/free-demo">free demo</Link> and choose a track on the{" "}
+                <Link href="/courses">courses page</Link>. Say which format you want. The comparison is{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>. Send the note from{" "}
+                <Link href="/contact">contact</Link>.
+              </p>
+
               <AcademyLinks lead="When the month of reading is done, the live class is the" />
               <PostCta path="/blog-how-to-start-forex-trading-dubai" />
             </div>

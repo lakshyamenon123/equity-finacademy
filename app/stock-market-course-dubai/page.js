@@ -15,10 +15,10 @@ const path = "/stock-market-course-dubai";
 const whatsapp = whatsappHref("Hi, I'm interested in the stock market course in Dubai");
 
 const pageDescription =
-  "Stock market and investing classes in Dubai, UAE. Private or group, in person or online. Shares, indices, and gold. Free demo. From AED 1,500.";
+  "Stock market course in Dubai for shares, indices, and gold on MetaTrader 5. Private or group, in the city or online. Free demo. From AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Courses in Dubai | Investing Classes",
+  title: "Stock Market Course in Dubai | Shares, Indices, Gold",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -74,12 +74,13 @@ export default function StockMarketCourseDubaiPage() {
             </nav>
             <span className="eyebrow">DUBAI · STOCKS, INDICES, GOLD, AND FOREX</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "16ch" }}>
-              Stock market and investing classes in Dubai
+              Stock market course in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               A stock market course in Dubai should name the chart you will mark and the person who will correct it. Searches for stock market courses in Dubai, and for investing classes in the city, reach this page. There is one course to book. Equity Fin Academy teaches that chart work in person in Dubai, UAE, and online across the UAE on Gulf Standard Time. Private and group classes start from AED 1,500. Stocks, indices, and gold are marked on MetaTrader 5, alongside forex, in a live group class or a private lesson. If the search was stock trading classes nearby, the longer note is{" "}
               <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link>. The first weeks of study, before you enquire, are in{" "}
-              <Link href="/blog-stock-market-course-dubai-first-weeks">what a stock market course in Dubai should cover first</Link>.
+              <Link href="/blog-stock-market-course-dubai-first-weeks">what a stock market course in Dubai should cover first</Link>. How a private hour, a group, a weekend, and an online seat compare, including the fee quote, is{" "}
+              <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <a className="topic-chip" href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">

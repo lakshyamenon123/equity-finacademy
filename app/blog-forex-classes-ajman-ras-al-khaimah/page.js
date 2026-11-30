@@ -173,6 +173,19 @@ export default function NorthernEmiratesForexClassesPost() {
                 <Link href="/success-stories">reviews page</Link>.
               </p>
 
+              <h2>Write the door-to-door time before you choose the room</h2>
+              <p>
+                Ajman to a classroom in Dubai is a different evening from Ras Al Khaimah, and Fujairah is longer again. Umm Al Quwain sits between them. The syllabus does not improve because the drive was long. Write the time from your door to a seat in Dubai and back, including the return after the hour. If that total is longer than the class, the weekday seat should be online, and a Saturday in the room can be the visit you actually want.
+              </p>
+              <p>
+                An online hour needs one chart you can see and a question written in one sentence. Test the audio once before the first class. Gulf Standard Time does not change across these emirates. A Saturday class falls while the forex market is shut, so it reviews a chart you marked in the week. That limit is on{" "}
+                <Link href="/weekend-forex-classes-dubai">weekend forex classes in Dubai</Link>. The online format is the{" "}
+                <Link href="/online-forex-course-uae">online forex course</Link>. If you are still choosing private or group, read{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">how trading classes in Dubai compare</Link>, then book a{" "}
+                <Link href="/free-demo">free demo</Link> on a weekday evening you can keep. The tracks are on{" "}
+                <Link href="/courses">the courses page</Link>.
+              </p>
+
               <AcademyLinks lead="The live seat, online or in Dubai, is booked through the" />
               <PostCta path="/blog-forex-classes-ajman-ras-al-khaimah" />
             </div>

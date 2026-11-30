@@ -66,6 +66,9 @@ const nextConfig = {
       ["/robots.txt/", `${CANONICAL_ORIGIN}/robots.txt`],
       ["/css/style.css", `${CANONICAL_ORIGIN}/`],
       ["/js/main.js", `${CANONICAL_ORIGIN}/`],
+      ["/css", `${CANONICAL_ORIGIN}/`],
+      ["/js", `${CANONICAL_ORIGIN}/`],
+      ["/images", `${CANONICAL_ORIGIN}/`],
       ["/feed", `${CANONICAL_ORIGIN}/blog`],
       ["/sitemap", `${CANONICAL_ORIGIN}/sitemap.xml`],
     ];

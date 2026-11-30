@@ -116,6 +116,20 @@ export default function PrepareGroupForexClassPost() {
               <p>
                 To book the cohort, use the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. Say group, the track, Dubai or online, and the hours you can keep. Ask for the fee in AED. It is quoted in the reply. An evening on Gulf Standard Time is <Link href="/blog-evening-group-forex-classes-dubai">evening group classes in Dubai</Link>. What the hour contains once you are in the room is <Link href="/blog-live-forex-trading-session-dubai">a live forex session in Dubai</Link>.
               </p>
+              <h2>A card that fits in one hand</h2>
+              <p>
+                The preparation that survives a busy day in Dubai is four lines on paper, not a reread of the whole site. The symbol. The timeframe. The level you marked, in your own words. The question, in one sentence. If the question needs a paragraph, it is two questions. Pick one.
+              </p>
+              <p>
+                Bring the card into the room or have it beside the screen. If you are late, open that chart and listen. The cohort will not restart a definition because one person missed the first ten minutes. The missed definition is the class note for that topic: candles, structure, or risk. Which button to have open is{" "}
+                <Link href="/blog-forex-chart-timeframes-dubai">which forex chart timeframe to open</Link>. An evening seat after work is{" "}
+                <Link href="/blog-evening-group-forex-classes-dubai">evening group classes in Dubai</Link>. If you are still choosing the format, read{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link> and then the{" "}
+                <Link href="/courses">courses page</Link>. A{" "}
+                <Link href="/free-demo">free demo</Link> is the way to see the room before you commit the month. Write to{" "}
+                <Link href="/contact">contact</Link> with the hour you can keep.
+              </p>
+
               <AcademyLinks lead="The live group classes these notes prepare you for are the" />
               <PostCta path="/blog-prepare-group-forex-class-dubai" />
             </div>

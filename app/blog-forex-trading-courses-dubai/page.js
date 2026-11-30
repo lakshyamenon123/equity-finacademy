@@ -11,14 +11,14 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 
 const path = "/blog-forex-trading-courses-dubai";
-const headline = "How to Read a Forex Trading Course Syllabus in Dubai";
+const headline = "Forex Trading Courses in Dubai: How to Read the Syllabus";
 const description =
-  "How to read a forex trading course syllabus in Dubai: topic order, live sessions, group and private formats, and what a fee quote should include.";
+  "Forex trading courses in Dubai: the topic order, the live hour, and what a fee quote in AED should list before you enrol.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "How to Read a Forex Course Syllabus | Equity Fin Academy",
+  title: "Forex Trading Courses in Dubai | Read the Syllabus",
   description,
   keywords:
     "forex trading courses in Dubai, forex course syllabus Dubai, forex course Dubai, group forex classes Dubai, private forex training Dubai",
@@ -31,6 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-26",
+  dateModified: "2026-11-30",
 });
 
 export default function ForexTradingCoursesDubaiPost() {
@@ -59,7 +60,7 @@ export default function ForexTradingCoursesDubaiPost() {
 
             <div className="blog-article">
               <span className="eyebrow">COURSES</span>
-              <h1>How to Read a Forex Trading Course Syllabus in Dubai</h1>
+              <h1>{headline}</h1>
               <AuthorByline detail="26 Oct 2026 · 8 min read" />
 
               <p>
@@ -81,7 +82,9 @@ export default function ForexTradingCoursesDubaiPost() {
               </p>
               <p>
                 The beginner track, class by class, is already written up in{" "}
-                <Link href="/blog-forex-course-dubai-beginners">what a beginner forex course in Dubai includes</Link>. Use that when you want the topic list. Stay on this page when you want the test: can you see the order, and does the order make sense for where you are.
+                <Link href="/blog-forex-course-dubai-beginners">what a beginner forex course in Dubai includes</Link>. Use that when you want the topic list. Stay on this page when you want the test: can you see the order, and does the order make sense for where you are. What a longer programme should contain, beyond that list, is{" "}
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Comparing a private hour, a group seat, a weekend, and an online class is{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>.
               </p>
 
               <h2>Live teaching is a line on the syllabus</h2>

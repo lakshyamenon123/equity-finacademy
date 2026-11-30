@@ -384,7 +384,7 @@ export default function HomePage() {
             </p>
             <ul className="guide-list">
               <li>
-                <Link href="/courses">Forex trading courses</Link> lists the two tracks in teaching order.
+                <Link href="/courses">Forex trading courses in Dubai</Link> lists the two tracks in teaching order. <Link href="/blog-trading-classes-dubai-formats-fees">Trading classes in Dubai</Link> compares private, group, weekend, and online seats, and what a fee quote should name. <Link href="/blog-premium-forex-programme-dubai">What a premium programme should include</Link> is the checklist before you pay.
               </li>
               <li>
                 <Link href="/blog-investing-classes-near-me-dubai">Investing classes near me in Dubai</Link> sorts a map search into forex, stocks, and gold.
