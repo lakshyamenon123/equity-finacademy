@@ -13,12 +13,12 @@ import PostCta from "../components/PostCta";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai";
 const description =
-  "Investing classes near me in Dubai: a live hour on forex, a share, or gold. Private or group, in the city or online. Free demo. From AED 1,500.";
+  "A live class in Dubai, UAE, on forex, a share, or gold. Private or group, in the room or online. See the hour in a free demo before you travel. From AED 1,500.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Live Chart Class",
+  title: "Investing Classes Near Me in Dubai | Free Demo Class",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -31,7 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-01",
 });
 
 export default function InvestingClassesNearMePost() {
@@ -146,7 +146,7 @@ export default function InvestingClassesNearMePost() {
                 Write one message with the market, the format, the place, and the hour. A concrete version: &quot;Investing classes search. I want gold, XAUUSD, beginner, group class, in Dubai, after 7pm Gulf Standard Time. Please quote the fee in AED.&quot; Swap gold for a stock, or Dubai for online from Sharjah, so the line is yours.
               </p>
               <p>
-                Send it from the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. The English lesson below, from Equity Global English, is Gopi Chandran talking through broker questions and US stock investing from the UAE. Watch it to hear the explanation. Book the class when you want the chart corrected.
+                Send it from the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. If you already watch more than one market and the seat will be private, choose the chart before you write. That rule is <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for a private forex hour</Link>. The English lesson below, from Equity Global English, is Gopi Chandran talking through broker questions and US stock investing from the UAE. Watch it to hear the explanation. Book the class when you want the chart corrected.
               </p>
 
               <h2>Leave with one symbol, or do not leave yet</h2>

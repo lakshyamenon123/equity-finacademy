@@ -175,7 +175,8 @@ export default function PremiumExecutiveMentorshipPost() {
                 Do not send a spreadsheet of holdings, a compensation letter, or the password to a broker account. Do not ask the hour to speak to your adviser. You may tell the mentor, in one sentence, that an adviser exists and that portfolio questions stay there. That sentence protects the hour. A tour of the balance sheet spends it.
               </p>
               <p>
-                The mentor can correct a mark and show how an order is built on MetaTrader 5. The fields are in{" "}
+                If several markets are already on the desk, name one symbol before the hour. The rule is{" "}
+                <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for a private forex hour</Link>. The mentor can correct a mark and show how an order is built on MetaTrader 5. The fields are in{" "}
                 <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>. Install the platform first. The steps are{" "}
                 <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link>. Open the ticket on a demo and close it without sending. What a demo will not show you is in{" "}
                 <Link href="/blog-demo-vs-live-mt5-uae">demo versus live on MT5</Link>. Leverage, which lets a modest balance control a larger position, is{" "}

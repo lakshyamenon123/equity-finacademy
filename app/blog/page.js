@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-return-private-forex-mentorship-dubai",
+    icon: (
+      <>
+        <rect x="4" y="5" width="16" height="15" rx="2" />
+        <path d="M8 3v4M16 3v4M4 10h16M8 14h3M8 17h6" />
+      </>
+    ),
+    cat: "Private Mentorship",
+    title: "Returning to Private Forex Mentorship in Dubai After a Gap",
+    desc: "The note to send when weeks have passed: one chart, two times you can keep, and no new syllabus to make up the month.",
+    time: "12 min read",
+  },
+  {
+    href: "/blog-one-symbol-private-forex-hour-dubai",
+    icon: (
+      <>
+        <path d="M4 16l4-5 4 3 6-8" />
+        <path d="M4 19h16" />
+      </>
+    ),
+    cat: "Private Mentorship",
+    title: "One Symbol for a Private Forex Hour When You Already Hold Capital",
+    desc: "Currencies, gold, and a share can share a watchlist. The private hour still opens one chart. How to choose it the day before.",
+    time: "12 min read",
+  },
+  {
     href: "/blog-trading-classes-dubai-formats-fees",
     icon: (
       <>
@@ -80,8 +106,8 @@ const posts = [
     ),
     cat: "Journal",
     title: "A Trading Journal System for Busy Professionals in Dubai",
-    desc: "One file, five columns, and a rule for a missing row, so a short evening can finish the note a weekly review will later read.",
-    time: "12 min read",
+    desc: "One file, five columns, a quarterly close, and a rule for a missing row, so a short evening can finish the note a weekly review will later read.",
+    time: "14 min read",
   },
   {
     href: "/blog-forex-tax-record-keeping-uae",
@@ -93,8 +119,8 @@ const posts = [
     ),
     cat: "Record-Keeping",
     title: "Forex Tax and Record-Keeping Habits for UAE Traders",
-    desc: "Broker statements in one folder, kept apart from the journal, so a later conversation with an adviser starts from documents. Not tax advice.",
-    time: "13 min read",
+    desc: "Broker statements in one folder, a year-end index with no total, kept apart from the journal. Education for an adviser. Not tax advice.",
+    time: "15 min read",
   },
   {
     href: "/blog-forex-risk-framework-business-owners-dubai",
@@ -550,7 +576,7 @@ const posts = [
     ),
     cat: "Investing Classes",
     title: "Investing Classes Near Me in Dubai",
-    desc: "A live hour on forex, a share, or gold. Name the symbol before you cross Dubai. Free demo. From AED 1,500.",
+    desc: "A live class in Dubai on forex, a share, or gold. Private or group, in the room or online. Free demo before you travel. From AED 1,500.",
     time: "8 min read",
   },
   {
@@ -976,6 +1002,9 @@ export default function BlogIndexPage() {
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
             <p>
+              <Link href="/blog-return-private-forex-mentorship-dubai">Returning to private forex mentorship after a gap</Link> is the note to send when the private hour has been quiet for weeks. <Link href="/blog-one-symbol-private-forex-hour-dubai">One symbol for a private forex hour</Link> is how an investor who already watches several markets chooses the chart that hour will open.
+            </p>
+            <p>
               <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> separates a residency question, a bank transfer, and a learning account. It is education. It is not legal or tax advice. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses in Dubai</Link> gives each format one job before you pay. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link> is one file a short evening can finish. <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link> is a different folder: broker statements you could hand an adviser. That page is education. It is not tax advice. <Link href="/blog-forex-risk-framework-business-owners-dubai">A forex risk framework for business owners in Dubai</Link> is the weekly loss line a company week is not allowed to rewrite.               <Link href="/blog-executive-forex-study-schedule-dubai">How to fit forex learning around a busy executive schedule</Link> is the choice between a weekend one-to-one review and a weekday evening hour. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> keeps a learning amount apart from capital that already has a job.
             </p>
             <p>
@@ -1022,6 +1051,14 @@ export default function BlogIndexPage() {
                   </tr>
                 </thead>
                 <tbody>
+                  <tr>
+                    <td>Restarting a private hour after several quiet weeks</td>
+                    <td><Link href="/blog-return-private-forex-mentorship-dubai">Returning to private forex mentorship after a gap</Link></td>
+                  </tr>
+                  <tr>
+                    <td>Which chart a private hour opens when you already watch several markets</td>
+                    <td><Link href="/blog-one-symbol-private-forex-hour-dubai">One symbol for a private forex hour</Link></td>
+                  </tr>
                   <tr>
                     <td>Residency, a bank account, and a forex account, kept as three questions</td>
                     <td><Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link></td>
