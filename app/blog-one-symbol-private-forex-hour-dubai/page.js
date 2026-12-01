@@ -192,7 +192,7 @@ export default function OneSymbolPrivateHourPost() {
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>
-                Forex prices move, and a trade can lose money. Choosing one symbol does not reduce that loss, and it is not a recommendation to buy or sell the symbol you named. Nothing on this page is a promise of profit. The course fee and any balance at a broker are separate. You open the broker account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority.
+                The course fee and any balance at a broker are separate. You open the broker account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority.
               </p>
               <h2>Questions about the symbol</h2>
               <FaqList items={symbolFaq} />
@@ -206,7 +206,7 @@ export default function OneSymbolPrivateHourPost() {
           videos={[VIDEOS.whatIsForex]}
           englishVideos={stocksEnglish ? [stocksEnglish] : []}
           title="Hear how a share and a forex account are discussed"
-          intro="The English recording, from Equity Global English, covers questions to ask when choosing a forex broker in the UAE and how the video discusses US stock investing from the UAE. The Malayalam tab is an introduction to forex from the Equity Global channel. Both are previews of the explanation, not a choice of symbol for your hour and not a recommendation."
+          intro="The English recording, from Equity Global English, covers questions to ask when choosing a forex broker in the UAE and how the video discusses US stock investing from the UAE. The Malayalam tab is an introduction to forex from the Equity Global channel. Both are previews of the explanation, not a choice of symbol for your hour."
         />
       </main>
 

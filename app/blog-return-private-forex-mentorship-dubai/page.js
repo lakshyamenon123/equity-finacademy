@@ -202,7 +202,7 @@ export default function ReturnPrivateMentorshipPost() {
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>
-                Forex prices move, and a trade can lose money. A tidy return to the diary does not remove that loss. Nothing on this page is a promise of profit, a target return, or a suggestion to fund an account. The course fee and any balance at a broker are separate.
+                The course fee and any balance at a broker are separate.
               </p>
               <h2>Questions about coming back</h2>
               <FaqList items={returnFaq} />
