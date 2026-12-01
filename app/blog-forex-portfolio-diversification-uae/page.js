@@ -132,7 +132,8 @@ export default function ForexPortfolioDiversificationPost() {
 
               <h2>A calm way to start, if you still want to study it</h2>
               <p>
-                Stay on a demo account until you can point at the stop. <Link href="/blog-demo-vs-live-mt5-uae">Demo versus live</Link> explains what that switch changes. If you later fund a live account, fund the amount you named above. Learn one symbol first. Scheduled releases, converted into UAE time, are on <Link href="/blog-forex-economic-calendar-dubai">the economic calendar in Dubai</Link>. The two tracks stay on the <Link href="/courses">courses page</Link>.
+                Stay on a demo account until you can point at the stop. <Link href="/blog-demo-vs-live-mt5-uae">Demo versus live</Link> explains what that switch changes. If you later fund a live account, fund the amount you named above. Learn one symbol first. How to choose that symbol when you already watch a currency, gold, and a share is{" "}
+                <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for a private forex hour</Link>. Scheduled releases, converted into UAE time, are on <Link href="/blog-forex-economic-calendar-dubai">the economic calendar in Dubai</Link>. The two tracks stay on the <Link href="/courses">courses page</Link>.
               </p>
               <h3>Checks before you pay anyone, including this academy</h3>
               <p>

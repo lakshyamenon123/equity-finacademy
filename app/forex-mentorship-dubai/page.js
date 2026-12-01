@@ -159,6 +159,12 @@ export default function ForexMentorshipDubaiPage() {
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link>.
             </p>
             <p>
+              If the private hour has already lapsed for several weeks, read{" "}
+              <Link href="/blog-return-private-forex-mentorship-dubai">returning to private forex mentorship after a gap</Link> before you book three formats to make up the time. The note a short evening can still finish is{" "}
+              <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. Broker statements, kept apart from that note, are{" "}
+              <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits for UAE traders</Link>. That page is education. It is not tax advice.
+            </p>
+            <p>
               There is no published weekly timetable. If your job owns the weekday, name an evening or a weekend when you enquire. Weekend arrangements, including the fact that the forex market is shut from Saturday morning until Monday morning UAE time, are on{" "}
               <Link href="/weekend-forex-classes-dubai">weekend forex classes</Link>. A coaching hour can still run while the market is shut. It will be a review of the chart you brought, not a live candle that has not printed.
             </p>

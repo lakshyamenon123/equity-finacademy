@@ -59,7 +59,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-01",
   type: "BlogPosting",
 });
 
@@ -91,7 +91,7 @@ export default function TradingJournalSystemPost() {
             <div className="blog-article">
               <span className="eyebrow">JOURNAL</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · 12 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 1 Dec 2026 · 14 min read" />
 
               <p>
                 A busy professional in Dubai does not fail at a journal because the columns were too few. The file was in three places, the row was promised for Sunday, and Sunday already belonged to the company. This page is the system that can survive that week. It is one file, five columns, and a rule for when the line is written. It is not a new strategy.
@@ -186,6 +186,21 @@ export default function TradingJournalSystemPost() {
                 <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. The shared syllabus, if you want a group seat instead of a file read, is on the{" "}
                 <Link href="/courses">courses page</Link>. The offer, as mentorship rather than as a note, is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
+              </p>
+
+              <h2>Close the note four times a year</h2>
+              <p>
+                A file that never ends becomes a file a private hour cannot read. Four times a year, on a morning you already keep, rename the note with the quarter and start a new one. Copy the location line and the five column names. Leave the old rows in the closed file. They stay in the same place, so a sentence from March can be found without scrolling it into the note you are writing now.
+              </p>
+              <p>
+                If that morning is taken, rename the file on the next evening you write a row, and put the archive date at the top of the new note. A missed quarter is a fact, in the same way a missed day is a fact. Do not rebuild old rows from memory so the archive looks complete. The weekly meeting with the open note stays on{" "}
+                <Link href="/blog-forex-performance-review-dubai">the performance review</Link>. It does not become a second archive.
+              </p>
+
+              <h2>A blank week, written as a template</h2>
+              <p>
+                This is a blank, not a person&apos;s week. Monday, missing. Tuesday, 21:15 GST, demo, EUR/USD, followed yes, one sentence about the swing you marked. Wednesday, missing. Thursday, missing. Friday, no ticket, so no row. The missing lines are what a full diary produces. They are not a reason to add columns, and they are not a reason to skip the file on the evening you did sit down. If a whole month looks like those missing lines, the next conversation is the booking, which is{" "}
+                <Link href="/blog-return-private-forex-mentorship-dubai">returning to private forex mentorship after a gap</Link>. The system on this page stays as it is.
               </p>
 
               <h2>Ask for the file to be read with you</h2>

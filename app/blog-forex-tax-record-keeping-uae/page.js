@@ -59,7 +59,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-01",
   type: "BlogPosting",
 });
 
@@ -91,7 +91,7 @@ export default function ForexTaxRecordKeepingPost() {
             <div className="blog-article">
               <span className="eyebrow">RECORD-KEEPING</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · 13 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 1 Dec 2026 · 15 min read" />
 
               <p>
                 This page is education about a filing habit. It is not tax advice, not a reading of UAE law, and not a statement of what any person or company owes. Executives, founders, and family offices in Dubai already know that a chart and a filing calendar are different rooms. The teacher is{" "}
@@ -188,6 +188,19 @@ export default function ForexTaxRecordKeepingPost() {
               <p>
                 Nothing on this page tells you how to treat that fee, a swap, a spread, or a result in dirhams. Those words belong in the conversation with the adviser, with the statements in front of them. The class can still teach the spread as a cost on the ticket. That lesson is{" "}
                 <Link href="/blog-forex-spreads-swaps-pip-value-uae">spreads, swaps, and pip value</Link>. It is not a tax worksheet.
+              </p>
+
+              <h2>A year-end index, without a total</h2>
+              <p>
+                When the calendar year is closing, copy twelve month names onto the front of the folder. Next to each, write filed, not received, or demo. A demo export does not sit in the live year. Do not add a dirham total. Do not write a rate, a form name, or a guess about what a person or a company owes. If a month is blank, the blank is the fact an adviser needs. Filling it from memory makes the folder worse.
+              </p>
+              <p>
+                Some statements print a server date that is not Gulf Standard Time. Write the date on the file, and write the Gulf Standard Time date beside it when you have converted it. Say which clock is which. UAE clocks do not move in summer. That fact does not place the broker&apos;s server in Dubai. The class will not choose the clock. An adviser who already knows the entity can ask. A candle can show the same kind of difference, which is noted in{" "}
+                <Link href="/blog-candlestick-patterns">candlestick patterns</Link>. The statement folder is still the broker&apos;s document, not a chart lesson.
+              </p>
+              <p>
+                Executives who keep several markets on one watchlist should not file a share statement, a gold statement, and a currency statement as one story. Same index, separate lines, same rule: the document the broker issued, named by month. Which of those symbols a private hour should open is a different decision, in{" "}
+                <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for a private forex hour</Link>. The folder does not make that choice, and it does not rank the markets.
               </p>
 
               <h2>Bring the chart, and leave the folder at home</h2>

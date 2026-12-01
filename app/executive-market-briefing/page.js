@@ -58,6 +58,9 @@ export default function ExecutiveMarketBriefingPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "Event",
+          // The page publishes a start time, Gopi Chandran as the person in the room,
+          // and the site image. It does not publish an end time or a fee, so endDate
+          // and offers are omitted rather than filled with a guess.
           name: "Executive Market Briefing",
           startDate: "2026-12-03T19:30:00+04:00",
           eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
@@ -65,6 +68,12 @@ export default function ExecutiveMarketBriefingPage() {
           description,
           url: absoluteUrl(path),
           inLanguage: "en-AE",
+          image: [`${SITE.url}/og-image.png`],
+          performer: {
+            "@type": "Person",
+            name: "Gopi Chandran",
+            url: absoluteUrl("/gopi-chandran"),
+          },
           location: {
             "@type": "Place",
             name: "Dubai, UAE",
