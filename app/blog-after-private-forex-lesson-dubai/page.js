@@ -160,7 +160,7 @@ export default function AfterPrivateForexLessonPost() {
               <p>
                 Leave out the password, the account number, a photograph of an open position, and a list of other holdings. Wealth that already has an adviser stays in that conversation. The boundary is{" "}
                 <Link href="/blog-premium-executive-forex-mentorship-dubai">premium executive forex mentorship in Dubai</Link>. Broker statements, if you keep them for that adviser, stay in their own folder. That habit is{" "}
-                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping for UAE traders</Link>. It is education about papers. It is not tax advice, and those papers are not this note.
+                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping for UAE traders</Link>. Those papers stay in that folder. They do not go in this note.
               </p>
               <p>
                 Do not turn the four lines into a transcript. A private hour can cover a quote, a candle, and a swing. The note keeps the change you are meant to carry. The rest is still in the teaching. If the first sitting is still ahead of you, what to bring into the room is{" "}
@@ -195,7 +195,7 @@ export default function AfterPrivateForexLessonPost() {
                 <a href={whatsapp} target="_blank" rel="noopener noreferrer">
                   WhatsApp +971 55 904 7030
                 </a>
-                . You can also book a <Link href="/free-demo">free demo class</Link> if you have not yet seen how a live hour is taught. The academy is open 24/7. The classroom is in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. A 5.0 Google rating from 30+ reviews describes the academy. It is not a line in this note. How to read that listing is on the <Link href="/success-stories">reviews page</Link>.
+                . You can also book a <Link href="/free-demo">free demo class</Link> if you have not yet seen how a live hour is taught. The academy is open 24/7. The classroom is in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. A 5.0 Google rating from 30+ reviews describes the academy. How to read that listing is on the <Link href="/success-stories">reviews page</Link>.
               </p>
 
               <h2>Questions about the fifteen minutes</h2>

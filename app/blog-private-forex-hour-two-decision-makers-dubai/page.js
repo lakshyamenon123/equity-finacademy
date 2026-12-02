@@ -166,7 +166,7 @@ export default function TwoDecisionMakersPost() {
 
               <h2>Where the hour sits when the week is split</h2>
               <p>
-                The classroom is in Dubai, UAE. Marketing pages do not print a floor or a building name. If both of you can be in the room, an in-person hour is straightforward. If one desk is in DIFC or Business Bay and the other evening is on Palm Jumeirah or in the Marina, name the constraint. A weeknight drive that one of you will cancel is a poor plan. Take the hour online, or pick a time both diaries already survive.
+                The classroom is in Dubai, UAE. If both of you can be in the room, an in-person hour is straightforward. If one desk is in DIFC or Business Bay and the other evening is on Palm Jumeirah or in the Marina, name the constraint. A weeknight drive that one of you will cancel is a poor plan. Take the hour online, or pick a time both diaries already survive.
               </p>
               <p>
                 Abu Dhabi is the same rule at a longer distance. If one of you is in the capital for part of the week, say which days, and do not book a Dubai room on a day that person is not in the city. Online study uses Gulf Standard Time. The capital page, for a reader who is based there rather than splitting the week, is{" "}
@@ -194,7 +194,7 @@ export default function TwoDecisionMakersPost() {
                 <a href={whatsapp} target="_blank" rel="noopener noreferrer">
                   WhatsApp +971 55 904 7030
                 </a>
-                . A <Link href="/free-demo">free demo class</Link> is the way to see the teaching before a longer booking. The academy is open 24/7. The classroom is in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. A 5.0 Google rating from 30+ reviews describes the academy. It is not a comment on a partnership. How to read that listing is on the <Link href="/success-stories">reviews page</Link>.
+                . A <Link href="/free-demo">free demo class</Link> is the way to see the teaching before a longer booking. The academy is open 24/7. The classroom is in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. A 5.0 Google rating from 30+ reviews describes the academy. How to read that listing is on the <Link href="/success-stories">reviews page</Link>.
               </p>
 
               <h2>Questions when two people will attend</h2>

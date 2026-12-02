@@ -27,7 +27,7 @@ const investingFaq = [
   },
   {
     q: "I am in Abu Dhabi, the Marina, or Business Bay. Is near me the classroom?",
-    text: "The in-person classroom is in Dubai, UAE. If the drive is unrealistic, take the same hour online on Gulf Standard Time. Ask for directions on WhatsApp after a time is agreed. The marketing pages do not print a floor or a building name.",
+    text: "The in-person classroom is in Dubai, UAE. If the drive is unrealistic, take the same hour online on Gulf Standard Time. Ask for directions on WhatsApp after a time is agreed.",
   },
 ];
 
