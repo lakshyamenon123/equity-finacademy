@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { findUaeMobile } from "../lib/phone";
 import { submitLead } from "../lib/leadOffers";
-import { enquiryText, whatsappHref } from "../lib/whatsapp";
+import { leadHandoffText, openLeadWhatsApp, whatsappHref } from "../lib/whatsapp";
 
 // Two required fields (name and WhatsApp) and one optional choice. Every
 // submission goes to /api/leads so it reaches the daily lead report.
@@ -14,7 +14,6 @@ export default function ShortLeadForm({
   optionLabel = "Preference (optional)",
   submitLabel = "Send",
   successText = "Thank you. The academy will reply on WhatsApp.",
-  whatsappIntro = "",
   onSuccess,
   children,
 }) {
@@ -41,29 +40,32 @@ export default function ShortLeadForm({
     const result = await submitLead({ name, phone: phoneValue, interest, message });
     setPending(false);
     const href = whatsappHref(
-      whatsappIntro
-        ? [whatsappIntro, `Name: ${name}`, message].filter(Boolean).join("\n")
-        : enquiryText({ name, phone: phoneValue, interest, message })
+      leadHandoffText({
+        name: name.trim(),
+        phone: phoneValue,
+        interest,
+        choice,
+      })
     );
     if (result.ok) {
       setThanksHref(href);
       setDone(true);
       setStatus(successText);
       if (onSuccess) onSuccess({ name: name.trim(), phone: phoneValue, choice });
+      openLeadWhatsApp(href);
       return;
     }
     setFallbackHref(href);
     setStatus(result.error || "The form could not be sent just now. Send the same details on WhatsApp instead.");
   }
 
-  if (done && children) return children;
-
   if (done) {
     return (
       <div className="offer-success" role="status">
-        <p>{successText}</p>
+        {children || <p>{successText}</p>}
+        <p>If WhatsApp did not open, press Send on WhatsApp.</p>
         <a className="btn btn-primary" href={thanksHref} target="_blank" rel="noopener noreferrer">
-          Continue on WhatsApp
+          Send on WhatsApp
         </a>
       </div>
     );
@@ -109,7 +111,7 @@ export default function ShortLeadForm({
       ) : null}
       {fallbackHref ? (
         <a className="btn btn-outline" href={fallbackHref} target="_blank" rel="noopener noreferrer">
-          Continue on WhatsApp
+          Send on WhatsApp
         </a>
       ) : null}
     </form>

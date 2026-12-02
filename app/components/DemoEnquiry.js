@@ -5,7 +5,7 @@ import { TIME_SLOTS } from "../lib/booking";
 import { markDemoPromptSeen } from "../lib/demoPrompt";
 import { INTEREST_FREE_DEMO, submitLead } from "../lib/leadOffers";
 import { findUaeMobile } from "../lib/phone";
-import { whatsappHref } from "../lib/whatsapp";
+import { leadHandoffText, openLeadWhatsApp, whatsappHref } from "../lib/whatsapp";
 
 const FORMATS = ["Private one-to-one", "Small group"];
 
@@ -51,20 +51,19 @@ export default function DemoEnquiry({ id = "demo-enquiry" }) {
     const result = await submitLead(payload);
     setPending(false);
     const href = whatsappHref(
-      [
-        "Hi, I would like to book a free demo class.",
-        `Name: ${payload.name}`,
-        `Mobile: ${phoneValue}`,
-        `Preferred time: ${timeLabel(time)}`,
-        format ? `Format: ${format}` : "",
-      ]
-        .filter(Boolean)
-        .join("\n")
+      leadHandoffText({
+        name: payload.name,
+        phone: phoneValue,
+        interest: INTEREST_FREE_DEMO,
+        choice: format,
+        time: timeLabel(time),
+      })
     );
     if (result.ok) {
       markDemoPromptSeen();
       setThanksHref(href);
       setDone(true);
+      openLeadWhatsApp(href);
       return;
     }
     setFallbackHref(href);
@@ -75,11 +74,11 @@ export default function DemoEnquiry({ id = "demo-enquiry" }) {
     return (
       <div className="offer-success" role="status">
         <p>
-          <strong>Thank you, {name.trim()}.</strong> Your free demo request is saved. Message the academy on WhatsApp and
-          they will confirm a time.
+          <strong>Thank you, {name.trim()}.</strong> Your free demo request is saved. If WhatsApp did not open, press Send
+          on WhatsApp.
         </p>
         <a className="btn btn-primary" href={thanksHref} target="_blank" rel="noopener noreferrer">
-          Continue on WhatsApp
+          Send on WhatsApp
         </a>
       </div>
     );
@@ -137,7 +136,7 @@ export default function DemoEnquiry({ id = "demo-enquiry" }) {
       ) : null}
       {fallbackHref ? (
         <a className="btn btn-outline" href={fallbackHref} target="_blank" rel="noopener noreferrer">
-          Continue on WhatsApp
+          Send on WhatsApp
         </a>
       ) : null}
     </form>
