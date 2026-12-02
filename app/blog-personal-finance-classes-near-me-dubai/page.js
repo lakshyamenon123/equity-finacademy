@@ -13,12 +13,12 @@ import PostCta from "../components/PostCta";
 const path = "/blog-personal-finance-classes-near-me-dubai";
 const headline = "Personal Finance Classes Near Me in Dubai: Budget Class or Market Class?";
 const description =
-  "Personal finance classes near me in Dubai usually mean a budget hour. This page says when you want that, and when you want a live chart class instead.";
+  "Personal finance classes near me in Dubai are often a budget hour. If you want a live chart class instead, book a free demo in Dubai or online. From AED 1,500.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Personal Finance Classes Near Me in Dubai",
+  title: "Personal Finance Classes Near Me in Dubai | Free Demo",
   description,
   keywords:
     "personal finance classes near me Dubai, budgeting classes near me Dubai, stock trading classes near me Dubai, investing classes near me Dubai, forex classes Dubai",
@@ -31,7 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-10",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-02",
 });
 
 export default function PersonalFinanceClassesNearMePost() {

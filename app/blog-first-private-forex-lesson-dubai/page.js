@@ -196,7 +196,7 @@ export default function FirstPrivateForexLessonPost() {
                 <li>The single question for the next hour, written in one sentence.</li>
               </ul>
               <p>
-                A longer coaching relationship, across several weeks rather than one sitting, is described in <Link href="/blog-personal-forex-coaching-uae">personal forex coaching in the UAE</Link>. Lifetime WhatsApp with the instructor after the course belongs to the advanced track. It is not added to a first beginner hour. The six checks before you pay for a longer booking are on <Link href="/why-choose-us">the enrolment checklist</Link>.
+                Write those answers down in the fifteen minutes after the hour, so the next sitting does not restart. That note is <Link href="/blog-after-private-forex-lesson-dubai">the fifteen minutes after a private forex lesson</Link>. A longer coaching relationship, across several weeks rather than one sitting, is described in <Link href="/blog-personal-forex-coaching-uae">personal forex coaching in the UAE</Link>. Lifetime WhatsApp with the instructor after the course belongs to the advanced track. It is not added to a first beginner hour. The six checks before you pay for a longer booking are on <Link href="/why-choose-us">the enrolment checklist</Link>.
               </p>
 
               <h2>How to book the first hour</h2>

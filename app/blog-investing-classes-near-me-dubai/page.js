@@ -3,22 +3,38 @@ import Footer from "../components/Footer";
 import JsonLd from "../components/JsonLd";
 import YouTubeSection from "../components/YouTubeSection";
 import AcademyLinks from "../components/AcademyLinks";
+import FaqList from "../components/FaqList";
 import Link from "next/link";
 import AuthorByline from "../components/AuthorByline";
 import { pageMetadata } from "../lib/seo";
-import { articleSchema, breadcrumbSchema, localAcademySchema } from "../lib/schema";
+import { articleSchema, breadcrumbSchema, faqPageSchema, localAcademySchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai";
 const description =
-  "A live class in Dubai, UAE, on forex, a share, or gold. Private or group, in the room or online. See the hour in a free demo before you travel. From AED 1,500.";
+  "Investing classes near me in Dubai: book a free demo class. Forex, a share, or gold. Private or small group, in Dubai or online. From AED 1,500.";
+
+const investingFaq = [
+  {
+    q: "Do you teach investing classes in Dubai?",
+    text: "Yes. The published course is forex. The same MetaTrader 5 work can open a share, an index, or gold when you name that symbol. Private or small group, in person in Dubai, UAE, or online across the UAE. Book a free demo class to see the hour. Training starts from AED 1,500. The fee for your format is quoted when you enquire.",
+  },
+  {
+    q: "Is the free demo class the paid course?",
+    text: "No. A free demo class is a chance to see how a live hour is taught before you enrol. It is not a promise of a result. The course fee is quoted in AED when you enquire, and it is separate from any broker balance.",
+  },
+  {
+    q: "I am in Abu Dhabi, the Marina, or Business Bay. Is near me the classroom?",
+    text: "The in-person classroom is in Dubai, UAE. If the drive is unrealistic, take the same hour online on Gulf Standard Time. Ask for directions on WhatsApp after a time is agreed.",
+  },
+];
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Free Demo Class",
+  title: "Investing Classes Near Me in Dubai | Free Demo",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -31,13 +47,14 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-02",
 });
 
 export default function InvestingClassesNearMePost() {
   return (
     <>
       <JsonLd data={postSchema} />
+      <JsonLd data={faqPageSchema(investingFaq)} />
       <JsonLd data={localAcademySchema({ description, path })} />
       <JsonLd
         data={breadcrumbSchema([
@@ -62,7 +79,7 @@ export default function InvestingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">INVESTING CLASSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="3 Nov 2026 · 8 min read" />
+              <AuthorByline detail="3 Nov 2026 · updated 2 Dec 2026 · 9 min read" />
 
               <p>
                 A phone in Dubai that searches for investing classes near me gets a mixed map. One pin is a stock course. Another is a forex academy. A third is a chat that posts trades. The pin can tell you the place is in the city. It cannot tell you which market the hour is about, or whether anyone will look at your chart.
@@ -167,6 +184,8 @@ export default function InvestingClassesNearMePost() {
                 <Link href="/contact">contact page</Link>.
               </p>
 
+              <h2>Questions from a near-me search</h2>
+              <FaqList items={investingFaq} />
               <AcademyLinks lead="When the subject is forex and you are ready for a seat, the school pages are the" />
               <PostCta path="/blog-investing-classes-near-me-dubai" />
             </div>
