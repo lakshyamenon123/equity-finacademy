@@ -38,6 +38,14 @@ const recordsFaq = [
     q: "Can a class in Dubai look at the statement folder?",
     text: "A private hour can look at one symbol on a practice chart. It is a poor use of the hour to sort a year of statements. Bring the index if you want to show that the folder exists. Leave the password, the company books, and the tax question outside the room. The fee for the hour is quoted in AED when you enquire.",
   },
+  {
+    q: "The broker statement is in US dollars. Do I convert it here?",
+    text: "No. Save the file in the currency the broker printed. On the index line, write the currency name as it appears, for example USD or AED. Do not type a converted total into the folder. Whether a rate belongs in any later conversation is a question for the adviser who already knows the entity. The class does not choose a rate.",
+  },
+  {
+    q: "The broker sent a CSV and a PDF for the same month. Which file do I keep?",
+    text: "Keep both, under the same month, and write which file you would hand to an adviser. Do not delete the PDF because the CSV is easier to open, and do not retype the CSV into a new workbook and throw the original away. The index can say PDF and CSV for that month. The academy does not need either file in order to teach a chart.",
+  },
 ];
 
 const brokerEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
@@ -59,7 +67,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-02",
   type: "BlogPosting",
 });
 
@@ -91,7 +99,7 @@ export default function ForexTaxRecordKeepingPost() {
             <div className="blog-article">
               <span className="eyebrow">RECORD-KEEPING</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · updated 1 Dec 2026 · 15 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 2 Dec 2026 · 18 min read" />
 
               <p>
                 This page is education about a filing habit. It is not tax advice, not a reading of UAE law, and not a statement of what any person or company owes. Executives, founders, and family offices in Dubai already know that a chart and a filing calendar are different rooms. The teacher is{" "}
@@ -201,6 +209,44 @@ export default function ForexTaxRecordKeepingPost() {
               <p>
                 Executives who keep several markets on one watchlist should not file a share statement, a gold statement, and a currency statement as one story. Same index, separate lines, same rule: the document the broker issued, named by month. Which of those symbols a private hour should open is a different decision, in{" "}
                 <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for a private forex hour</Link>. The folder does not make that choice, and it does not rank the markets.
+              </p>
+
+              <h2>Name the files so a later month can still sort them</h2>
+              <p>
+                A folder of downloads called &quot;statement final&quot; and &quot;statement final 2&quot; fails in March, when you can no longer tell which file is January. Use one pattern and keep it. Year, month, and what the file is: 2026-03-statement, 2026-03-deposits, 2026-03-withdrawals. If the broker sent both a PDF and a CSV, add the ending the broker used, and keep both. Do not rename the file after you have retyped it. The original name can sit in the index if you need it. The saved name is for you.
+              </p>
+              <p>
+                One login, one year folder. A second login, including a demo, gets its own folder even when the firm is the same. Write the legal name of the firm once, on the index, not in every file name. If the name on the account changes, start a new index line and keep the old files. Do not overwrite a month because the letterhead looks newer.
+              </p>
+
+              <h2>A twenty-minute close, once a month</h2>
+              <p>
+                Pick a date you already keep, such as the first quiet evening after the month ends, and stop at twenty minutes. The close is filing. It is not a review of whether the trades were wise. That conversation, if you want it, belongs in the journal and in{" "}
+                <Link href="/blog-forex-performance-review-dubai">the weekly performance review</Link>.
+              </p>
+              <ol>
+                <li>Download the documents the broker issued for that month. If a document was not issued, write &quot;not received&quot; on the index. Do not rebuild the month from the platform&apos;s screen.</li>
+                <li>Save them in the year folder with the names above. PDF and CSV both stay.</li>
+                <li>Update the six lines: account name, firm, demo or live, cash in and out, statement, and where the folder lives.</li>
+                <li>Read the legal name once. If it is not the name you expected, that is the fact to write down. Do not correct it inside the PDF.</li>
+                <li>Stop. Do not add a dirham total, a rate, or a sentence about what a person or a company might owe.</li>
+              </ol>
+              <p>
+                If the twenty minutes are missed, do the close on the next evening you open the folder. Write the date you actually filed. A late file is still the broker&apos;s document. A file you reconstructed from memory is not.
+              </p>
+
+              <h2>The currency printed on the statement is a label</h2>
+              <p>
+                Some accounts are denominated in US dollars, some in euros, some in dirhams. The folder keeps the currency the statement prints. Write that word on the index. If you also think about the same money in dirhams, leave the conversion out of this folder. A rate, and whether any conversion belongs in a later meeting, is for the adviser who already knows the entity.
+              </p>
+              <p>
+                A currency you already live with, such as income or a cost in a foreign currency, is a different list. That list, for a reader in the capital, is{" "}
+                <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The cost of a spread or a swap, as a chart lesson rather than as a filing, is{" "}
+                <Link href="/blog-forex-spreads-swaps-pip-value-uae">spreads, swaps, and pip value</Link>. Neither page turns the statement folder into a worksheet.
+              </p>
+              <p>
+                Executives who keep the folder and the journal on the same laptop should still use two places. The journal row you write the same evening, including the four lines immediately after a private sitting, is{" "}
+                <Link href="/blog-after-private-forex-lesson-dubai">the fifteen minutes after a private forex lesson</Link>. Those lines do not cite a statement, and the statement does not cite those lines.
               </p>
 
               <h2>Bring the chart, and leave the folder at home</h2>

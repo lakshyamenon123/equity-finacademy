@@ -15,7 +15,7 @@ import { VIDEOS } from "./lib/videos";
 export const metadata = pageMetadata({
   title: "Forex Classes in Dubai, UAE | Private & Group",
   description:
-    "Private and group forex classes in Dubai and across the UAE, in the room or online. Free demo. Training from AED 1,500 at Equity Fin Academy.",
+    "Investing and forex classes in Dubai, UAE. Private or group, in the room or online. Book a free demo class. Training from AED 1,500.",
   keywords:
     "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
   path: "/",

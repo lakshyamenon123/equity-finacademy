@@ -38,6 +38,14 @@ const journalFaq = [
     q: "Can I bring this file to a private hour?",
     text: "Yes. Bring the last few rows, the symbol, and whether the book was demo or live. Leave the password, the account number, and any company ledger out of the note. The hour can read the sentence you wrote. It does not need the rest of your affairs. The fee is quoted in AED when you enquire.",
   },
+  {
+    q: "I watched the chart and placed no ticket. Is that a missing row?",
+    text: "No. Missing means you did not write, or you did not sit down. A session with no ticket is still a row: the time in Gulf Standard Time, the book, the symbol, whether you followed the plan to stay flat, and one sentence. No ticket is a fact about the session. It is not a gap in the file.",
+  },
+  {
+    q: "What do I copy into the message before a private hour?",
+    text: "Three lines, not the whole file. The symbol, demo or live, and the sentence from the latest row you want read. Add the time you can keep. Leave the password, the account number, and any company ledger out. The fee is quoted in AED when you enquire.",
+  },
 ];
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
@@ -59,7 +67,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-02",
   type: "BlogPosting",
 });
 
@@ -91,7 +99,7 @@ export default function TradingJournalSystemPost() {
             <div className="blog-article">
               <span className="eyebrow">JOURNAL</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · updated 1 Dec 2026 · 14 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 2 Dec 2026 · 17 min read" />
 
               <p>
                 A busy professional in Dubai does not fail at a journal because the columns were too few. The file was in three places, the row was promised for Sunday, and Sunday already belonged to the company. This page is the system that can survive that week. It is one file, five columns, and a rule for when the line is written. It is not a new strategy.
@@ -201,6 +209,41 @@ export default function TradingJournalSystemPost() {
               <p>
                 This is a blank, not a person&apos;s week. Monday, missing. Tuesday, 21:15 GST, demo, EUR/USD, followed yes, one sentence about the swing you marked. Wednesday, missing. Thursday, missing. Friday, no ticket, so no row. The missing lines are what a full diary produces. They are not a reason to add columns, and they are not a reason to skip the file on the evening you did sit down. If a whole month looks like those missing lines, the next conversation is the booking, which is{" "}
                 <Link href="/blog-return-private-forex-mentorship-dubai">returning to private forex mentorship after a gap</Link>. The system on this page stays as it is.
+              </p>
+
+              <h2>Twelve minutes, in order</h2>
+              <p>
+                A short evening fails when the first minute is spent choosing a template. Use the clock. If you finish early, stop. Do not add a column because time remains.
+              </p>
+              <ol>
+                <li>Minute 0 to 1. Open the one file. If you cannot, the location line at the top is wrong. Fix that line before you write a trade.</li>
+                <li>Minute 1 to 3. Date and time in Gulf Standard Time, and demo or live.</li>
+                <li>Minute 3 to 5. One symbol. If you touched a second symbol, it is a second row or it waits until tomorrow.</li>
+                <li>Minute 5 to 7. Followed: yes or no, against the plan line you wrote before the session. If there was no plan line, the answer is no.</li>
+                <li>Minute 7 to 11. One sentence you could read next week with the chart closed.</li>
+                <li>Minute 11 to 12. Save, then close the platform if it is still open. The row is finished when the file is saved, not when you feel finished.</li>
+              </ol>
+              <p>
+                A drive home from DIFC, Business Bay, the Marina, or Palm Jumeirah is not one of those minutes. Write when you are stopped. The same is true of a week spent partly in Abu Dhabi: the clock is still Gulf Standard Time, and the file is still the one file.
+              </p>
+
+              <h2>A session with no ticket is still a row</h2>
+              <p>
+                Missing is reserved for a day you did not write. If you sat down, watched one symbol, and placed nothing, write the row. The sentence can be &quot;No ticket. The plan was to stay flat, and I stayed flat.&quot; Or it can be &quot;No ticket. I had no plan line, so followed is no.&quot; Treating that evening as a blank teaches the weekly review that you were absent. You were not.
+              </p>
+              <p>
+                Four shapes cover most of &quot;followed: no&quot; without turning the sentence into a new method. The stop was moved after the click. The size was changed after the click. A second symbol was opened. There was no plan line before the click. Pick the one that happened. If two happened, write the one you would want read aloud in the next private hour, and leave the other for the next row if it is still true.
+              </p>
+
+              <h2>Copy three lines, not the archive</h2>
+              <p>
+                The private hour can read a sentence. It cannot read a year. Before you book, copy three lines into the message: the symbol, demo or live, and the sentence from the row you want discussed. Add two times you can keep. The shape of that sitting is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. The fifteen minutes immediately after the sitting, which is how the next row starts, is{" "}
+                <Link href="/blog-after-private-forex-lesson-dubai">the note after a private forex lesson</Link>. If two people who already decide together will both be present, say so in that same message. That booking is{" "}
+                <Link href="/blog-private-forex-hour-two-decision-makers-dubai">a private forex hour for two decision-makers</Link>.
+              </p>
+              <p>
+                Do not paste the broker statement under the three lines. Statements live in the other folder, described on the record-keeping page. The journal remains the decision. The statement remains the document the broker produced.
               </p>
 
               <h2>Ask for the file to be read with you</h2>

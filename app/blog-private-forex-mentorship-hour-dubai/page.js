@@ -107,7 +107,8 @@ export default function PrivateMentorshipHourPost() {
 
               <h2>One student, one chart, one question</h2>
               <p>
-                A private hour is you and the mentor. There is no audience and no second student unless you booked a group. If a colleague wants to listen, that is a different booking. Say so before the time is held. The classroom is in Dubai, UAE. Online, the same hour is live on Gulf Standard Time from any emirate. Ask for directions on WhatsApp after a time is agreed.
+                A private hour is you and the mentor. There is no audience and no second student unless you booked a group. If a colleague wants to listen, that is a different booking. Say so before the time is held. Two people who already decide together, and who want the same chart, should read{" "}
+                <Link href="/blog-private-forex-hour-two-decision-makers-dubai">a private forex hour for two decision-makers</Link> before they write. The classroom is in Dubai, UAE. Online, the same hour is live on Gulf Standard Time from any emirate. Ask for directions on WhatsApp after a time is agreed.
               </p>
               <p>
                 The published tracks are still the two on the <Link href="/courses">courses page</Link>: Basic to Intermediate, or Advanced Institutional Strategies if you can already mark a swing. A title does not move you past the quote, the candle, or the swing. The school page for a longer relationship, across more than one sitting, is{" "}
