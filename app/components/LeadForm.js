@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { findUaeMobile } from "../lib/phone";
-import { enquiryText, whatsappHref } from "../lib/whatsapp";
+import { leadHandoffText, openLeadWhatsApp, whatsappHref } from "../lib/whatsapp";
 
 const INTERESTS = ["Private one-to-one", "Group cohort", "Live trading sessions", "Not sure yet"];
 
@@ -13,7 +13,9 @@ export default function LeadForm({ compact = false, id = "lead-form" }) {
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState("");
   const [fallbackHref, setFallbackHref] = useState("");
+  const [thanksHref, setThanksHref] = useState("");
   const [pending, setPending] = useState(false);
+  const [done, setDone] = useState(false);
 
   async function onSubmit(event) {
     event.preventDefault();
@@ -33,6 +35,14 @@ export default function LeadForm({ compact = false, id = "lead-form" }) {
       message,
       page: typeof window !== "undefined" ? window.location.pathname : "",
     };
+    const href = whatsappHref(
+      leadHandoffText({
+        name: name.trim(),
+        phone: phoneValue,
+        interest,
+        message: message.trim(),
+      })
+    );
     try {
       const response = await fetch("/api/leads", {
         method: "POST",
@@ -41,24 +51,34 @@ export default function LeadForm({ compact = false, id = "lead-form" }) {
       });
       const data = await response.json().catch(() => ({}));
       if (data.ok) {
-        setStatus("Enquiry received. The academy will reply by phone or WhatsApp.");
-        setName("");
-        setPhone("");
-        setMessage("");
+        setThanksHref(href);
+        setDone(true);
+        setStatus("Thank you. Your enquiry is saved. If WhatsApp did not open, press Send on WhatsApp.");
+        openLeadWhatsApp(href);
         return;
       }
-      const href = whatsappHref(enquiryText(payload));
       setFallbackHref(href);
       setStatus(
         data.error ||
           "This enquiry is not stored on the site yet. Send it on WhatsApp and the academy can reply there."
       );
     } catch {
-      setFallbackHref(whatsappHref(enquiryText(payload)));
+      setFallbackHref(href);
       setStatus("The enquiry form could not reach the server. Send it on WhatsApp instead.");
     } finally {
       setPending(false);
     }
+  }
+
+  if (done) {
+    return (
+      <div className="offer-success" id={id} role="status">
+        <p>{status}</p>
+        <a className="btn btn-primary" href={thanksHref} target="_blank" rel="noopener noreferrer">
+          Send on WhatsApp
+        </a>
+      </div>
+    );
   }
 
   return (
@@ -98,7 +118,7 @@ export default function LeadForm({ compact = false, id = "lead-form" }) {
       {status ? <p className="lead-status">{status}</p> : null}
       {fallbackHref ? (
         <a className="btn btn-outline" href={fallbackHref} target="_blank" rel="noopener noreferrer">
-          Continue on WhatsApp
+          Send on WhatsApp
         </a>
       ) : null}
     </form>

@@ -28,7 +28,7 @@ import {
 import { draftFromMessages, visitorNameFromText } from "../lib/leadCapture";
 import { OPEN_CHAT_EVENT } from "../lib/openChat";
 import { findUaeMobile } from "../lib/phone";
-import { SLOW_CHAT_REPLY, WHATSAPP_URL, pageWhatsappHref, whatsappHref } from "../lib/whatsapp";
+import { SLOW_CHAT_REPLY, WHATSAPP_URL, openLeadWhatsApp, pageWhatsappHref } from "../lib/whatsapp";
 
 const STARTER = {
   role: "assistant",
@@ -377,17 +377,20 @@ export default function EnquiryWidget() {
       },
       { warn: false }
     );
-    const href = bookingWhatsappHref({ name, interest, time });
+    const href = bookingWhatsappHref({ name, phone, interest, time });
     go("chat");
     pendingRef.current = false;
     setPending(false);
     setTyping(false);
     if (saved) {
-      pushMessages([bubble("assistant", confirmPrompt(name), { whatsapp: href })]);
+      pushMessages([
+        bubble("assistant", `${confirmPrompt(name)} If WhatsApp did not open, press Send on WhatsApp.`, { whatsapp: href }),
+      ]);
+      openLeadWhatsApp(href);
       return;
     }
     pushMessages([
-      bubble("assistant", `I couldn't store that number on the site. You can still WhatsApp Gopi Chandran's team to confirm your slot.`, {
+      bubble("assistant", `I couldn't store that number on the site. You can still send the same details on WhatsApp.`, {
         whatsapp: href,
       }),
     ]);
@@ -656,7 +659,7 @@ export default function EnquiryWidget() {
                   {linkify(message.content)}
                   {message.whatsapp ? (
                     <a className="assist-wa-btn" href={message.whatsapp} target="_blank" rel="noopener noreferrer">
-                      WhatsApp
+                      Send on WhatsApp
                     </a>
                   ) : null}
                 </div>

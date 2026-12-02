@@ -110,8 +110,7 @@ export default function ContactPage() {
                 interest={INTEREST_FEES}
                 options={["Private one-to-one", "Small group", "Online", "Not sure yet"]}
                 submitLabel="Send"
-                successText="Thank you. The academy will reply on WhatsApp, usually the same day."
-                whatsappIntro="Hello Equity Fin Academy, I would like the fees for forex training."
+                successText="Thank you. Your enquiry is saved. The academy will reply on WhatsApp, usually the same day."
               />
             </div>
           </div>

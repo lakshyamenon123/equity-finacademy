@@ -1,4 +1,4 @@
-import { whatsappHref } from "./whatsapp";
+import { leadHandoffText, whatsappHref } from "./whatsapp";
 
 // Weekly free demo slots, Dubai time (Gulf Standard Time, UTC+4).
 // `day` uses JavaScript's getUTCDay numbering (0 = Sunday). `time` is the
@@ -24,16 +24,15 @@ export function slotLabel(slot) {
   return `${slot.dayLabel} ${slot.hour} (Dubai time)`;
 }
 
-export function demoWhatsappHref({ name, slot, format }) {
+export function demoWhatsappHref({ name, phone, slot, format }) {
   return whatsappHref(
-    [
-      "Hi Gopi, I would like to book a free demo class.",
-      name ? `Name: ${name}` : "",
-      slot ? `Slot: ${slot}` : "",
-      format ? `Interest: ${format}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n")
+    leadHandoffText({
+      name,
+      phone,
+      interest: INTEREST_FREE_DEMO,
+      choice: format,
+      time: slot,
+    })
   );
 }
 

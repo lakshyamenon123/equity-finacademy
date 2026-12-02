@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { findUaeMobile } from "../lib/phone";
 import { DEMO_FORMATS, DEMO_SLOTS, INTEREST_FREE_DEMO, demoWhatsappHref, slotLabel, submitLead } from "../lib/leadOffers";
+import { openLeadWhatsApp } from "../lib/whatsapp";
 
 // Next calendar date of a weekday in Dubai (UTC+4), e.g. "Mon 30 Nov".
 function nextDubaiDate(day) {
@@ -21,6 +22,7 @@ export default function FreeDemoBooking() {
   const [status, setStatus] = useState("");
   const [whatsHref, setWhatsHref] = useState("");
   const [pending, setPending] = useState(false);
+  const [done, setDone] = useState(false);
 
   useEffect(() => {
     const next = {};
@@ -44,23 +46,32 @@ export default function FreeDemoBooking() {
       return;
     }
     const when = `${slotLabel(slot)}${dates[slot.id] ? `, next on ${dates[slot.id]}` : ""}`;
-    const href = demoWhatsappHref({ name: name.trim(), slot: when, format });
-    setWhatsHref(href);
-    // Open WhatsApp inside the click so browsers do not block the new tab.
-    const tab = window.open(href, "_blank");
-    if (tab) tab.opener = null;
+    const href = demoWhatsappHref({ name: name.trim(), phone: phoneValue, slot: when, format });
     setPending(true);
     const result = await submitLead(
       { name, phone: phoneValue, interest: INTEREST_FREE_DEMO, time: slot.time, message: `Slot: ${when}. Format: ${format}.` },
       { keepalive: true }
     );
     setPending(false);
-    setStatus(
-      result.ok
-        ? `Thank you. Your request for ${when} is saved. Send the WhatsApp message and the academy will confirm the slot.`
-        : "Send the WhatsApp message to confirm your slot. The academy replies there."
+    setWhatsHref(href);
+    if (result.ok) {
+      setDone(true);
+      setStatus(`Thank you. Your request for ${when} is saved. If WhatsApp did not open, press Send on WhatsApp.`);
+      openLeadWhatsApp(href);
+      return;
+    }
+    setStatus("Your request was not saved. Send it on WhatsApp and the academy can confirm the slot.");
+  }
+
+  if (done) {
+    return (
+      <div className="offer-success" id="free-demo-form" role="status">
+        <p>{status}</p>
+        <a className="btn btn-primary" href={whatsHref} target="_blank" rel="noopener noreferrer">
+          Send on WhatsApp
+        </a>
+      </div>
     );
-    if (!tab) setStatus((text) => `${text} If WhatsApp did not open, use the button below.`);
   }
 
   return (
@@ -111,7 +122,7 @@ export default function FreeDemoBooking() {
       ) : null}
       {whatsHref ? (
         <a className="btn btn-outline" href={whatsHref} target="_blank" rel="noopener noreferrer">
-          Open WhatsApp +971 55 904 7030
+          Send on WhatsApp
         </a>
       ) : null}
     </form>

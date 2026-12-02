@@ -1,4 +1,4 @@
-import { whatsappHref } from "./whatsapp";
+import { leadHandoffText, whatsappHref } from "./whatsapp";
 
 export const GREETING = "Hi";
 
@@ -75,13 +75,10 @@ export function bookingNote(interest, time) {
   return "";
 }
 
-export function bookingWhatsappHref({ name, interest, time }) {
-  const ask =
-    interest === INTEREST_MENTOR
-      ? "I'd like a free one-to-one meeting with mentor Gopi Chandran"
-      : "I'd like to book a free demo training class";
+export function bookingWhatsappHref({ name, phone, interest, time }) {
   const slot = cleanSlot(time);
-  return whatsappHref(`Hi, I'm ${name}. ${ask}.${slot ? ` Preferred time: ${slot}.` : ""}`);
+  const label = TIME_SLOTS.find((item) => item.value === slot)?.label || "";
+  return whatsappHref(leadHandoffText({ name, phone, interest, time: label }));
 }
 
 export function mentionsBookingOffer(text) {

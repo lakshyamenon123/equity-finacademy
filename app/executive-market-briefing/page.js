@@ -130,8 +130,7 @@ export default function ExecutiveMarketBriefingPage() {
                 options={["Seat in the room, Dubai", "Online seat"]}
                 optionLabel="Seat (optional)"
                 submitLabel="Register interest"
-                successText="Thank you. The academy will confirm your seat on WhatsApp +971 55 904 7030."
-                whatsappIntro="Hi Gopi, I would like a seat at the Executive Market Briefing on Thursday 3 December 2026 at 7:30 pm Dubai time."
+                successText="Thank you. Your seat request is saved. The academy will confirm it on WhatsApp +971 55 904 7030."
               />
             </div>
           </div>
