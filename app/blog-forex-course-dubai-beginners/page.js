@@ -194,6 +194,8 @@ export default function BeginnersCoursePost() {
                 everyone else.
               </p>
               <p>
+                The same beginner track, written as three blocks of about thirty days, is{" "}
+                <Link href="/blog-forex-course-beginners-first-90-days-dubai">what the first 90 days look like</Link>.
                 To ask about the next beginner cohort, <Link href="/contact">contact the academy</Link> or call{" "}
                 <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>

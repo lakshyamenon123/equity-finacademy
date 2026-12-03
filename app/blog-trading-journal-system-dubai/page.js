@@ -46,6 +46,10 @@ const journalFaq = [
     q: "What do I copy into the message before a private hour?",
     text: "Three lines, not the whole file. The symbol, demo or live, and the sentence from the latest row you want read. Add the time you can keep. Leave the password, the account number, and any company ledger out. The fee is quoted in AED when you enquire.",
   },
+  {
+    q: "Do I need a finished journal before a free demo class?",
+    text: "No. If a few rows already exist, copy the symbol and one sentence into the booking so the hour opens the chart you mean. If the file is empty, say so. The free demo shows how a class is taught. It does not grade a journal, and it is not the paid course. Training starts from AED 1,500 when you enrol.",
+  },
 ];
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
@@ -67,7 +71,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-03",
   type: "BlogPosting",
 });
 
@@ -99,7 +103,7 @@ export default function TradingJournalSystemPost() {
             <div className="blog-article">
               <span className="eyebrow">JOURNAL</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · updated 2 Dec 2026 · 17 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 3 Dec 2026 · 21 min read" />
 
               <p>
                 A busy professional in Dubai does not fail at a journal because the columns were too few. The file was in three places, the row was promised for Sunday, and Sunday already belonged to the company. This page is the system that can survive that week. It is one file, five columns, and a rule for when the line is written. It is not a new strategy.
@@ -244,6 +248,35 @@ export default function TradingJournalSystemPost() {
               </p>
               <p>
                 Do not paste the broker statement under the three lines. Statements live in the other folder, described on the record-keeping page. The journal remains the decision. The statement remains the document the broker produced.
+              </p>
+
+              <h2>The first fourteen evenings</h2>
+              <p>
+                A system that starts with a perfect template dies on evening four. Use a fortnight as a trial of the file, not as a trial of your trading. The job is to learn whether you can open the note when you are tired.
+              </p>
+              <ol>
+                <li>Evenings 1 and 2. Write the location line and the five column names. If you sat down, add one row. If you did not, write missing and the date in Gulf Standard Time.</li>
+                <li>Evenings 3 to 6. One symbol a night. A second symbol waits. Demo rows stay under the demo heading.</li>
+                <li>Evening 7. Before the weekly review, look at the platform history and see whether every live ticket has a row. You are counting gaps. You are not inventing a new column.</li>
+                <li>Evenings 8 to 13. Keep the twelve-minute clock. If a DIFC day, a site day, or a flight deletes the block, the next honest evening gets the word missing. Do not rebuild the lost day from memory on Sunday.</li>
+                <li>Evening 14. Read the fortnight once. If you cannot find Tuesday&apos;s sentence without scrolling through pictures, the location line is still wrong. Fix that line. Leave the columns as they are.</li>
+              </ol>
+              <p>
+                A fortnight of missing lines is a fact about the diary. It is a reason to read{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how to fit forex learning around a busy executive schedule</Link>, not a reason to add software. If the whole month stays blank, the next note is{" "}
+                <Link href="/blog-return-private-forex-mentorship-dubai">returning to private forex mentorship after a gap</Link>. The five columns do not change to make the gap look smaller.
+              </p>
+
+              <h2>Open the file before a free demo</h2>
+              <p>
+                A <Link href="/free-demo">free demo class</Link> is a look at how an hour is taught. It is not a journal workshop. If you already have rows, put three lines in the message: the symbol, demo or live, and the sentence you want read. If the note is empty, say that the file has just been started. The teacher can still open one chart. The demo does not need the archive, the password, or the broker statement. Statements live in the other folder, on{" "}
+                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits for UAE traders</Link>. That page is not tax advice.
+              </p>
+              <p>
+                After the demo, the same twelve minutes still apply. The four lines immediately after a paid private sitting are{" "}
+                <Link href="/blog-after-private-forex-lesson-dubai">the fifteen minutes after a private forex lesson</Link>. The words inside a single row, when you have more time than twelve minutes, are{" "}
+                <Link href="/blog-forex-trading-plan-uae">a forex trading plan and journal</Link>. The weekly meeting with the rows is{" "}
+                <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link>. The shared syllabus, if you want a group seat rather than a file read, is on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. Ask for the fee in AED for the format you named.
               </p>
 
               <h2>Ask for the file to be read with you</h2>

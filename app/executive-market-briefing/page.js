@@ -154,6 +154,8 @@ export default function ExecutiveMarketBriefingPage() {
               ))}
             </div>
             <p style={{ marginTop: 24 }}>
+              What to read and what to ask before you arrive is{" "}
+              <Link href="/blog-prepare-executive-market-briefing-dubai">how to prepare for the briefing</Link>.
               Prefer a private hour instead? <Link href="/free-demo">Book a free demo class</Link>, read about{" "}
               <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>, or message{" "}
               <a href={whatsappHref("Hi Gopi, I have a question about the Executive Market Briefing.")} target="_blank" rel="noopener noreferrer">

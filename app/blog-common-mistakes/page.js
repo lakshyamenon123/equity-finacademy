@@ -13,11 +13,12 @@ import PostCta from "../components/PostCta";
 const brokerEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 const headline = "7 Common Mistakes Beginner Forex Traders Make in the UAE";
+const description =
+  "The mistakes beginner forex traders in Dubai and the UAE repeat — from overleveraging to an unregulated broker — and how a structured class avoids them.";
 
 export const metadata = pageMetadata({
   title: "7 Beginner Forex Mistakes in the UAE | Equity Fin Academy",
-  description:
-    "The mistakes beginner forex traders in Dubai and the UAE repeat — from overleveraging to an unregulated broker — and how a structured class avoids them.",
+  description,
   keywords:
     "common forex trading mistakes UAE, beginner forex mistakes Dubai, forex trading pitfalls UAE, SCA regulated broker, mistakes new traders make Dubai",
   path: "/blog-common-mistakes",
@@ -26,7 +27,7 @@ export const metadata = pageMetadata({
 
 const postSchema = articleSchema({
   headline,
-  description: "The most common mistakes beginner forex traders make, and how to avoid them.",
+  description,
   path: "/blog-common-mistakes",
   datePublished: "2026-07-25",
   dateModified: "2026-11-09",

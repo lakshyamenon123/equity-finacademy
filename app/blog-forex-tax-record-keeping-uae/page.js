@@ -46,6 +46,10 @@ const recordsFaq = [
     q: "The broker sent a CSV and a PDF for the same month. Which file do I keep?",
     text: "Keep both, under the same month, and write which file you would hand to an adviser. Do not delete the PDF because the CSV is easier to open, and do not retype the CSV into a new workbook and throw the original away. The index can say PDF and CSV for that month. The academy does not need either file in order to teach a chart.",
   },
+  {
+    q: "Should I bring the statement folder to a free demo class?",
+    text: "No. A free demo is a look at how a live hour is taught, on a practice chart. Name the symbol you want opened, and say whether you are starting or already marking swings. Leave the statements, the password, and any filing question at home. The folder is for an adviser who already knows the entity. The demo is not that meeting, and it is not the paid course. Training starts from AED 1,500 when you enrol.",
+  },
 ];
 
 const brokerEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
@@ -67,7 +71,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-03",
   type: "BlogPosting",
 });
 
@@ -99,7 +103,7 @@ export default function ForexTaxRecordKeepingPost() {
             <div className="blog-article">
               <span className="eyebrow">RECORD-KEEPING</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · updated 2 Dec 2026 · 18 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 3 Dec 2026 · 22 min read" />
 
               <p>
                 This page is education about a filing habit. It is not tax advice, not a reading of UAE law, and not a statement of what any person or company owes. Executives, founders, and family offices in Dubai already know that a chart and a filing calendar are different rooms. The teacher is{" "}
@@ -247,6 +251,68 @@ export default function ForexTaxRecordKeepingPost() {
               <p>
                 Executives who keep the folder and the journal on the same laptop should still use two places. The journal row you write the same evening, including the four lines immediately after a private sitting, is{" "}
                 <Link href="/blog-after-private-forex-lesson-dubai">the fifteen minutes after a private forex lesson</Link>. Those lines do not cite a statement, and the statement does not cite those lines.
+              </p>
+
+              <h2>A blank month, so the habit is visible</h2>
+              <p>
+                This is a blank, not a person&apos;s account. Call the month March 2026. The broker issued a PDF statement and a CSV of the same history. No deposit confirmation arrived. You did not retype either file into a new workbook.
+              </p>
+              <ol>
+                <li>Save the PDF as 2026-03-statement and the CSV as 2026-03-history. Keep both. Write &quot;PDF and CSV&quot; on the index for March.</li>
+                <li>On the deposits line, write &quot;not received&quot;. Do not invent a transfer from memory because the platform screen shows a balance.</li>
+                <li>Copy the legal name and the currency the statement prints. If the letter says USD, the index says USD. Do not add a dirham total beside it.</li>
+                <li>Write demo or live. If this login is the practice book, it does not go in the live year folder.</li>
+                <li>Stop at twenty minutes. The month is filed when the files are saved and the six lines are filled, including the blanks.</li>
+              </ol>
+              <p>
+                If April&apos;s email never arrives, April stays &quot;not received&quot; until the broker sends it. Chasing the document is your job. Rebuilding April from a screenshot is not filing. The class will not reconstruct it for you.
+              </p>
+
+              <h2>Three places, and a file lives in one of them</h2>
+              <p>
+                A laptop that holds everything in one folder fails the first time an adviser, a mentor, and you all need a different page. Use three places. A file moves into one of them. It does not get copied into the other two to be helpful.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Place</th>
+                      <th>What belongs there</th>
+                      <th>What stays out</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Journal</td>
+                      <td>The row you wrote: time, symbol, whether you followed the plan, one sentence.</td>
+                      <td>The broker PDF, a password, a dirham total you calculated for a filing.</td>
+                    </tr>
+                    <tr>
+                      <td>Statement folder</td>
+                      <td>Documents the broker issued, named by month, plus the one-page index.</td>
+                      <td>Your opinion of the trade, the course receipt, company ledgers.</td>
+                    </tr>
+                    <tr>
+                      <td>Course papers</td>
+                      <td>A fee document for the academy, in AED, if you received one.</td>
+                      <td>Broker statements and journal rows. The fee is not a trade.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                The journal system, including the five columns a short evening can finish, is{" "}
+                <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals in Dubai</Link>. The lines you write before the session are{" "}
+                <Link href="/blog-forex-trading-plan-uae">a forex trading plan and journal</Link>. The meeting with the rows, once a week, is{" "}
+                <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link>. The firm&apos;s legal name, before you trust a nickname, is{" "}
+                <Link href="/blog-forex-broker-due-diligence-uae">a forex broker checklist for the UAE</Link>. Founders who still mix company cash with a learning balance should read{" "}
+                <Link href="/blog-forex-trading-business-owners-uae">forex education for business owners</Link> before a trading login is treated as an operating account.
+              </p>
+
+              <h2>A free demo looks at a chart, not at the folder</h2>
+              <p>
+                Book a <Link href="/free-demo">free demo class</Link> when you want to see how a live hour is taught. Bring one symbol and one question about that chart. Do not attach March. A private hour after you enrol can still refuse the year of PDFs. The agenda of a paid sitting is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. The two tracks are on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The figure for your format is quoted when you enquire. The broker balance is a separate amount, and this page does not tell you how to treat it.
               </p>
 
               <h2>Bring the chart, and leave the folder at home</h2>

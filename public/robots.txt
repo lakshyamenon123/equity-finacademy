@@ -54,8 +54,7 @@ Allow: /_next/static/chunks/
 Disallow: /_next/static/media/
 
 # /favicon.ico is the icon beside results. It is allowed, it returns 200 as
-# an icon file, it is not in the sitemap, and the response sends
-# X-Robots-Tag: noindex so the file URL is not treated as a page.
+# an icon file, it is not in the sitemap, and it is not sent with noindex.
 # /apple-touch-icon.png, /og-image.png, and /mentor.jpg are images, not pages.
 # They stay out of the sitemap and are sent with noindex.
 Allow: /favicon.ico

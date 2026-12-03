@@ -195,7 +195,8 @@ export default function HowToStartForexTradingDubaiPost() {
                 If work deletes the fortnight, the problem is the calendar. The note for that is{" "}
                 <Link href="/blog-executive-forex-study-schedule-dubai">how to fit forex learning around a busy executive schedule</Link>, and the clock the chart uses is{" "}
                 <Link href="/blog-forex-market-hours-dubai">forex market hours in Dubai</Link>. The topic order for a beginner is{" "}
-                <Link href="/blog-forex-course-dubai-beginners">a forex course in Dubai for beginners</Link>. When the fortnight is done, or when it clearly will not be, book a{" "}
+                <Link href="/blog-forex-course-dubai-beginners">a forex course in Dubai for beginners</Link>. The shape of the three months after you have a seat is{" "}
+                <Link href="/blog-forex-course-beginners-first-90-days-dubai">the first 90 days</Link>. When the fortnight is done, or when it clearly will not be, book a{" "}
                 <Link href="/free-demo">free demo</Link> and choose a track on the{" "}
                 <Link href="/courses">courses page</Link>. Say which format you want. The comparison is{" "}
                 <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>. Send the note from{" "}

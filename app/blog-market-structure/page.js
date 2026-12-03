@@ -13,11 +13,12 @@ import PostCta from "../components/PostCta";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 const headline = "What Is Market Structure in Forex? A Guide for UAE Traders";
+const description =
+  "Market structure for traders in Dubai and across the UAE: swing highs, swing lows, trends, ranges, and why structure comes before any strategy.";
 
 export const metadata = pageMetadata({
   title: "Market Structure for UAE Traders | Equity Fin Academy",
-  description:
-    "Market structure for traders in Dubai and across the UAE: swing highs, swing lows, trends, ranges, and why structure comes before any strategy.",
+  description,
   keywords:
     "what is market structure in forex Dubai, market structure trading UAE, swing high swing low forex, trend vs range trading, forex market structure for beginners Dubai",
   path: "/blog-market-structure",
@@ -26,7 +27,7 @@ export const metadata = pageMetadata({
 
 const postSchema = articleSchema({
   headline,
-  description: "Swing highs, swing lows, and how to tell a trend from a range.",
+  description,
   path: "/blog-market-structure",
   datePublished: "2026-07-25",
   dateModified: "2026-11-09",

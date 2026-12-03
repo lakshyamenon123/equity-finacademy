@@ -1,6 +1,8 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/blog-forex-course-beginners-first-90-days-dubai", label: "Beginner forex course: the first 90 days" },
+  { href: "/blog-prepare-executive-market-briefing-dubai", label: "Prepare for an Executive Market Briefing" },
   { href: "/blog-return-private-forex-mentorship-dubai", label: "Return to private mentorship after a gap" },
   { href: "/blog-one-symbol-private-forex-hour-dubai", label: "One symbol for a private forex hour" },
   { href: "/blog-forex-expats-uae-residency-banking", label: "Forex for expats in the UAE" },

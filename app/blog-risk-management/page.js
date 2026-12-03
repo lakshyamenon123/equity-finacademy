@@ -13,11 +13,12 @@ import PostCta from "../components/PostCta";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 const headline = "Forex Risk Management in the UAE: How Much to Risk Per Trade";
+const description =
+  "Forex risk management for beginners in the UAE: position sizing in dirhams, stop-losses, the 1–2% rule, and why the amount matters more than the entry.";
 
 export const metadata = pageMetadata({
   title: "How Much to Risk Per Forex Trade in AED | Equity Fin Academy",
-  description:
-    "Forex risk management for beginners in the UAE: position sizing in dirhams, stop-losses, the 1–2% rule, and why the amount matters more than the entry.",
+  description,
   keywords:
     "forex risk management UAE, how much to risk per trade forex AED, position sizing Dubai, stop loss strategy forex, risk management for beginners UAE",
   path: "/blog-risk-management",
@@ -26,7 +27,7 @@ export const metadata = pageMetadata({
 
 const postSchema = articleSchema({
   headline,
-  description: "Position sizing in AED, stop-losses, and why risk management matters more than entries for UAE traders.",
+  description,
   path: "/blog-risk-management",
   datePublished: "2026-07-25",
   dateModified: "2026-11-09",

@@ -6,19 +6,35 @@ import AcademyLinks from "../components/AcademyLinks";
 import Link from "next/link";
 import AuthorByline from "../components/AuthorByline";
 import { pageMetadata } from "../lib/seo";
-import { articleSchema, breadcrumbSchema } from "../lib/schema";
+import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
+import FaqList from "../components/FaqList";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 
 const path = "/blog-personal-finance-classes-near-me-dubai";
-const headline = "Personal Finance Classes Near Me in Dubai: Budget Class or Market Class?";
+const headline = "Personal Finance and Budgeting Classes Near Me in Dubai";
 const description =
-  "Personal finance classes near me in Dubai are often a budget hour. If you want a live chart class instead, book a free demo in Dubai or online. From AED 1,500.";
+  "Personal finance and budgeting classes near you are a budget hour: salary, bills, what is left. A chart class in Dubai is a different room. From AED 1,500.";
+
+const financeFaq = [
+  {
+    q: "Do you teach personal finance or budgeting classes in Dubai?",
+    text: "No. A personal finance class, and a budgeting class, spend the hour on salary, bills, and what is left. Equity Fin Academy does not teach that hour. It teaches a live chart: forex, and the same MetaTrader 5 work on a share, an index, or gold when you name the symbol.",
+  },
+  {
+    q: "I searched budgeting classes near me. What should I do?",
+    text: "If you want help with rent, school fees, a card balance, or what is left at the end of the month, keep looking for a budgeting teacher. If the search wording drifted and you wanted a market class, book a free demo in Dubai or online and name the symbol. Training starts from AED 1,500. The fee for your format is quoted when you enquire.",
+  },
+  {
+    q: "Is a free demo a budgeting session?",
+    text: "No. A free demo is a look at how a chart class is taught, in person in Dubai, UAE, or online across the UAE. It is not a worksheet for household bills, and it is not the paid course.",
+  },
+];
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Personal Finance Classes Near Me in Dubai | Free Demo",
+  title: "Personal Finance Classes Near Me | Budget or Chart",
   description,
   keywords:
     "personal finance classes near me Dubai, budgeting classes near me Dubai, stock trading classes near me Dubai, investing classes near me Dubai, forex classes Dubai",
@@ -31,13 +47,14 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-10",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-03",
 });
 
 export default function PersonalFinanceClassesNearMePost() {
   return (
     <>
       <JsonLd data={postSchema} />
+      <JsonLd data={faqPageSchema(financeFaq)} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -60,11 +77,11 @@ export default function PersonalFinanceClassesNearMePost() {
 
             <div className="blog-article">
               <span className="eyebrow">CLASSES NEAR ME</span>
-              <h1>Personal Finance Classes Near Me in Dubai: Budget Class or Market Class?</h1>
-              <AuthorByline detail="10 Nov 2026 · 9 min read" />
+              <h1>{headline}</h1>
+              <AuthorByline detail="10 Nov 2026 · updated 3 Dec 2026 · 10 min read" />
 
               <p>
-                A search for personal finance classes near me, typed in Dubai, mixes two rooms that should not share a pin. One room is about the money already in your life: rent, a salary in dirhams, a card balance, an emergency fund. The other room is about a chart: a currency pair, a share, an index, or gold, marked live with an instructor. The map cannot tell those rooms apart. This note can.
+                Personal finance classes near me, and budgeting classes near me, are a search for an hour about money you already have: salary in dirhams, rent, school fees, a card balance, and what is left. Equity Fin Academy does not teach that hour. If that is the class you need, keep looking. If the phone suggested those words and you actually wanted a live chart, this page says how to tell the rooms apart before you cross Dubai.
               </p>
               <p>
                 Equity Fin Academy teaches the second room. The course is forex, in person in Dubai, UAE, and online across the UAE. The same MetaTrader 5 work can mark gold, indices, and stocks when that is the symbol you bring. The academy does not run a budgeting class, a debt workshop, or a session on household bills. If that is the hour you need, keep looking. If you actually wanted a market class and the search wording drifted, stay on this page and then open the note that matches the symbol.
@@ -134,9 +151,12 @@ export default function PersonalFinanceClassesNearMePost() {
                 People often type the broadest phrase because the phone suggested it. &quot;Personal finance&quot; sounds safer than &quot;trading&quot;. The class you sit in is still the class named on the page, not the class named in the search box. If you want currencies, say forex. If you want a share, say the share. If you want help splitting a salary, say that, and do not book a chart hour to get it.
               </p>
 
-              <h2>Budgeting classes and retirement planning classes</h2>
+              <h2>Budgeting classes near me</h2>
               <p>
-                A search for budgeting classes near me wants an hour on the money already coming in: rent, school fees, a card balance, and what is left at the end of the month. A search for retirement planning classes near me wants a longer horizon: what to set aside, and which licensed adviser to ask about a pension. Equity Fin Academy does not teach either hour. There is no budgeting worksheet and no retirement plan on this site.
+                A search for budgeting classes near me wants an hour on the money already coming in: rent, school fees, a card balance, and what is left at the end of the month. Write the month as it is. Income in one column. Bills you already pay in the next. What remains is the fact. That hour is worth taking when the question is where the salary goes. It will not explain why a currency pair stalled, and a chart class will not build the budget.
+              </p>
+              <p>
+                A search for retirement planning classes near me wants a longer horizon: what to set aside, and which licensed adviser to ask about a pension. Equity Fin Academy does not teach either hour. There is no budgeting worksheet and no retirement plan on this site.
               </p>
               <p>
                 Those searches still land here because the words sit next to &quot;personal finance classes near me&quot; and &quot;investing classes near me&quot;. Read the topic lines before you travel. If the lines are rent, bills, and a pension, you want a different teacher. If the lines are a candle, a pair, or MetaTrader, you wanted a market class and the search wording drifted. Say which one you mean. The market version for a share is <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link>. The mixed map is <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>.
@@ -173,6 +193,8 @@ export default function PersonalFinanceClassesNearMePost() {
               <p>
                 Send it from the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. The academy is open 24/7 and is rated 5.0 on Google from 30+ reviews. More than 2,000 students have trained through Equity Global and live classes. Those figures are about the school. Your result is not one of them.
               </p>
+              <h2>Questions about these searches</h2>
+              <FaqList items={financeFaq} />
               <AcademyLinks lead="When the subject is a chart and you want a seat, the school pages are the" />
               <PostCta path="/blog-personal-finance-classes-near-me-dubai" />
             </div>

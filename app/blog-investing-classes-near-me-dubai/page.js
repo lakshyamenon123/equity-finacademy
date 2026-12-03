@@ -12,9 +12,9 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 
 const path = "/blog-investing-classes-near-me-dubai";
-const headline = "Investing Classes Near Me in Dubai";
+const headline = "Investing Classes Near Me in Dubai and the UAE";
 const description =
-  "Investing classes near me in Dubai: book a free demo class. Forex, a share, or gold. Private or small group, in Dubai or online. From AED 1,500.";
+  "Searched investing classes near me in the UAE? Book a free demo in Dubai or online: forex, a share, or gold. Private or group. From AED 1,500.";
 
 const investingFaq = [
   {
@@ -34,7 +34,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Free Demo",
+  title: "Investing Classes Near Me | UAE and Dubai Demo",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-03",
 });
 
 export default function InvestingClassesNearMePost() {
@@ -79,13 +79,13 @@ export default function InvestingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">INVESTING CLASSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="3 Nov 2026 · updated 2 Dec 2026 · 9 min read" />
+              <AuthorByline detail="3 Nov 2026 · updated 3 Dec 2026 · 9 min read" />
 
               <p>
-                A phone in Dubai that searches for investing classes near me gets a mixed map. One pin is a stock course. Another is a forex academy. A third is a chat that posts trades. The pin can tell you the place is in the city. It cannot tell you which market the hour is about, or whether anyone will look at your chart.
+                Investing classes near me, typed in the UAE, usually means a live class you can reach: in a room in Dubai, or on a screen from Abu Dhabi, Sharjah, or another emirate. The map still mixes three markets. Equity Fin Academy teaches forex. The same MetaTrader 5 hour can open a share, an index, or gold when you name that symbol. A <Link href="/free-demo">free demo</Link> is how you see the hour before you enrol. Training starts from AED 1,500.
               </p>
               <p>
-                Equity Fin Academy teaches in person in Dubai, UAE, and online across the UAE. Private and group classes start from AED 1,500. A <Link href="/free-demo">free demo</Link> is the way to see the hour before you name the market. The course is forex. The same MetaTrader 5 work covers gold, indices, and stocks when that is the symbol you bring. This note is how to sort the search before you travel. The forex visit checklist, once you already know you want currencies, is <Link href="/blog-forex-classes-near-me-dubai">forex classes near me in Dubai</Link>. The seat, once you want currencies, is the <Link href="/courses">forex trading course in Dubai</Link>.
+                This note is how to sort that search before you travel. The forex visit checklist, once you already know you want currencies, is <Link href="/blog-forex-classes-near-me-dubai">forex classes near me in Dubai</Link>. The seat, once you want currencies, is the <Link href="/courses">forex trading course in Dubai</Link>. A budget or a bill is a different room, on <Link href="/blog-personal-finance-classes-near-me-dubai">personal finance and budgeting classes near me</Link>.
               </p>
 
               <h2>Three classes the same search blends together</h2>

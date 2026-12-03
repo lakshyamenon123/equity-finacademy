@@ -13,12 +13,12 @@ import PostCta from "../components/PostCta";
 const path = "/blog-stock-trading-classes-near-me-dubai";
 const headline = "Stock Trading Classes Near Me in Dubai";
 const description =
-  "Stock trading classes near me in Dubai. Book a free demo class on a share, an index, or gold. Private or group, in the city or online. From AED 1,500.";
+  "Stock trading classes near you in the UAE: a live chart on one share, an index, or gold. Free demo in Dubai or online. Private or group. From AED 1,500.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Stock Trading Classes Near Me in Dubai | Free Demo",
+  title: "Stock Trading Classes Near Me | Free Dubai Demo",
   description,
   keywords:
     "stock trading classes near me, stock trading classes near me Dubai, stock market course Dubai, trading classes in Dubai, investing classes near me Dubai",
@@ -31,7 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-16",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-03",
   type: "BlogPosting",
 });
 
@@ -78,10 +78,10 @@ export default function StockTradingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">STOCK TRADING CLASSES</span>
               <h1>Stock Trading Classes Near Me in Dubai</h1>
-              <AuthorByline detail="16 Nov 2026 · 9 min read" />
+              <AuthorByline detail="16 Nov 2026 · updated 3 Dec 2026 · 9 min read" />
 
               <p>
-                A search for stock trading classes near me, typed on a phone in Dubai, returns a mixed map. One pin is a forex academy. Another is a course that names shares and never shows a chart. A third is a chat that posts tickers after the move has already happened. Distance is the part the map can decide. It cannot tell you whether the hour will open your symbol, who will be in the room, or whether the syllabus is a share, a currency, or a household budget.
+                Stock trading classes near me, for a reader in the UAE, means a live chart on one share, an index, or gold: in Dubai, or online on Gulf Standard Time. Distance is the part a map can decide. It cannot tell you whether the hour will open your symbol, who will be in the room, or whether the syllabus is a share, a currency, or a household budget. Book a <Link href="/free-demo">free demo</Link> to see the chart hour. Training starts from AED 1,500.
               </p>
               <p>
                 This note is that missing line. Equity Fin Academy teaches in person in Dubai, UAE, and online across the UAE. The published courses are two forex tracks. The practical work is on MetaTrader 5, so the same live hour can mark a share, an index, gold, or a currency pair when that is the symbol you bring. There is no separate stock diploma hiding under another name. If you want a chart class on a share, this is how the seat works. If you wanted a class about splitting a salary, this is the wrong room, and the page says so before you travel.

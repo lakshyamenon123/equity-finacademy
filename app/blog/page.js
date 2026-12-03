@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-forex-course-beginners-first-90-days-dubai",
+    icon: (
+      <>
+        <rect x="4" y="5" width="16" height="15" rx="2" />
+        <path d="M8 3v4M16 3v4M4 10h16M8 14h8" />
+      </>
+    ),
+    cat: "Beginners",
+    title: "A Forex Course for Beginners in Dubai: What the First 90 Days Look Like",
+    desc: "Three blocks of about thirty days: one pair, a demo, then a decision. Group or private, in Dubai or online.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-prepare-executive-market-briefing-dubai",
+    icon: (
+      <>
+        <circle cx="12" cy="12" r="8" />
+        <path d="M12 8v4l3 2" />
+      </>
+    ),
+    cat: "Executive Briefing",
+    title: "How to Prepare for an Executive Market Briefing in Dubai",
+    desc: "One chart and two questions before the evening, and five questions to ask before a private mentor.",
+    time: "13 min read",
+  },
+  {
     href: "/blog-after-private-forex-lesson-dubai",
     icon: (
       <>

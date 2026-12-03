@@ -13,11 +13,12 @@ import PostCta from "../components/PostCta";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 const headline = "How to Read Candlestick Patterns: A Beginner's Guide for Dubai";
+const description =
+  "How to read forex candlestick patterns in Dubai and the UAE: what one candle shows, which patterns to learn first, and what to bring to a live class.";
 
 export const metadata = pageMetadata({
   title: "Candlestick Patterns in Dubai | Equity Fin Academy",
-  description:
-    "How to read forex candlestick patterns in Dubai and the UAE: what one candle shows, which patterns to learn first, and what to bring to a live class.",
+  description,
   keywords:
     "how to read candlestick patterns Dubai, candlestick patterns for beginners UAE, forex candlestick guide Dubai, candlestick chart explained, doji hammer engulfing pattern",
   path: "/blog-candlestick-patterns",
@@ -26,8 +27,7 @@ export const metadata = pageMetadata({
 
 const postSchema = articleSchema({
   headline,
-  description:
-    "What a candle represents for beginners in Dubai and across the UAE, and the patterns worth learning first.",
+  description,
   path: "/blog-candlestick-patterns",
   datePublished: "2026-07-25",
   dateModified: "2026-11-09",
