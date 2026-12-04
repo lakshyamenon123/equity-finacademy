@@ -279,6 +279,25 @@ export function articleSchema({ headline, description, path, datePublished, date
   return article;
 }
 
+export function howToSchema({ name, description, path, steps }) {
+  const pageUrl = absoluteUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name,
+    description,
+    inLanguage: "en-AE",
+    url: pageUrl,
+    step: steps.map((step, index) => ({
+      "@type": "HowToStep",
+      position: index + 1,
+      name: step.name,
+      text: step.text,
+      url: `${pageUrl}#${step.id}`,
+    })),
+  };
+}
+
 export function faqPageSchema(items) {
   return {
     "@context": "https://schema.org",

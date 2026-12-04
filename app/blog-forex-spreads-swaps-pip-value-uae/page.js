@@ -80,7 +80,7 @@ export default function ForexSpreadsSwapsPipValuePost() {
 
               <h2>A pip is a unit, then a sum of money</h2>
               <p>
-                On most major pairs a pip is the fourth decimal place, 0.0001. Pairs quoted in yen use the second decimal place, 0.01. Gold is a different symbol again. If XAUUSD is the chart you care about, read <Link href="/blog-gold-xauusd-course-dubai">how a Dubai class treats gold</Link> and then check that symbol&apos;s specification. Do not copy the euro figure onto gold.
+                On most major pairs a pip is the fourth decimal place, 0.0001. Pairs quoted in yen use the second decimal place, 0.01. Gold is a different symbol again. If XAUUSD is the chart you care about, read <Link href="/blog-gold-xauusd-course-dubai">how a Dubai class treats gold</Link> and then check that symbol&apos;s specification. Do not copy the euro figure onto gold. Example: Equiti’s published XAUUSD specification, dated 4 December 2026, is quoted on the <Link href="/equiti-review-uae-gcc">Equiti review</Link>. Confirm the live specification in MT5. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
               </p>
               <p>
                 The money value of one pip depends on the contract size and on which currency the pair is quoted in. MetaTrader 5 usually offers three sizes. A standard lot is 100,000 units of the base currency, a mini lot is 10,000, and a micro lot is 1,000. Confirm those numbers in the specification. A broker can name a lot differently.

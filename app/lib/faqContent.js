@@ -135,6 +135,14 @@ export const faqCategories = [
           " for the map and directions.",
         ],
       },
+      {
+        q: "Do you have an Equiti introducing-broker link?",
+        parts: [
+          "Yes. Gopi Chandran is an independent introducing broker for Equiti and may earn a commission. The link opens a Standard account application with Equiti Brokerage (Seychelles) Ltd. That is not the same contract as Equiti’s UAE SCA-licensed firm. Equity Fin Academy is independent of Equiti. Practical class sessions still use StarTrader. Trading forex and gold carries a high risk of loss. The review is the ",
+          link("/equiti-review-uae-gcc", "Equiti review for UAE and GCC traders"),
+          ".",
+        ],
+      },
     ],
   },
   {

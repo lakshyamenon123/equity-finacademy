@@ -173,6 +173,7 @@ export default function Footer() {
             </div>
             <div className="footer-col">
               <h3>Company</h3>
+              <Link href="/equiti-review-uae-gcc">Open an Equiti Account</Link>
               <Link href="/success-stories">Reviews</Link>
               <Link href="/contact">Contact Us</Link>
               <Link href="/privacy">Privacy</Link>

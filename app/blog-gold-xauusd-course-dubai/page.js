@@ -108,7 +108,8 @@ export default function GoldXauusdCourseDubaiPost() {
                 <a href={STARTRADER_LIVE_URL} target="_blank" rel="sponsored noopener noreferrer">
                   Open a StarTrader live account
                 </a>{" "}
-                when you are ready for a live login. Use that link. The academy’s affiliate relationship is disclosed here. The academy does not hold the password and does not manage the funds.
+                when you are ready for a live login. Use that link. The academy’s affiliate relationship is disclosed here. The academy does not hold the password and does not manage the funds. Gold CFDs on Equiti’s MT5, including the dated XAUUSD specification, are described on{" "}
+                <Link href="/equiti-gold-trading-kuwait-gcc">trading gold with Equiti on MT5</Link>. That page is an introducing-broker note. It does not change the broker used in class. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
               </p>
 
               <h2>Dubai in the room, or online from another emirate</h2>

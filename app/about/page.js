@@ -82,7 +82,8 @@ export default function AboutPage() {
                 <Link href="/blog-forex-mentorship-vs-self-study-dubai">mentorship compared with self-study and online courses</Link>, and{" "}
                 <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>.
                 Google reviews are explained on the <Link href="/success-stories">reviews page</Link>. To ask for a seat, use <Link href="/contact">contact</Link>.
-                Students in the capital should read the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link> before they travel.
+                Students in the capital should read the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link> before they travel. Gopi is also an independent introducing broker for Equiti. The review, and the disclosure, are on the{" "}
+                <Link href="/equiti-review-uae-gcc">Equiti review for UAE and GCC traders</Link>. Equity Fin Academy is independent of Equiti. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
               </p>
 
               <ul className="credential-list">

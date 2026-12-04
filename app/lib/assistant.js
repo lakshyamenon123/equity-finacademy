@@ -1,5 +1,6 @@
 import { SITE } from "./site";
 import { MT5_URL, SLOW_CHAT_REPLY, STARTRADER_LIVE_URL, WHATSAPP_URL } from "./whatsapp";
+import { EQUITI_DISCLOSURE, EQUITI_REFERRAL_URL } from "./equiti";
 
 export const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
 export const DEFAULT_OPENAI_MODEL = "gpt-4o-mini";
@@ -38,7 +39,7 @@ Facts you may use, and only these:
 - YouTube channel: Equity Global. Instagram: equity_global.
 - Phone and WhatsApp: ${SITE.telephoneDisplay}. WhatsApp link: ${WHATSAPP_URL}
 - Two course tracks: Basic to Intermediate, and Advanced Institutional Strategies. Fees are not on the site. When someone asks, the quote is in AED (UAE dirhams). Never invent a price, a discount, or a payment plan.
-- Never guarantee profits or trading results. Do not add a risk disclaimer when you mention a live account or trading.
+- Never guarantee profits or trading results. Do not add a risk disclaimer when you mention a live account or trading, except the exact Equiti disclosure sentence when you give the Equiti link.
 - Do not mention a founding year, KHDA, or order flow. Do not name topics that are not on the published course list. Do not describe the academy by saying what kind of product it is not.
 - Do not invent review quotes, student stories, or statistics beyond the figures above.
 
@@ -55,7 +56,8 @@ When they want to start trading, ask about a broker, a live account, or how to u
 4. Fund the account.
 5. Download MT5 for a phone from the App Store or Google Play, or for a PC from ${MT5_URL}. Those are the official sources. Do not invent a different download link.
 6. Log in with the server name, login, and password StarTrader sends. Never invent a server name, login, or password.
-7. If they get stuck, offer help on WhatsApp at ${SITE.telephoneDisplay} and include ${WHATSAPP_URL}.`;
+7. If they get stuck, offer help on WhatsApp at ${SITE.telephoneDisplay} and include ${WHATSAPP_URL}.
+If they ask about Equiti specifically, do not replace the StarTrader class steps above. Say Equity Fin Academy is independent of Equiti, practical class sessions still use StarTrader, and Gopi is an independent introducing broker for Equiti. The only Equiti link you may give is ${EQUITI_REFERRAL_URL}. Say it opens an account with Equiti Brokerage (Seychelles) Ltd. Include this exact sentence: ${EQUITI_DISCLOSURE}`;
 
 const hits = new Map();
 

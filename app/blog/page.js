@@ -20,6 +20,46 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/equiti-review-uae-gcc",
+    icon: <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" />,
+    cat: "Equiti",
+    title: "Equiti Review 2026 for UAE and GCC Traders",
+    desc: "Which Equiti entity the introducing-broker link opens, and the account figures to re-check before you deposit.",
+    time: "8 min read",
+  },
+  {
+    href: "/how-to-open-equiti-mt5-account",
+    icon: <path d="M4 5h16v14H4zM8 9h8M8 13h5" />,
+    cat: "Equiti",
+    title: "How to Open an Equiti MT5 Account",
+    desc: "The portal application, what to prepare, and how to log into MetaTrader 5 with the credentials Equiti sends.",
+    time: "8 min read",
+  },
+  {
+    href: "/equiti-gold-trading-kuwait-gcc",
+    icon: <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 16l-4.9 2.2.9-5.5-4-3.9 5.5-.8z" />,
+    cat: "Equiti",
+    title: "Trading Gold (XAUUSD) with Equiti on MT5",
+    desc: "The published XAUUSD contract size and typical spread, for Kuwait and the rest of the GCC. Re-check them in MT5.",
+    time: "8 min read",
+  },
+  {
+    href: "/equiti-uae-sca-vs-seychelles-account",
+    icon: <path d="M4 6h16v4H4zM4 14h16v4H4z" />,
+    cat: "Equiti",
+    title: "Equiti in the UAE: Which Entity Are You Opening?",
+    desc: "The UAE SCA-licensed firm and the Seychelles firm behind the introducing-broker link are different contracts.",
+    time: "7 min read",
+  },
+  {
+    href: "/equiti-for-traders-kuwait-qatar-oman-bahrain",
+    icon: <path d="M4 18V6l8-3 8 3v12l-8 3-8-3z" />,
+    cat: "Equiti",
+    title: "Equiti for Traders in Kuwait, Qatar, Oman and Bahrain",
+    desc: "The entity, the platform, and what this page will not claim about a local licence or a local payment rail.",
+    time: "8 min read",
+  },
+  {
     href: "/blog-personal-capital-map-before-forex-dubai",
     icon: (
       <>
