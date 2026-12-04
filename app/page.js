@@ -11,6 +11,7 @@ import { faqPageSchema, organizationSchema, personSchema } from "./lib/schema";
 import { homeFaq } from "./lib/homeFaq";
 import { SITE } from "./lib/site";
 import { VIDEOS } from "./lib/videos";
+import EquitiCta from "./components/EquitiCta";
 
 export const metadata = pageMetadata({
   title: "Forex Classes in Dubai, UAE | Private & Group",
@@ -460,9 +461,28 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="tight soft" id="open-equiti-account">
+          <div className="container">
+            <div className="section-head reveal">
+              <span className="eyebrow">OPEN AN EQUITI ACCOUNT</span>
+              <h2>Open an Equiti account</h2>
+            </div>
+            <div className="reveal" style={{ maxWidth: "72ch" }}>
+              <p>
+                Practical class sessions still run on Star Trader, an SCA-regulated broker. Separately, Gopi Chandran is an independent introducing broker for Equiti. Equity Fin Academy is independent of Equiti and does not hold client money. The button opens a Standard account application with Equiti Brokerage (Seychelles) Ltd.
+              </p>
+              <EquitiCta />
+              <p>
+                <Link href="/equiti-review-uae-gcc">Read the Equiti review for UAE and GCC traders</Link>
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="tight">
           <div className="container">
             <div className="topics-row reveal">
+              <Link href="/equiti-review-uae-gcc" className="topic-chip">Open an Equiti account</Link>
               <Link href="/blog-forex-expats-uae-residency-banking" className="topic-chip">Forex for expats in the UAE</Link>
               <Link href="/blog-forex-mentorship-vs-self-study-dubai" className="topic-chip">Mentorship or self-study</Link>
               <Link href="/blog-currency-exposure-abu-dhabi-professionals" className="topic-chip">Currency exposure in Abu Dhabi</Link>

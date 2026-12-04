@@ -125,7 +125,8 @@ export default function StockMarketCourseDubaiPage() {
                 StarTrader live account
               </a>
               . The academy does not open the account for you, and it does not hold the balance. The course fee and the money in the broker account are two different things. Installing the platform is written up in{" "}
-              <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link>.
+              <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link>. Gold CFDs on Equiti’s MT5 are a separate note:{" "}
+              <Link href="/equiti-gold-trading-kuwait-gcc">trading gold with Equiti on MT5</Link>. Equity Fin Academy is independent of Equiti. Class practical sessions still use StarTrader. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
             </p>
             <p>
               A phone search for investing classes near you often mixes this page with forex classes. The sort is written up in <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>. The market watch on that platform is not limited to currencies. Gold is already part of how the academy talks about charts. XAU/USD sits next to EUR/USD, GBP/USD, and USD/JPY in the pairs used as examples across the site. An index is another line on the same watchlist. A stock is another line again, when the broker lists it. You do not need a second school, a second login, and a second vocabulary for each one. You learn one way of marking levels, then you change the symbol.

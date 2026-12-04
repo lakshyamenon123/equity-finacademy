@@ -231,3 +231,10 @@ body.assist-chat-open{overflow:hidden}
 @media (max-width:600px){.slot-grid{grid-template-columns:1fr 1fr}.plan-sheet{padding:20px}}
 @media print{.site-header,.site-footer,.mobile-cta,.assist-dock,.exit-offer-backdrop,.no-print{display:none !important}.plan-page{padding:0;max-width:none}.plan-sheet{border:none;padding:0}.plan-line{height:20px}body{background:#fff}}
 @media (max-width:1179px){.nav-links .nav-extra{display:none}}
+.equiti-cta{margin:1.25rem 0 1.5rem;padding:16px 18px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)}
+.equiti-cta .btn{display:inline-flex;text-align:center;white-space:normal;max-width:100%;height:auto;line-height:1.35;border-radius:16px}
+.equiti-disclosure{margin:12px 0 0;font-size:.95rem;color:var(--ink);max-width:68ch}
+.equiti-note{margin:8px 0 0;color:var(--text-muted);font-size:.92rem;max-width:68ch}
+.equiti-page-foot{background:var(--green-deep);color:var(--footer-text);padding:22px 0 8px}
+.equiti-page-foot p{margin:0 0 8px;font-size:.95rem;max-width:78ch}
+.equiti-cluster{margin-top:1.5rem}

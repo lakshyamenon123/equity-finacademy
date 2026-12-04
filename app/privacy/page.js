@@ -83,7 +83,7 @@ export default function PrivacyPage() {
 
             <h2>The broker link</h2>
             <p>
-              The chat and some course pages can suggest opening a live account with StarTrader. That link is the academy&apos;s affiliate link. If you follow it, you are on the broker&apos;s site, and the account is with the broker. The academy does not manage your funds, and it does not receive your broker password. The course fee and the broker balance are separate.
+              The chat and some course pages can suggest opening a live account with StarTrader. That link is the academy&apos;s affiliate link. If you follow it, you are on the broker&apos;s site, and the account is with the broker. The academy does not manage your funds, and it does not receive your broker password. The course fee and the broker balance are separate. Some pages also link to an Equiti introducing-broker application for Equiti Brokerage (Seychelles) Ltd. That link is marked as sponsored. If you follow it, you are on Equiti&apos;s site. The academy does not receive your Equiti password. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
             </p>
 
             <h2>How long an enquiry is kept</h2>

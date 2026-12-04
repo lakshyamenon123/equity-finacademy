@@ -135,7 +135,8 @@ export default function DemoVsLiveMt5Post() {
                 <a href={MT5_URL} target="_blank" rel="noopener noreferrer">
                   metatrader5.com
                 </a>{" "}
-                or the official app stores, not from a file in a chat.
+                or the official app stores, not from a file in a chat. How to open Equiti on MT5, as a separate introducing-broker option, is{" "}
+                <Link href="/how-to-open-equiti-mt5-account">how to open an Equiti MT5 account</Link>. That link opens an account with Equiti Brokerage (Seychelles) Ltd. It does not replace StarTrader for class practical sessions. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
               </p>
               <p>
                 The course fee, quoted in AED when you <Link href="/contact">enquire</Link>, is not a broker deposit.
