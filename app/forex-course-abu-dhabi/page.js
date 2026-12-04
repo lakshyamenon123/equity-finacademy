@@ -13,12 +13,12 @@ import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
 const path = "/forex-course-abu-dhabi";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
-const pageTitle = "Forex Course for Abu Dhabi";
+const pageTitle = "Forex Trading Course in Abu Dhabi";
 const pageDescription =
-  "Currency trading course for Abu Dhabi: private and group forex classes, online on Gulf Standard Time or in person in Dubai. Free demo. From AED 1,500.";
+  "Forex trading course in Abu Dhabi, online or in Dubai. Compare private and group classes before you enrol. Free demo. From AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Currency Trading Course in Abu Dhabi | Online or Dubai",
+  title: "Forex Trading Course in Abu Dhabi | Online or Dubai",
   description: pageDescription,
   keywords:
     "forex course Abu Dhabi, currency trading course Abu Dhabi, forex training Abu Dhabi, online forex course Abu Dhabi, forex classes Abu Dhabi to Dubai, learn forex trading Abu Dhabi, United Arab Emirates",
@@ -76,7 +76,7 @@ export default function ForexCourseAbuDhabiPage() {
             </nav>
             <span className="eyebrow">ABU DHABI STUDENTS · CLASSROOM IN DUBAI</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              A forex course for Abu Dhabi: study online, or come to Dubai.
+              A forex trading course for Abu Dhabi: study online, or come to Dubai.
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "64ch" }}>
               Equity Fin Academy does not run a classroom in Abu Dhabi. Classes are in person in Dubai, UAE, and online across the UAE. If you searched for a currency trading course in Abu Dhabi, the market taught is forex. There is no separate classroom in the capital. This page is for people comparing that course from Abu Dhabi: what the
@@ -101,6 +101,14 @@ export default function ForexCourseAbuDhabiPage() {
         <section>
           <div className="container prose-block">
             <span className="eyebrow">LOCATION, STATED PLAINLY</span>
+            <h2>What people mean by the best forex trading course in Abu Dhabi</h2>
+            <p>
+              A search for the best forex trading course in Abu Dhabi is a comparison, not a campus. Equity Fin Academy does not run a classroom in the capital, and this page does not call the academy the single choice in the UAE. Four checks are enough before you enquire. The teacher is named. Here that is Gopi Chandran. The syllabus is written, and it is the same two tracks as in Dubai. The place is honest: in person in Dubai, UAE, or live online on Gulf Standard Time. The fee is quoted in AED as the course, with any broker balance left out. Training starts from AED 1,500. A <Link href="/free-demo">free demo</Link> is the way to see the hour before you compare a quote. How to judge a course with the same checks, written from Dubai, is <Link href="/best-forex-course-dubai">how to judge a forex course in Dubai</Link>. The topic lists are on <Link href="/courses">forex trading courses in Dubai</Link>.
+            </p>
+            <p>
+              If the chart you care about is a share, an index, or gold, say so. That work is the <Link href="/stock-market-course-dubai">stock market course in Dubai</Link>, on the same platform, not a second school in Abu Dhabi. If the numbers you would discuss cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">when a private hour is the right room</Link>. If you need to separate living costs from a learning sleeve before you book, read <Link href="/blog-personal-capital-map-before-forex-dubai">the personal capital map</Link>.
+            </p>
+
             <h2>There is one classroom. It is in Dubai, not Abu Dhabi.</h2>
             <p>
               From Abu Dhabi, the drive to Dubai is commonly on the order of an hour and a half to two hours, depending on where you start and on

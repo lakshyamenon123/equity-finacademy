@@ -174,7 +174,9 @@ export default function StockMarketCourseDubaiPage() {
               <Link href="/smc-ict-trading-course-dubai">SMC and ICT trading course in Dubai</Link>.
             </p>
             <p>
-              Read those pages if you want the vocabulary. They are not a substitute for someone watching you place the level. A stock market course in Dubai is worth the enquiry when you want that correction on a symbol you already care about. Compare schools with the checklist on{" "}
+              Read those pages if you want the vocabulary. They are not a substitute for someone watching you place the level. A stock market course in Dubai is worth the enquiry when you want that correction on a symbol you already care about. The published syllabus underneath that symbol is still the two forex tracks on the{" "}
+              <Link href="/courses">forex trading courses in Dubai</Link> page. There is no separate equities diploma. If you already hold shares and you need to separate that holding from a learning sleeve before the hour, write{" "}
+              <Link href="/blog-personal-capital-map-before-forex-dubai">the personal capital map</Link> first. The class marks a chart. It does not pick a ticker, and it does not manage the holding. Compare schools with the checklist on{" "}
               <Link href="/best-forex-course-dubai">how to judge a course in Dubai</Link> and{" "}
               <Link href="/blog-choose-forex-academy-uae">how to choose an academy in the UAE</Link>. Then decide.
             </p>

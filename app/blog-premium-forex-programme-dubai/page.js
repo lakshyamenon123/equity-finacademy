@@ -51,7 +51,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-04",
   type: "BlogPosting",
 });
 
@@ -83,7 +83,7 @@ export default function PremiumForexProgrammeDubaiPost() {
             <div className="blog-article">
               <span className="eyebrow">FOREX COURSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="30 Nov 2026 · 15 min read" />
+              <AuthorByline detail="30 Nov 2026 · updated 4 Dec 2026 · 16 min read" />
 
               <p>
                 Premium, on a forex course page in Dubai, is often a mood. Dark colours, a word like exclusive, and a fee that arrives late. A person who already runs a company, sits in DIFC, or looks after family capital does not need a mood. They need to know what the hour contains, what it refuses to touch, and what the dirham amount is buying. This note is that list. It is education. It is not a promise about markets, and it is not advice about wealth you already hold.
@@ -172,6 +172,44 @@ export default function PremiumForexProgrammeDubaiPost() {
                 Write the hour before you discuss the fee. If you cannot name it, the programme will be bought and missed. The calendar version of this problem is{" "}
                 <Link href="/blog-executive-forex-study-schedule-dubai">how to fit forex learning around an executive schedule</Link>. One private sitting, once the hour exists, is described in{" "}
                 <Link href="/blog-private-forex-mentorship-hour-dubai">what a private mentorship hour contains</Link>.
+              </p>
+
+              <h2>Four sittings a senior month can finish</h2>
+              <p>
+                A premium label that lists twelve topics for a month you cannot attend is a brochure. This is a smaller plan: four live sittings, one symbol, and a sentence after each. It is not the ninety-day beginner calendar, and it is not a weekly capital routine. Those notes stay on their own pages. This is what the programme looks like when the week is already full.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Sitting</th>
+                      <th>You leave able to say</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>First</td>
+                      <td>Which track you are on, and why, from the chart you can already mark. The symbol stays the one you named.</td>
+                    </tr>
+                    <tr>
+                      <td>Second</td>
+                      <td>Where the last swing is, in your own words, on that same chart. A recording does not count as this sitting.</td>
+                    </tr>
+                    <tr>
+                      <td>Third</td>
+                      <td>The dirham amount a loss on the learning sleeve is allowed to cost, written before anyone discusses size. The amount is yours.</td>
+                    </tr>
+                    <tr>
+                      <td>Fourth</td>
+                      <td>What you would repeat next month, and what you would drop. If the numbers cannot be said in a group, the next booking is private.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Which dirhams belong in that third sitting is{" "}
+                <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When the third sitting&apos;s number cannot be said aloud, the room is{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">a private hour rather than a group</Link>. Forex trading can lose the money placed at a broker. Four tidy sittings do not change that, and they are not a promise about the following month.
               </p>
 
               <h2>A checklist to take into the demo</h2>

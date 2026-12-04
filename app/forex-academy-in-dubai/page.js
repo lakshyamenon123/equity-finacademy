@@ -129,7 +129,7 @@ export default function ForexAcademyDubaiPage() {
                   or online. Courses from AED 1,500.
                 </p>
                 <p className="hero-sub" style={{ marginTop: 14 }}>
-                  The Executive Market Briefing is on Thursday 3 December 2026 at 7:30 pm Dubai time.{" "}
+                  The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
                   <Link href="/executive-market-briefing">See the briefing</Link>. WhatsApp or call{" "}
                   <a href="tel:+971559047030">+971 55 904 7030</a>.
                 </p>
