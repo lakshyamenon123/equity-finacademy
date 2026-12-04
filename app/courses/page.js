@@ -102,7 +102,7 @@ export default function CoursesPage() {
                 Book a free demo class. Private one-to-one or small group classes, in Dubai or online. Courses from AED 1,500, with the programme tailored to your experience, schedule and goals.
               </p>
               <p style={{ maxWidth: "46ch" }}>
-                The Executive Market Briefing is on Thursday 3 December 2026 at 7:30 pm Dubai time.{" "}
+                The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
                 <Link href="/executive-market-briefing">See the briefing</Link>. WhatsApp or call{" "}
                 <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
@@ -124,7 +124,11 @@ export default function CoursesPage() {
               <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
-              If you searched for forex trading courses in Dubai, or trading classes in Dubai, this page is the topic order. How the formats and the fee quote compare is in{" "}
+              If you searched for forex trading courses in Dubai, or trading classes in Dubai, this page is the topic order. People comparing from Abu Dhabi, including a search for the best forex trading course in Abu Dhabi, start from the{" "}
+              <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>: the classroom is in Dubai, or the hour is online. A share, an index, or gold on the same platform is the{" "}
+              <Link href="/stock-market-course-dubai">stock market course in Dubai</Link>. Which dirhams a private hour may see is{" "}
+              <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When those numbers cannot be said in a group, the room is{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private rather than group</Link>. How the formats and the fee quote compare is in{" "}
               <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai: formats and fees</Link>. What a fuller programme should contain before you pay is in{" "}
               <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Read <Link href="/blog-currency-pairs-uae">how a pair is quoted</Link>, <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin on MT5</Link>, and <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link> before the first ticket. A month that books a private hour and a group seat is <Link href="/blog-private-and-group-forex-classes-dubai">how to use both</Link>. The choice between them is <Link href="/blog-private-vs-group-forex-classes-dubai">private versus group</Link>. The first month in the city is{" "}
               <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. What the fee includes is on{" "}

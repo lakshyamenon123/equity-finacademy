@@ -98,7 +98,7 @@ export default function ForexPortfolioDiversificationPost() {
               </p>
               <h3>What would a loss of this sleeve change?</h3>
               <p>
-                Pick a dirham amount you could lose on the trading account without selling the flat or interrupting payroll. That amount is the account you are allowed to study with. It is not a target return. How to turn it into a size per trade, once you understand a stop, is <Link href="/blog-risk-management">risk per trade</Link>. If you do not yet know where a stop would go, you do not yet have a size. You have a ceiling. Keep the money in cash until the stop is something you can point at.
+                Pick a dirham amount you could lose on the trading account without selling the flat or interrupting payroll. That amount is the account you are allowed to study with. It is not a target return. The one-page version, with living costs and an adviser&apos;s portfolio kept on their own lines, is <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map before forex study</Link>. How to turn it into a size per trade, once you understand a stop, is <Link href="/blog-risk-management">risk per trade</Link>. If you do not yet know where a stop would go, you do not yet have a size. You have a ceiling. Keep the money in cash until the stop is something you can point at.
               </p>
               <h3>Can you explain the position in one sentence?</h3>
               <p>

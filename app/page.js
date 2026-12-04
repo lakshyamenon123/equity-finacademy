@@ -46,7 +46,7 @@ export default function HomePage() {
                 online. Courses from AED 1,500.
               </p>
               <p className="hero-sub">
-                The Executive Market Briefing is on Thursday 3 December 2026 at 7:30 pm Dubai time.{" "}
+                The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
                 <Link href="/executive-market-briefing">See the briefing</Link>.{" "}
                 <Link href="/gopi-chandran">Meet Gopi Chandran</Link>.
               </p>
@@ -324,7 +324,7 @@ export default function HomePage() {
                   </svg>
                 </div>
                 <h3>Executive Market Briefing</h3>
-                <p>Next briefing: Thursday 3 December 2026, 7:30 pm Dubai time. A small room in Dubai, plus an online seat.</p>
+                <p>The 3 December 2026 briefing has been held. The next date is confirmed on WhatsApp. A small room in Dubai, plus an online seat.</p>
               </Link>
               <Link href="/blog" className="card reveal">
                 <div className="icon-badge">
@@ -410,7 +410,7 @@ export default function HomePage() {
                 <Link href="/private-group-forex-training-dubai">Private and group classes</Link> compares a one-to-one hour with a cohort.
               </li>
               <li>
-                <Link href="/forex-course-abu-dhabi">Abu Dhabi</Link> is the drive-or-online choice. <Link href="/forex-course-sharjah">Sharjah</Link> is the shorter trip, online or in person in Dubai. The classroom is in Dubai.
+                <Link href="/forex-course-abu-dhabi">A forex trading course for Abu Dhabi</Link>, including what people mean when they search for the best forex trading course in Abu Dhabi, is the drive-or-online choice. The classroom is in Dubai. <Link href="/forex-course-sharjah">Sharjah</Link> is the shorter trip, online or in person in Dubai.
               </li>
               <li>
                 <Link href="/blog-forex-education-uae">Forex education in the UAE</Link> is what to study before you pay. <Link href="/blog-smart-money-concepts">Smart money concepts</Link> comes after structure.

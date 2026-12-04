@@ -7,14 +7,13 @@ import Link from "next/link";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, webPageSchema } from "../lib/schema";
 import { INTEREST_BRIEFING } from "../lib/leadOffers";
-import { absoluteUrl, SITE } from "../lib/site";
 import { whatsappHref } from "../lib/whatsapp";
 
 const path = "/executive-market-briefing";
 const title = "Executive Market Briefing in Dubai";
-const nextBriefing = "Next briefing: Thursday 3 December 2026, 7:30 pm Dubai time.";
+const nextBriefing = "The 3 December 2026 briefing has been held. The next date is confirmed on WhatsApp.";
 const description =
-  "Thursday 3 December 2026, 7:30 pm Dubai time, with Gopi Chandran. A small room in Dubai, UAE, plus an online seat. Confirm on WhatsApp.";
+  "A small monthly market briefing in Dubai, UAE, with Gopi Chandran, plus an online seat. The 3 December 2026 evening has been held. The next date is confirmed on WhatsApp.";
 
 export const metadata = pageMetadata({
   title: "Executive Market Briefing in Dubai | Equity Fin Academy",
@@ -27,7 +26,7 @@ export const metadata = pageMetadata({
 const faq = [
   {
     q: "When is the next briefing?",
-    text: "The next briefing is Thursday 3 December 2026, at 7:30 pm Dubai time (GST, UTC+4), in Dubai, UAE, with an online seat as well. Register on this page. Your seat is confirmed on WhatsApp +971 55 904 7030.",
+    text: "The briefing on Thursday 3 December 2026 has been held. The following date is confirmed on WhatsApp +971 55 904 7030. It is not printed on this page until it is set. The room is in Dubai, UAE, with an online seat as well.",
   },
   {
     q: "Who is it for?",
@@ -54,42 +53,6 @@ export default function ExecutiveMarketBriefingPage() {
         ])}
       />
       <JsonLd data={faqPageSchema(faq)} />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Event",
-          // The page publishes a start time, Gopi Chandran as the person in the room,
-          // and the site image. It does not publish an end time or a fee, so endDate
-          // and offers are omitted rather than filled with a guess.
-          name: "Executive Market Briefing",
-          startDate: "2026-12-03T19:30:00+04:00",
-          eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
-          eventStatus: "https://schema.org/EventScheduled",
-          description,
-          url: absoluteUrl(path),
-          inLanguage: "en-AE",
-          image: [`${SITE.url}/og-image.png`],
-          performer: {
-            "@type": "Person",
-            name: "Gopi Chandran",
-            url: absoluteUrl("/gopi-chandran"),
-          },
-          location: {
-            "@type": "Place",
-            name: "Dubai, UAE",
-            address: {
-              "@type": "PostalAddress",
-              addressLocality: "Dubai",
-              addressCountry: "AE",
-            },
-          },
-          organizer: {
-            "@type": "EducationalOrganization",
-            name: SITE.name,
-            url: absoluteUrl("/"),
-          },
-        }}
-      />
       <Header active="briefing" />
 
       <main>
@@ -114,7 +77,7 @@ export default function ExecutiveMarketBriefingPage() {
               </p>
               <ul className="guide-list">
                 <li>10 to 12 seats in the room, plus an online seat.</li>
-                <li>Thursday 3 December 2026, 7:30 pm Dubai time.</li>
+                <li>The 3 December 2026 evening has been held. Ask on WhatsApp for the next date.</li>
                 <li>Live charts and open questions, not a sales presentation.</li>
                 <li>Your seat is confirmed on WhatsApp +971 55 904 7030.</li>
               </ul>
@@ -122,7 +85,7 @@ export default function ExecutiveMarketBriefingPage() {
             <div className="info-card offer-card">
               <h2 style={{ fontSize: "1.3rem", marginTop: 0 }}>Register your seat</h2>
               <p style={{ marginTop: 0 }}>
-                Thursday 3 December 2026, 7:30 pm Dubai time. Your seat is confirmed on WhatsApp +971 55 904 7030.
+                The 3 December 2026 briefing has been held. Register your interest and the academy will confirm the next date on WhatsApp +971 55 904 7030.
               </p>
               <ShortLeadForm
                 id="briefing-form"

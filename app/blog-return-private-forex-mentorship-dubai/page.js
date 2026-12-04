@@ -59,7 +59,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-04",
   type: "BlogPosting",
 });
 
@@ -91,7 +91,7 @@ export default function ReturnPrivateMentorshipPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE MENTORSHIP</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="1 Dec 2026 · 12 min read" />
+              <AuthorByline detail="1 Dec 2026 · updated 4 Dec 2026 · 14 min read" />
 
               <p>
                 A private hour that stops for a few weeks is an ordinary month for a founder, a DIFC professional, or an investor who manages their own capital. The board week moved. The travel ate the evening. The note was not written. This page is how to come back without turning the return into a new course, a new platform, and a promise to study every night.
@@ -187,6 +187,43 @@ export default function ReturnPrivateMentorshipPost() {
                 Demo and live stay separate. If you were on a demo before the gap, come back on the demo until you can point at the stop again. What a demo will not show you is in{" "}
                 <Link href="/blog-demo-vs-live-mt5-uae">demo versus live on MT5</Link>. The window you will be asked to read, when a ticket is part of the hour, is{" "}
                 <Link href="/blog-mt5-order-ticket-dubai">the MetaTrader 5 order ticket</Link>.
+              </p>
+
+              <h2>The first fifty minutes back</h2>
+              <p>
+                A return that tries to &quot;cover the month&quot; usually covers nothing. Use the first sitting as a timed hour with one job. If you finish early, stop. Do not open a second symbol to fill the clock.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Minutes</th>
+                      <th>The work</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>0 to 10</td>
+                      <td>Open the symbol you named. Point at the last mark you can still explain. If you cannot, say so. That is the lesson, not a failure to prepare a speech.</td>
+                    </tr>
+                    <tr>
+                      <td>10 to 30</td>
+                      <td>One decision on that chart: the swing, the level, or the question you wrote in the five lines. A second symbol waits for another day.</td>
+                    </tr>
+                    <tr>
+                      <td>30 to 45</td>
+                      <td>Write the sentence you will be able to read the next morning. If the learning balance changed during the gap, the sentence includes that fact and stops. It does not argue for a larger size.</td>
+                    </tr>
+                    <tr>
+                      <td>45 to 50</td>
+                      <td>Name the next date you can keep, in Gulf Standard Time, and which of the five lines is still blank.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                The three lines that say which dirhams the hour is allowed to see, if you never wrote them before the gap, are{" "}
+                <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map before forex study</Link>. Fill them before you talk about catching up. Forex trading can lose the money in the learning account. A quiet month is not a debt the next ticket has to repay, and this page is not a forecast.
               </p>
 
               <h2>Send the five lines</h2>
