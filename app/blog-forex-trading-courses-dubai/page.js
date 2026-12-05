@@ -11,14 +11,14 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 
 const path = "/blog-forex-trading-courses-dubai";
-const headline = "Forex Trading Courses in Dubai: How to Read the Syllabus";
+const headline = "How to Read a Forex Course Syllabus in Dubai";
 const description =
-  "Forex trading courses in Dubai: the topic order, the live hour, and what a fee quote in AED should list before you enrol.";
+  "How to read a forex course syllabus in Dubai: topic order, the live hour, and what a fee quote in AED should list before you enrol.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Courses in Dubai | Read the Syllabus",
+  title: "How to Read a Forex Course Syllabus in Dubai",
   description,
   keywords:
     "forex trading courses in Dubai, forex course syllabus Dubai, forex course Dubai, group forex classes Dubai, private forex training Dubai",
@@ -31,7 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-26",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-05",
 });
 
 export default function ForexTradingCoursesDubaiPost() {

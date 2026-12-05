@@ -71,6 +71,8 @@ const nextConfig = {
       ["/images", `${CANONICAL_ORIGIN}/`],
       ["/feed", `${CANONICAL_ORIGIN}/blog`],
       ["/sitemap", `${CANONICAL_ORIGIN}/sitemap.xml`],
+      ["/blog-private-forex-mentorship-jumeirah-dubai-hills", `${CANONICAL_ORIGIN}/blog-premium-forex-programme-dubai`],
+      ["/blog-vip-forex-mentorship-downtown-dubai-marina", `${CANONICAL_ORIGIN}/blog-executive-forex-study-schedule-dubai`],
     ];
     return pairs.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },

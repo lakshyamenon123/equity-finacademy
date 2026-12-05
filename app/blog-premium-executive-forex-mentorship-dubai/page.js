@@ -101,7 +101,7 @@ export default function PremiumExecutiveMentorshipPost() {
                 Whether a currency market belongs beside capital you hold is{" "}
                 <Link href="/blog-forex-portfolio-diversification-uae">forex beside a portfolio</Link>. A weekly page for which dirhams may be used is{" "}
                 <Link href="/blog-forex-education-senior-executives-dubai">forex education for senior executives in Dubai</Link>. What a private programme should include, written for home in Jumeirah or Dubai Hills, is{" "}
-                <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">private mentorship in Jumeirah and Dubai Hills</Link>. Stay here when you want the brief that keeps those pages from being mixed into one conversation. The teacher is{" "}
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Stay here when you want the brief that keeps those pages from being mixed into one conversation. The teacher is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time.
               </p>
 
@@ -112,7 +112,7 @@ export default function PremiumExecutiveMentorshipPost() {
               </p>
               <p>
                 The drive from Downtown Dubai, DIFC, Business Bay, Dubai Marina, or Palm Jumeirah is{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>. Booking the hour around a company calendar is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Booking the hour around a company calendar is{" "}
                 <Link href="/blog-executive-forex-coaching-dubai">executive forex coaching in Dubai</Link>. A finance job in DIFC, written as the work rather than the commute, is{" "}
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link>. This page is the document you can show an adviser. Those pages are the diary and the place.
               </p>

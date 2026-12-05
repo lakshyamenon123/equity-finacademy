@@ -9,7 +9,7 @@ import { EQUITI_DISCLOSURE } from "../lib/equiti";
 const path = "/equiti-uae-sca-vs-seychelles-account";
 const headline = "Equiti in the UAE: Which Entity Are You Opening?";
 const description =
-  "Equiti has a UAE SCA/CMA-licensed firm and a Seychelles FSA-licensed firm. This page explains which account my introducing-broker link opens, and what to verify.";
+  "Equiti has a UAE SCA-licensed firm and a Seychelles firm. Which account the introducing-broker link opens, and what to verify yourself.";
 
 const faqs = [
   {
@@ -31,7 +31,7 @@ const faqs = [
 ];
 
 export const metadata = pageMetadata({
-  title: "Equiti in the UAE: the SCA Firm vs the Seychelles Referral Account",
+  title: "Equiti in the UAE: SCA Firm or Seychelles Account",
   description,
   keywords:
     "equiti broker UAE, Equiti SCA UAE, Equiti Securities Currencies Brokers LLC, Equiti Seychelles, Equiti FSA SD064, Equiti Brokerage (Seychelles) Limited",

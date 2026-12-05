@@ -102,7 +102,7 @@ export default function PrivateMentorshipHourPost() {
                 Other notes sit next to this one and do not repeat it. The page that keeps existing wealth, and any adviser, apart from the chart is{" "}
                 <Link href="/blog-premium-executive-forex-mentorship-dubai">the brief before you pay</Link>. The page for a diary that can hold one sitting every two weeks is{" "}
                 <Link href="/blog-private-one-to-one-forex-training-dubai">private one-to-one training for a fortnight you can keep</Link>. The drive from Downtown Dubai, DIFC, or the Marina is{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship from those districts</Link>. Stay here when the question is what happens after you sit down.
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Stay here when the question is what happens after you sit down.
               </p>
 
               <h2>One student, one chart, one question</h2>

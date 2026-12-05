@@ -213,6 +213,25 @@ export default function AboutPage() {
         </section>
 
         <section className="tight">
+          <div className="container prose-block">
+            <span className="eyebrow">CLASS NOTES</span>
+            <h2>Read the hour before you book it.</h2>
+            <p>
+              The two tracks are on <Link href="/courses">forex trading courses in Dubai</Link>. What a programme should contain before you pay, including from Jumeirah, Dubai Hills, Downtown, or the Marina, is{" "}
+              <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme should include</Link>. If the private hour has been quiet for weeks, send{" "}
+              <Link href="/blog-return-private-forex-mentorship-dubai">the note for returning after a gap</Link>. Which dirhams the hour is allowed to see is{" "}
+              <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When those numbers cannot be said in a group, the room is{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private rather than group</Link>.
+            </p>
+            <p>
+              A release that falls on the booked day is{" "}
+              <Link href="/blog-forex-news-day-private-hour-dubai">a private hour on a news day</Link>. A spouse or CFO who will not attend can read{" "}
+              <Link href="/blog-forex-study-note-spouse-cfo-dubai">the one-page study note</Link>. The catalogue is the <Link href="/blog">blog</Link>.
+            </p>
+          </div>
+        </section>
+
+        <section className="tight">
           <div className="container">
             <div className="cta-banner reveal">
               <div>

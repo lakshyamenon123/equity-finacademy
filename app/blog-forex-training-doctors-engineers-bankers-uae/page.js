@@ -346,7 +346,7 @@ export default function ForexTrainingCareersPost() {
                 The fields those words have to become are in <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>. The dirham figure is{" "}
                 <Link href="/blog-risk-management">how much to risk per trade</Link>. The topic order that sits underneath both is the <Link href="/courses">course tracks</Link>. A senior executive whose constraint is a board calendar and a written capital routine, rather than a rota, should read{" "}
                 <Link href="/blog-forex-education-senior-executives-dubai">forex education for senior executives in Dubai</Link>. Home in Jumeirah or Dubai Hills, when the question is what the private hour should contain, is{" "}
-                <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">private mentorship in Jumeirah and Dubai Hills</Link>.
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>.
               </p>
 
               <h2>A learning balance, with the salary left off the platform</h2>

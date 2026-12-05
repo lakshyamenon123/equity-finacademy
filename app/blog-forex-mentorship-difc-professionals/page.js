@@ -97,7 +97,7 @@ export default function DifcForexMentorshipPost() {
               </p>
               <p>
                 Premium, on this site, means a private one-to-one hour that can sit around a full professional week. It is not a second syllabus, and it is not a price printed by district. Private and group training starts from AED 1,500. The programme is confirmed when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. The geography of Downtown Dubai, Business Bay, DIFC, Dubai Marina, and Palm Jumeirah, including the drive, is a different note:{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>. Stay here for the work itself.
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Stay here for the work itself.
               </p>
 
               <h2>Finance at work is not a head start on the ticket</h2>

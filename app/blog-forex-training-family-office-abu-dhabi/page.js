@@ -161,7 +161,7 @@ export default function FamilyOfficeAbuDhabiPost() {
               <p>
                 The drive-or-online page for the capital is the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. Study from any emirate, written as the format rather than the capital, is the{" "}
                 <Link href="/online-forex-course-uae">online forex course</Link>. If the week is based in Downtown Dubai, DIFC, Business Bay, Dubai Marina, or on Palm Jumeirah, rather than in Abu Dhabi, read{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>. Home on Palm Jumeirah or in Emirates Hills, with a desk in Business Bay, is a separate commute note:{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Home on Palm Jumeirah or in Emirates Hills, with a desk in Business Bay, is a separate commute note:{" "}
                 <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">forex classes for those neighbourhoods</Link>.
               </p>
               <p>

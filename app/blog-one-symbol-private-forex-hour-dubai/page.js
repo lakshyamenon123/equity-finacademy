@@ -176,7 +176,7 @@ export default function OneSymbolPrivateHourPost() {
               <p>
                 DIFC professionals who already work in finance should keep desk information at the desk. The chart in the lesson is a personal practice chart. That boundary is{" "}
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link>. The same private hour, for a week spent in Downtown Dubai, Business Bay, or the Marina, is{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>.
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>.
               </p>
 
               <h2>The message</h2>

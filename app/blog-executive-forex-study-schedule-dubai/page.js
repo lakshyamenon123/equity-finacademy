@@ -35,6 +35,10 @@ const scheduleFaq = [
     q: "I live on Palm Jumeirah or in Dubai Marina. Do I have to drive in on a weeknight?",
     text: "No. In-person classes are in Dubai, UAE. The same private hour is taught live online, which is the format that survives when the drive is the part you will cancel. Use the room when you are already in the city for another reason. Ask for directions after the time is agreed.",
   },
+  {
+    q: "I work in Downtown Dubai, DIFC, or Business Bay. Is that a different programme?",
+    text: "No. Those districts, Dubai Marina, and Palm Jumeirah share the same two tracks and the same private hour. What changes is the time you can keep, and whether you come in on a day you are already in the city or take the hour online. Jumeirah and Dubai Hills do not get a separate syllabus either. What the programme should contain is on the premium programme note.",
+  },
 ];
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
@@ -56,7 +60,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-05",
   type: "BlogPosting",
 });
 
@@ -88,7 +92,7 @@ export default function ExecutiveForexStudySchedulePost() {
             <div className="blog-article">
               <span className="eyebrow">EXECUTIVES · DUBAI</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="27 Nov 2026 · 14 min read" />
+              <AuthorByline detail="27 Nov 2026 · updated 5 Dec 2026 · 16 min read" />
 
               <p>
                 A senior week in Dubai rarely fails for lack of interest. It fails because the hour was never given a start and a finish. The board meeting runs long, the drive from Business Bay takes the evening, and forex study becomes something you will do when the diary is quieter. The diary does not get quieter. This note is a way to place one-to-one learning inside a Sunday-to-Thursday working week without pretending you have an empty afternoon.
@@ -147,7 +151,40 @@ export default function ExecutiveForexStudySchedulePost() {
                 Home on Palm Jumeirah, in Dubai Marina, or along a route that is slow after seven is a scheduling fact, not a reason to skip the work. The in-person room is in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. If the drive is the part you will cancel, take the same private hour online. Say so in the first message, so nobody is holding a chair for a person who is still on the road.
               </p>
               <p>
-                A weekend one-to-one review is often the cleaner booking for this geography. You are not racing a weeknight. The chart is not printing new candles for most of Saturday and Sunday, which makes the hour honest: you are reviewing, not hunting a live move that is not there. If you are already in Downtown Dubai or DIFC for another meeting, attach an in-person hour to that day instead of creating a separate trip. The note on those districts as places, rather than as a diary, is <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for Downtown Dubai, DIFC, and the Marina</Link>. Home in Jumeirah or Dubai Hills is <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">private mentorship in Jumeirah and Dubai Hills</Link>. The drive from Palm Jumeirah, Emirates Hills, or Business Bay is <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">the neighbourhood note</Link>.
+                A weekend one-to-one review is often the cleaner booking for this geography. You are not racing a weeknight. The chart is not printing new candles for most of Saturday and Sunday, which makes the hour honest: you are reviewing, not hunting a live move that is not there. If you are already in Downtown Dubai or DIFC for another meeting, attach an in-person hour to that day instead of creating a separate trip.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Where the week is</th>
+                      <th>A time that usually survives</th>
+                      <th>Say this in the message</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>DIFC or Business Bay</td>
+                      <td>Before the first meeting, or after you are home. A gap between two meetings is rarely enough to cross the city and sit down.</td>
+                      <td>The district, and whether the hour is in the room on a day you are already there, or online.</td>
+                    </tr>
+                    <tr>
+                      <td>Downtown Dubai</td>
+                      <td>Attached to a day you are already in that part of the city, or online if the evening has become a dinner.</td>
+                      <td>That you can come in person that day, and one backup block if the dinner moves.</td>
+                    </tr>
+                    <tr>
+                      <td>Dubai Marina, Palm Jumeirah, Jumeirah, or Dubai Hills</td>
+                      <td>An evening or a Saturday you can travel once, or the same hour online from home.</td>
+                      <td>The commute you will not pretend is twenty minutes after a DIFC meeting.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                The programme those districts share is{" "}
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Home on Palm Jumeirah or in Emirates Hills, or a desk in Business Bay, when the question is the drive rather than the diary, is{" "}
+                <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">the neighbourhood note</Link>.
               </p>
 
               <h2>What belongs in forty-five minutes</h2>

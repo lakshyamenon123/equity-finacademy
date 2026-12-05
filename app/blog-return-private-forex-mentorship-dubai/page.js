@@ -59,7 +59,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-01",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-05",
   type: "BlogPosting",
 });
 
@@ -91,7 +91,7 @@ export default function ReturnPrivateMentorshipPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE MENTORSHIP</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="1 Dec 2026 · updated 4 Dec 2026 · 14 min read" />
+              <AuthorByline detail="1 Dec 2026 · updated 5 Dec 2026 · 16 min read" />
 
               <p>
                 A private hour that stops for a few weeks is an ordinary month for a founder, a DIFC professional, or an investor who manages their own capital. The board week moved. The travel ate the evening. The note was not written. This page is how to come back without turning the return into a new course, a new platform, and a promise to study every night.
@@ -224,6 +224,44 @@ export default function ReturnPrivateMentorshipPost() {
               <p>
                 The three lines that say which dirhams the hour is allowed to see, if you never wrote them before the gap, are{" "}
                 <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map before forex study</Link>. Fill them before you talk about catching up. Forex trading can lose the money in the learning account. A quiet month is not a debt the next ticket has to repay, and this page is not a forecast.
+              </p>
+
+              <h2>The night before, on the platform</h2>
+              <p>
+                The five lines book the hour. The night before is a shorter job, and it is not a new course. Four checks. If one fails, write that in the message. Do not repair it by opening a second broker at midnight.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Check</th>
+                      <th>What &quot;done&quot; looks like</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Login</td>
+                      <td>The demo or live login you used last time still opens. If it does not, that is the first sentence of the hour.</td>
+                    </tr>
+                    <tr>
+                      <td>Journal</td>
+                      <td>The last dated row. If the gap left the file empty, leave it empty. Do not write a month of rows the night before so the page looks calm.</td>
+                    </tr>
+                    <tr>
+                      <td>Specification</td>
+                      <td>The symbol&apos;s digits and contract size, as the terminal shows them now. If they changed while you were away, write that down. The syllabus does not change because a specification did.</td>
+                    </tr>
+                    <tr>
+                      <td>What you will not add</td>
+                      <td>A second symbol, a larger learning balance, or a second programme bought to make the quiet month look smaller.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                A release that falls on the day you return is not a reason to change this list. The job for that coincidence is{" "}
+                <Link href="/blog-forex-news-day-private-hour-dubai">a private hour when a major release falls on the same day</Link>. If someone at home or in the company will ask what the restart is for, the page you can forward is{" "}
+                <Link href="/blog-forex-study-note-spouse-cfo-dubai">a forex study note for a spouse or CFO</Link>.
               </p>
 
               <h2>Send the five lines</h2>

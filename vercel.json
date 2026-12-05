@@ -204,6 +204,26 @@
       "source": "/sitemap/",
       "destination": "https://www.equityfinacademy.com/sitemap.xml",
       "statusCode": 301
+    },
+    {
+      "source": "/blog-private-forex-mentorship-jumeirah-dubai-hills",
+      "destination": "https://www.equityfinacademy.com/blog-premium-forex-programme-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-private-forex-mentorship-jumeirah-dubai-hills/",
+      "destination": "https://www.equityfinacademy.com/blog-premium-forex-programme-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-vip-forex-mentorship-downtown-dubai-marina",
+      "destination": "https://www.equityfinacademy.com/blog-executive-forex-study-schedule-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-vip-forex-mentorship-downtown-dubai-marina/",
+      "destination": "https://www.equityfinacademy.com/blog-executive-forex-study-schedule-dubai",
+      "statusCode": 301
     }
   ],
   "headers": [

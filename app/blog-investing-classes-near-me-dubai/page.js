@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai and the UAE";
 const description =
-  "Searched investing classes near me in the UAE? Book a free demo in Dubai or online: forex, a share, or gold. Private or group. From AED 1,500.";
+  "Investing classes near me in Dubai: a live hour on forex, a share, or gold. In the city or online. Private or small group. Free demo. From AED 1,500.";
 
 const investingFaq = [
   {
@@ -34,7 +34,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me | UAE and Dubai Demo",
+  title: "Investing Classes Near Me in Dubai | Free Demo",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-05",
 });
 
 export default function InvestingClassesNearMePost() {
@@ -79,10 +79,10 @@ export default function InvestingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">INVESTING CLASSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="3 Nov 2026 · updated 3 Dec 2026 · 9 min read" />
+              <AuthorByline detail="3 Nov 2026 · updated 5 Dec 2026 · 9 min read" />
 
               <p>
-                Investing classes near me, typed in the UAE, usually means a live class you can reach: in a room in Dubai, or on a screen from Abu Dhabi, Sharjah, or another emirate. The map still mixes three markets. Equity Fin Academy teaches forex. The same MetaTrader 5 hour can open a share, an index, or gold when you name that symbol. A <Link href="/free-demo">free demo</Link> is how you see the hour before you enrol. Training starts from AED 1,500.
+                Investing classes near me, for someone in Dubai, means a live hour you can attend in the city or join online from Abu Dhabi, Sharjah, or another emirate. You name one market. Equity Fin Academy teaches forex, and the same MetaTrader 5 hour can open a share, an index, or gold. Private or small group, with <Link href="/gopi-chandran">Gopi Chandran</Link>. A <Link href="/free-demo">free demo</Link> is how you see the hour before you travel. Training starts from AED 1,500.
               </p>
               <p>
                 This note is how to sort that search before you travel. The forex visit checklist, once you already know you want currencies, is <Link href="/blog-forex-classes-near-me-dubai">forex classes near me in Dubai</Link>. The seat, once you want currencies, is the <Link href="/courses">forex trading course in Dubai</Link>. A budget or a bill is a different room, on <Link href="/blog-personal-finance-classes-near-me-dubai">personal finance and budgeting classes near me</Link>.

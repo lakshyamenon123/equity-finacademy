@@ -163,8 +163,10 @@ export default function HomePage() {
               <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link>{" "}
               is the note a short evening can finish.{" "}
               <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link>{" "}
-              is the folder of broker statements you could hand an adviser. The second page is education. It is not tax advice, and neither page picks a trade. If the private hour has been quiet for weeks,{" "}
-              <Link href="/blog-return-private-forex-mentorship-dubai">returning after a gap</Link> is the message to send. If you already watch a currency, gold, and a share,{" "}
+              is the folder of broker statements you could hand an adviser. The second page is education. It is not tax advice, and neither page picks a trade.               If the private hour has been quiet for weeks,{" "}
+              <Link href="/blog-return-private-forex-mentorship-dubai">returning after a gap</Link> is the message to send. If a data release falls on that day,{" "}
+              <Link href="/blog-forex-news-day-private-hour-dubai">the news-day hour</Link> keeps the sitting and leaves the ticket alone. If a spouse or CFO will ask what the study is for,{" "}
+              <Link href="/blog-forex-study-note-spouse-cfo-dubai">the one-page note</Link> is what you can hand them. If you already watch a currency, gold, and a share,{" "}
               <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for the private hour</Link> is how the chart is chosen.
             </p>
             <p>

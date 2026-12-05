@@ -171,7 +171,7 @@ export default function AfterPrivateForexLessonPost() {
               <p>
                 Two times are enough. One is a weekday evening after a desk in DIFC or Business Bay. The other is a weekend review, when you will not drive from the Marina or Palm Jumeirah. If you will be in Abu Dhabi, say so, and take the hour online rather than promising a room you cannot reach. The diary problem, written as a week rather than as a capture, is{" "}
                 <Link href="/blog-executive-forex-study-schedule-dubai">how to fit forex learning around a busy executive schedule</Link>. Districts that share one private format are{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for Downtown Dubai, DIFC and the Marina</Link>.
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>.
               </p>
               <p>
                 If the next date slips and several weeks pass, do not rewrite this note to look continuous. Send the gap as a date. That message is{" "}

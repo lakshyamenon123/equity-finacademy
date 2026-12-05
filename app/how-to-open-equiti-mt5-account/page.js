@@ -9,7 +9,7 @@ import { EQUITI_DISCLOSURE } from "../lib/equiti";
 const path = "/how-to-open-equiti-mt5-account";
 const headline = "How to Open an Equiti MT5 Account";
 const description =
-  "Step-by-step: open an Equiti Standard account through my IB link, complete the portal application, and log into MetaTrader 5. For UAE and GCC traders. Trading is risky.";
+  "Open an Equiti Standard account through the introducing-broker link, finish the portal form, and log into MetaTrader 5. For UAE and GCC traders.";
 
 const steps = [
   {
@@ -59,7 +59,7 @@ const faqs = [
 ];
 
 export const metadata = pageMetadata({
-  title: "How to Open an Equiti MT5 Account (UAE and GCC) | Equity Fin Academy",
+  title: "How to Open an Equiti MT5 Account | UAE and GCC",
   description,
   keywords:
     "open equiti account, equiti MT5, how to open equiti MT5 account, equiti portal, equiti standard account, equiti login",
