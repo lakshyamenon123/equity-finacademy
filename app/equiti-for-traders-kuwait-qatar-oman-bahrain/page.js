@@ -8,7 +8,7 @@ import { EQUITI_DISCLOSURE } from "../lib/equiti";
 const path = "/equiti-for-traders-kuwait-qatar-oman-bahrain";
 const headline = "Equiti for Traders in Kuwait, Qatar, Oman and Bahrain";
 const description =
-  "What to know if you are in Kuwait, Qatar, Oman or Bahrain and considering an Equiti account via an introducing broker: entity, platforms, gold and forex on MT5, and the risks.";
+  "Equiti for traders in Kuwait, Qatar, Oman and Bahrain: which entity the introducing-broker link opens, and what to re-check before you fund.";
 
 const faqs = [
   {

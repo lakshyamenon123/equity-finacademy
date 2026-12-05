@@ -473,7 +473,7 @@ export default function WhyChooseUsPage() {
             <p>
               Two longer notes sit next to this worksheet.{" "}
               <Link href="/blog-forex-trading-business-owners-uae">Forex education for business owners in the UAE</Link> is how a founder separates company cash from a trading balance and keeps a short week.{" "}
-              <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">Private mentorship for Downtown Dubai, DIFC and the Marina</Link> is the same private hour when the week is spent in those districts, Business Bay, or on Palm Jumeirah. The booking mechanics for a company calendar stay in{" "}
+              <Link href="/blog-executive-forex-study-schedule-dubai">How a full week places the private hour</Link> covers Downtown Dubai, DIFC, Business Bay, the Marina, and Palm Jumeirah. The booking mechanics for a company calendar stay in{" "}
               <Link href="/blog-executive-forex-coaching-dubai">executive forex coaching</Link>. Fill the six lines here, then send them from <Link href="/contact">contact</Link>.
             </p>
           </div>

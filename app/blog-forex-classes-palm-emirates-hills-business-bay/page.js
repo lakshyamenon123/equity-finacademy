@@ -97,7 +97,7 @@ export default function PalmEmiratesHillsBusinessBayPost() {
               <p>
                 If the week is a founder&apos;s diary that will not repeat, including study from these same places, read{" "}
                 <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">private forex coaching for an irregular week</Link>. If the week is spent in Downtown Dubai, DIFC, Dubai Marina, and Palm Jumeirah as offices you pass through, read{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>. Stay here when the question is home versus desk: Palm Jumeirah, Emirates Hills, or Business Bay. The teacher is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Stay here when the question is home versus desk: Palm Jumeirah, Emirates Hills, or Business Bay. The teacher is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time.
               </p>
 
@@ -146,7 +146,7 @@ export default function PalmEmiratesHillsBusinessBayPost() {
               </div>
               <p>
                 Nearby homes follow the same rule for the drive. Jumeirah is not Palm Jumeirah, and Dubai Hills is not Emirates Hills. What a private programme should contain for someone who lives in Jumeirah or Dubai Hills is{" "}
-                <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">private forex mentorship in Jumeirah and Dubai Hills</Link>. Arabian Ranches is not a different course either. If the drive is the part you cannot add, take the hour online. The classroom remains in Dubai, UAE. The marketing pages do not print a floor or a building name. Ask for directions on WhatsApp after a time is agreed.
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Arabian Ranches is not a different course either. If the drive is the part you cannot add, take the hour online. The classroom remains in Dubai, UAE. The marketing pages do not print a floor or a building name. Ask for directions on WhatsApp after a time is agreed.
               </p>
 
               <h2>One visit, then the screen</h2>

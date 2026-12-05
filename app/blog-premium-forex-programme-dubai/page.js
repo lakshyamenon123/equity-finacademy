@@ -12,7 +12,7 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 
 const path = "/blog-premium-forex-programme-dubai";
-const headline = "Forex Trading Courses in Dubai: What a Premium Programme Should Include";
+const headline = "What a Premium Forex Programme in Dubai Should Include";
 const description =
   "What a premium forex programme in Dubai should include before you enrol: a named teacher, a written topic order, live chart time, and a fee quote in AED.";
 
@@ -33,6 +33,10 @@ const premiumFaq = [
     q: "How do I see the teaching before I pay for a month?",
     text: "Book a free demo class. Say whether you want a private hour or a small group, in Dubai or online, and which evenings you can keep on Gulf Standard Time. Ask for the fee in AED after you have seen the hour.",
   },
+  {
+    q: "Does Jumeirah, Dubai Hills, Downtown, or the Marina get a different programme?",
+    text: "No. The two tracks are the same in every district, and the fee is not printed by neighbourhood. Jumeirah and Dubai Hills do not add a syllabus. Downtown Dubai, DIFC, Business Bay, Dubai Marina, and Palm Jumeirah do not either. If the question is the drive, take the hour online, or read the neighbourhood note for Palm Jumeirah, Emirates Hills, and Business Bay. If the question is what the programme contains, you are on the right page.",
+  },
 ];
 
 const brokerEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
@@ -51,7 +55,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-05",
   type: "BlogPosting",
 });
 
@@ -83,7 +87,7 @@ export default function PremiumForexProgrammeDubaiPost() {
             <div className="blog-article">
               <span className="eyebrow">FOREX COURSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="30 Nov 2026 · updated 4 Dec 2026 · 16 min read" />
+              <AuthorByline detail="30 Nov 2026 · updated 5 Dec 2026 · 18 min read" />
 
               <p>
                 Premium, on a forex course page in Dubai, is often a mood. Dark colours, a word like exclusive, and a fee that arrives late. A person who already runs a company, sits in DIFC, or looks after family capital does not need a mood. They need to know what the hour contains, what it refuses to touch, and what the dirham amount is buying. This note is that list. It is education. It is not a promise about markets, and it is not advice about wealth you already hold.
@@ -210,6 +214,53 @@ export default function PremiumForexProgrammeDubaiPost() {
                 Which dirhams belong in that third sitting is{" "}
                 <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When the third sitting&apos;s number cannot be said aloud, the room is{" "}
                 <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">a private hour rather than a group</Link>. Forex trading can lose the money placed at a broker. Four tidy sittings do not change that, and they are not a promise about the following month.
+              </p>
+
+              <h2>The district does not change the tracks</h2>
+              <p>
+                Jumeirah, Dubai Hills, Downtown Dubai, DIFC, Business Bay, Dubai Marina, and Palm Jumeirah are places a week is spent. They are not separate courses, and they are not a reason to pay a different fee. The classroom is in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. If the drive is the part you will cancel, take the same hour online on Gulf Standard Time and say so in the first message.
+              </p>
+              <p>
+                Where to put that hour inside a Sunday-to-Thursday week, including a weekend review while the forex market is shut, is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Home on Palm Jumeirah or in Emirates Hills, or a desk in Business Bay, when the question really is the commute, stays on{" "}
+                <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">the neighbourhood note</Link>. This page stays on the programme.
+              </p>
+
+              <h2>Four sittings, named against the published list</h2>
+              <p>
+                The month above is the shape. This is the same month with the topic names from the courses page, so you can see you are not buying a hidden list. Stop at the line you cannot yet do. Do not skip ahead to make the month feel advanced.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Sitting</th>
+                      <th>The published topic, and the sentence you leave with</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>First</td>
+                      <td>Basics of forex, on the symbol you named. You can say which currency is the base and which is the quote.</td>
+                    </tr>
+                    <tr>
+                      <td>Second</td>
+                      <td>One candle, then the last swing. Candlestick patterns, then market structure. A pattern name without the swing is not this sitting.</td>
+                    </tr>
+                    <tr>
+                      <td>Third</td>
+                      <td>A dirham amount a loss on the learning sleeve is allowed to cost, written before anyone discusses size.</td>
+                    </tr>
+                    <tr>
+                      <td>Fourth</td>
+                      <td>If you can already say the three lines above, the next topic on your track. If you cannot, this sitting repeats the swing. It does not jump to market profile.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Heikin Ashi, imbalance, and the later tools wait until the swing is easy to point at. That order is the course. A neighbourhood does not rearrange it. How to test any school&apos;s list the same way is{" "}
+                <Link href="/blog-forex-trading-courses-dubai">how to read a forex course syllabus in Dubai</Link>.
               </p>
 
               <h2>A checklist to take into the demo</h2>

@@ -158,6 +158,49 @@ export default function CoursesPage() {
         </section>
 
         <section className="tight">
+          <div className="container prose-block">
+            <span className="eyebrow">WHO THE COURSES ARE FOR</span>
+            <h2>Forex trading courses in Dubai, for a week that is already full.</h2>
+            <p>
+              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 1,500. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit.
+            </p>
+            <div className="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>If this is you</th>
+                    <th>Start here</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>You run a company, sit in DIFC, or manage your own capital, and the week is already full.</td>
+                    <td>Name two times you can keep before you choose a track. The diary note is <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the hour</Link>.</td>
+                  </tr>
+                  <tr>
+                    <td>You cannot yet say what a candle did, or which currency in the pair is the base.</td>
+                    <td>Basic to Intermediate, in the order below. Do not book the advanced track to skip the swing.</td>
+                  </tr>
+                  <tr>
+                    <td>You can already point at a swing high and a swing low.</td>
+                    <td>Advanced Institutional Strategies. The later tools assume that sentence.</td>
+                  </tr>
+                  <tr>
+                    <td>The balance, the employer, or family capital cannot be said in a group.</td>
+                    <td>A private hour. The room for that case is <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              What to check before you pay for a longer seat is{" "}
+              <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. How to read any school&apos;s topic list, including this one, is{" "}
+              <Link href="/blog-forex-trading-courses-dubai">how to read a forex course syllabus</Link>. A <Link href="/free-demo">free demo class</Link> is how you see the hour before the quote becomes a month.
+            </p>
+          </div>
+        </section>
+
+        <section className="tight">
           <div className="container">
             <div className="section-head reveal">
               <span className="eyebrow">HOW ENROLMENT WORKS</span>
@@ -296,7 +339,7 @@ export default function CoursesPage() {
               Evening groups are often after 7pm Gulf Standard Time, once a Sunday-to-Thursday workday has finished. The exact hour is agreed when you enquire. The academy is open 24/7. From Saturday morning until Monday morning, UAE time, the forex market is shut, so a weekend hour can still review a chart you marked during the week. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you pick a track. Private and group training starts from AED 1,500.
             </p>
             <p>
-              The capital&apos;s choice, online or a visit to Dubai, is the <Link href="/forex-course-abu-dhabi">currency trading course for Abu Dhabi</Link>. Sharjah students use the <Link href="/forex-course-sharjah">forex course in Sharjah</Link>. People who live or work in Dubai Marina, DIFC, or Business Bay can read <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">how a private hour fits those districts</Link> before they book. WhatsApp is <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">+971 55 904 7030</a>.
+              The capital&apos;s choice, online or a visit to Dubai, is the <Link href="/forex-course-abu-dhabi">currency trading course for Abu Dhabi</Link>. Sharjah students use the <Link href="/forex-course-sharjah">forex course in Sharjah</Link>. People who live or work in Dubai Marina, DIFC, or Business Bay can read <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link> before they book. WhatsApp is <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">+971 55 904 7030</a>.
             </p>
           </div>
         </section>

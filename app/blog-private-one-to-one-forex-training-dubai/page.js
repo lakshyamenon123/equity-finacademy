@@ -225,8 +225,8 @@ export default function PrivateOneToOneFortnightPost() {
               </p>
               <p>
                 Home in Jumeirah or Dubai Hills, when the question is what a private programme should include, is{" "}
-                <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">private mentorship in Jumeirah and Dubai Hills</Link>. Downtown Dubai, DIFC, Business Bay, Dubai Marina, or Palm Jumeirah, when the question is the drive, is{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>. A finance job in DIFC is{" "}
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Downtown Dubai, DIFC, Business Bay, Dubai Marina, or Palm Jumeirah, when the question is the drive, is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. A finance job in DIFC is{" "}
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link>. A founder whose week will not repeat is{" "}
                 <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">private forex coaching for an irregular week</Link>.
               </p>

@@ -171,7 +171,7 @@ export default function TwoDecisionMakersPost() {
               <p>
                 Abu Dhabi is the same rule at a longer distance. If one of you is in the capital for part of the week, say which days, and do not book a Dubai room on a day that person is not in the city. Online study uses Gulf Standard Time. The capital page, for a reader who is based there rather than splitting the week, is{" "}
                 <Link href="/blog-private-forex-mentorship-abu-dhabi">private forex mentorship in Abu Dhabi</Link>. Districts inside Dubai that share one private format are{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">Downtown Dubai, DIFC and the Marina</Link> and{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link> and{" "}
                 <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">Palm Jumeirah, Emirates Hills and Business Bay</Link>. A desk that already works in finance is{" "}
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link>. None of those pages replaces the sentence that two people will attend.
               </p>

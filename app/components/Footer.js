@@ -106,6 +106,8 @@ export default function Footer() {
             <div className="footer-col">
               <h3>Learn</h3>
               <Link href="/blog">Blog</Link>
+              <Link href="/blog-forex-news-day-private-hour-dubai">Private Hour on a News Day</Link>
+              <Link href="/blog-forex-study-note-spouse-cfo-dubai">Note for a Spouse or CFO</Link>
               <Link href="/blog-personal-capital-map-before-forex-dubai">Personal Capital Map</Link>
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or Group, When Numbers Stay Private</Link>
               <Link href="/blog-return-private-forex-mentorship-dubai">Return to Private Mentorship</Link>
@@ -125,13 +127,11 @@ export default function Footer() {
               <Link href="/blog-private-one-to-one-forex-training-dubai">Private One-to-One Forex Training</Link>
               <Link href="/blog-premium-executive-forex-mentorship-dubai">Executive Mentorship Brief</Link>
               <Link href="/blog-forex-education-senior-executives-dubai">Senior Executive Forex Routine</Link>
-              <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">Mentorship in Jumeirah and Dubai Hills</Link>
               <Link href="/blog-forex-training-family-office-abu-dhabi">Family Office Forex Training</Link>
               <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">Palm, Emirates Hills, Business Bay</Link>
               <Link href="/blog-forex-mentorship-difc-professionals">DIFC Forex Mentorship</Link>
               <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">Coaching for an Irregular Week</Link>
               <Link href="/blog-forex-trading-business-owners-uae">Forex for Business Owners</Link>
-              <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">Private Mentorship in Downtown Dubai</Link>
               <Link href="/blog-private-forex-mentorship-abu-dhabi">Private Mentorship in Abu Dhabi</Link>
               <Link href="/blog-forex-training-doctors-engineers-bankers-uae">Doctors, Engineers and Bankers</Link>
               <Link href="/blog-executive-forex-coaching-dubai">Executive Forex Coaching</Link>

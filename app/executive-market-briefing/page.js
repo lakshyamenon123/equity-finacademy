@@ -13,7 +13,7 @@ const path = "/executive-market-briefing";
 const title = "Executive Market Briefing in Dubai";
 const nextBriefing = "The 3 December 2026 briefing has been held. The next date is confirmed on WhatsApp.";
 const description =
-  "A small monthly market briefing in Dubai, UAE, with Gopi Chandran, plus an online seat. The 3 December 2026 evening has been held. The next date is confirmed on WhatsApp.";
+  "A small market briefing in Dubai, UAE, with Gopi Chandran, plus an online seat. The 3 December 2026 evening has been held. The next date is on WhatsApp.";
 
 export const metadata = pageMetadata({
   title: "Executive Market Briefing in Dubai | Equity Fin Academy",

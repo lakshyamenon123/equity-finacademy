@@ -31,7 +31,7 @@ const faqs = [
 ];
 
 export const metadata = pageMetadata({
-  title: "Equiti Review 2026 for UAE and GCC Traders | Equity Fin Academy",
+  title: "Equiti Review 2026 for UAE and GCC Traders",
   description,
   keywords:
     "equiti review, equiti review UAE, equiti broker UAE, equiti Seychelles, Equiti Brokerage (Seychelles) Limited, equiti MT5, equiti standard account",

@@ -36,7 +36,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-17",
-  dateModified: "2026-11-17",
+  dateModified: "2026-12-05",
   type: "BlogPosting",
 });
 
@@ -67,7 +67,7 @@ export default function ExecutiveForexCoachingPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE COACHING</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="17 Nov 2026 · 10 min read" />
+              <AuthorByline detail="17 Nov 2026 · updated 5 Dec 2026 · 12 min read" />
 
               <p>
                 A business owner in Dubai already runs a calendar that other people can move. Board papers, site visits, a client dinner in Business Bay, a flight that lands after the London close. Executive forex coaching, as Equity Fin Academy uses the phrase, is a private hour with{" "}
@@ -93,6 +93,35 @@ export default function ExecutiveForexCoachingPost() {
               <p>
                 Write the week down before you ask for a time. Most owners can protect one block of about an hour if they choose it, and almost none can protect a block that someone else chose on a Tuesday. Say the constraint in the first message. &quot;After 8pm on weekdays, or Saturday morning&quot; is a usable line. &quot;I am flexible&quot; is not, because the reply then has to guess.
               </p>
+              <p>Three shapes of company week show up in the same inbox. Name yours. The hour is different. The syllabus is not.</p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>The week</th>
+                      <th>What to protect</th>
+                      <th>What to leave off the platform</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>A board or payroll week</td>
+                      <td>One evening after the papers are sent, or a Saturday review. Do not book the morning of the meeting.</td>
+                      <td>Operating cash. The learning amount is a separate line, written before the chart opens.</td>
+                    </tr>
+                    <tr>
+                      <td>A travel week</td>
+                      <td>One online hour in a city where you will be awake, named before you fly. Gulf Standard Time still applies to the classroom.</td>
+                      <td>A ticket from an airport lounge. The order window can wait until you are at a desk.</td>
+                    </tr>
+                    <tr>
+                      <td>An ordinary operating week</td>
+                      <td>The same weekday evening for a fortnight, or a weekend review if evenings die. If the block is missed twice, move it.</td>
+                      <td>A second symbol added because the week felt quiet. One chart is the booking.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
               <p>
                 Weekend seats are a normal request. See <Link href="/weekend-forex-classes-dubai">weekend forex classes in Dubai</Link>. How a one-to-one hour chooses a weekend review or a weekday evening is <Link href="/blog-executive-forex-study-schedule-dubai">a study schedule for a busy executive week</Link>. The written risk lines for a founder, as distinct from the diary, are in <Link href="/blog-forex-risk-framework-business-owners-dubai">a forex risk framework for business owners in Dubai</Link>. A shared evening, when you want the syllabus rather than your own file, is <Link href="/blog-evening-group-forex-classes-dubai">evening group classes on Gulf Standard Time</Link>. If the London and New York overlap is when you are still in meetings, say so. A quieter hour is a valid booking. Session times are in <Link href="/blog-forex-market-hours-dubai">forex market hours in Dubai</Link>.
               </p>

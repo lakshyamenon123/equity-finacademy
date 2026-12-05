@@ -207,8 +207,8 @@ export default function SeniorExecutiveForexRoutinePost() {
               <h2>Where you sit in the city is a separate question</h2>
               <p>
                 Downtown Dubai, DIFC, Business Bay, Dubai Marina, and Palm Jumeirah are covered as a scheduling note in{" "}
-                <Link href="/blog-vip-forex-mentorship-downtown-dubai-marina">private mentorship for those districts</Link>. Home in Jumeirah or Dubai Hills, and the question of what the private programme should contain, is{" "}
-                <Link href="/blog-private-forex-mentorship-jumeirah-dubai-hills">private forex mentorship in Jumeirah and Dubai Hills</Link>. The drive from Palm Jumeirah, Emirates Hills, or Business Bay is{" "}
+                <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Home in Jumeirah or Dubai Hills, and the question of what the private programme should contain, is{" "}
+                <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. The drive from Palm Jumeirah, Emirates Hills, or Business Bay is{" "}
                 <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">the neighbourhood note</Link>. A finance job in DIFC, written as the work rather than the commute, is{" "}
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link>. This page stays on the capital routine. Those pages stay on the place and the job.
               </p>

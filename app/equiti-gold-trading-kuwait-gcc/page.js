@@ -8,7 +8,7 @@ import { EQUITI_DISCLOSURE } from "../lib/equiti";
 const path = "/equiti-gold-trading-kuwait-gcc";
 const headline = "Trading Gold (XAUUSD) with Equiti on MT5 — for Kuwait and the GCC";
 const description =
-  "How gold CFDs on Equiti’s MT5 work for traders in Kuwait, Qatar, Oman, Bahrain and the UAE: contract size, typical spread, and what to check before you trade. High risk of loss.";
+  "How gold CFDs on Equiti’s MT5 work in Kuwait and the GCC: contract size, typical spread, and what to re-check in the specification before you trade.";
 
 const faqs = [
   {
@@ -30,7 +30,7 @@ const faqs = [
 ];
 
 export const metadata = pageMetadata({
-  title: "Equiti for Gold Trading in Kuwait and the GCC (XAUUSD on MT5)",
+  title: "Equiti Gold Trading in Kuwait and the GCC",
   description,
   keywords:
     "trade gold MT5, XAUUSD broker, gold trading account, gold trading Kuwait, equiti gold, XAUUSD GCC, equiti MT5 gold",
