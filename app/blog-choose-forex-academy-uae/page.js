@@ -27,9 +27,10 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "What to check before you pay a forex training academy in the UAE, and how Equity Fin Academy answers those checks with published facts.",
+    "How to compare a forex training academy in the UAE: a named instructor, a real syllabus, a regulated broker, and reviews you can open yourself.",
   path,
   datePublished: "2026-10-23",
+  type: "BlogPosting",
 });
 
 export default function ChooseAcademyPost() {

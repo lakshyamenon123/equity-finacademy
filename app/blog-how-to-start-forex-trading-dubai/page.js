@@ -31,6 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-04",
+  type: "BlogPosting",
 });
 
 export default function HowToStartForexTradingDubaiPost() {

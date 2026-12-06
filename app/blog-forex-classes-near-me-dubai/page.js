@@ -34,6 +34,7 @@ const postSchema = articleSchema({
   path,
   datePublished: "2026-10-29",
   dateModified: "2026-12-02",
+  type: "BlogPosting",
 });
 
 export default function ForexClassesNearMeDubaiPost() {

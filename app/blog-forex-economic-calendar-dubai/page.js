@@ -33,6 +33,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-30",
+  type: "BlogPosting",
 });
 
 export default function ForexEconomicCalendarDubaiPost() {

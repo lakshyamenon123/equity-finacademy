@@ -31,6 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-26",
+  type: "BlogPosting",
 });
 
 export default function OneToOneForexClassesPost() {

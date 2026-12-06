@@ -26,9 +26,10 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "What beginners actually study in the Dubai classroom, how a cohort runs, and which promises are not part of the course.",
+    "What a beginner forex course in Dubai includes: the Basic to Intermediate group class, the topics in order, and what is not promised.",
   path,
   datePublished: "2026-10-23",
+  type: "BlogPosting",
 });
 
 export default function BeginnersCoursePost() {

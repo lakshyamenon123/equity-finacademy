@@ -48,6 +48,7 @@ const postSchema = articleSchema({
   path,
   datePublished: "2026-11-10",
   dateModified: "2026-12-03",
+  type: "BlogPosting",
 });
 
 export default function PersonalFinanceClassesNearMePost() {
