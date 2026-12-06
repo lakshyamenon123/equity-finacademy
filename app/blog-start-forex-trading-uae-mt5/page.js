@@ -27,10 +27,11 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "A step-by-step way to start forex trading in the UAE: learn the basics, install MetaTrader 5, and open a StarTrader account.",
+    "The first sequence for forex in the UAE: what to learn, how to install MetaTrader 5, and how to open a StarTrader account before you trade.",
   path,
   datePublished: "2026-10-24",
   dateModified: "2026-11-10",
+  type: "BlogPosting",
 });
 
 export default function StartForexMt5Post() {

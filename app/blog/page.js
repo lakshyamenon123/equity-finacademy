@@ -60,6 +60,32 @@ const posts = [
     time: "8 min read",
   },
   {
+    href: "/blog-private-executive-forex-mentorship-diary-dubai",
+    icon: (
+      <>
+        <rect x="4" y="5" width="16" height="15" rx="2" />
+        <path d="M8 3v4M16 3v4M4 10h16" />
+      </>
+    ),
+    cat: "Executive Mentorship",
+    title: "The Calendar Hold for a Private Executive Forex Mentorship",
+    desc: "The title, who is invited, Dubai or online, and one sentence in the notes before the hour is treated as booked.",
+    time: "12 min read",
+  },
+  {
+    href: "/blog-group-or-private-forex-question-dubai",
+    icon: (
+      <>
+        <path d="M5 6h14M5 12h14M5 18h9" />
+        <circle cx="18" cy="18" r="2" />
+      </>
+    ),
+    cat: "Group or Private",
+    title: "Group or Private Forex Classes: Write the Question First",
+    desc: "One sentence that names the chart and the gap, before you choose a group class or a private hour in Dubai.",
+    time: "12 min read",
+  },
+  {
     href: "/blog-forex-news-day-private-hour-dubai",
     icon: (
       <>

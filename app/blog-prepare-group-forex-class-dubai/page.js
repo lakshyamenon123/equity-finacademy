@@ -32,6 +32,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-01",
+  type: "BlogPosting",
 });
 
 export default function PrepareGroupForexClassPost() {

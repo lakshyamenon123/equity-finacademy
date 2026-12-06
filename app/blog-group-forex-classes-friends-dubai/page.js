@@ -32,6 +32,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-31",
+  type: "BlogPosting",
 });
 
 export default function GroupForexClassesFriendsPost() {

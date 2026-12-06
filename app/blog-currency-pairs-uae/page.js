@@ -34,6 +34,7 @@ const postSchema = articleSchema({
   path,
   datePublished: "2026-10-30",
   dateModified: "2026-11-10",
+  type: "BlogPosting",
 });
 
 export default function CurrencyPairsUaePost() {

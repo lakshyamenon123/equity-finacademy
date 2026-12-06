@@ -27,10 +27,11 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "How to choose between a private one-to-one forex lesson and a group class in Dubai, based on pace, questions, and a working week.",
+    "Private one-to-one forex classes and group classes in Dubai suit different weeks. See which room fits, and when to book both.",
   path,
   datePublished: "2026-10-24",
   dateModified: "2026-11-10",
+  type: "BlogPosting",
 });
 
 export default function PrivateVsGroupPost() {
