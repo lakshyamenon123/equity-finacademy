@@ -11,6 +11,7 @@ import RelatedTraining from "../components/RelatedTraining";
 import FaqList from "../components/FaqList";
 import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, webPageSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
+import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 
 const coursesTitle = "Forex trading courses in Dubai";
@@ -245,7 +246,9 @@ export default function CoursesPage() {
                   ))}
                 </ul>
                 <div className="cta-row">
-                  <OpenChatLink className="btn btn-outline btn-block">Enquire About This Course</OpenChatLink>
+                  <Link href={contactCourseHref(BASIC_COURSE)} className="btn btn-outline btn-block">
+                    Enquire About This Course
+                  </Link>
                 </div>
               </div>
 
@@ -265,7 +268,9 @@ export default function CoursesPage() {
                   ))}
                 </ul>
                 <div className="cta-row">
-                  <OpenChatLink className="btn btn-primary btn-block">Enquire About This Course</OpenChatLink>
+                  <Link href={contactCourseHref(ADVANCED_COURSE)} className="btn btn-primary btn-block">
+                    Enquire About This Course
+                  </Link>
                 </div>
               </div>
             </div>
@@ -329,7 +334,10 @@ export default function CoursesPage() {
               group forex training starts from AED 1,500. Lifetime WhatsApp access stays on
               the Advanced track only and is not a booked one-to-one hour.{" "}
               <Link href="/private-group-forex-training-dubai">Private and group forex training</Link> compares the two
-              rooms.
+              rooms. Investors who already decide a personal sleeve, with no second principal in the room, can read{" "}
+              <Link href="/blog-forex-mentorship-self-directed-investors-dubai">forex mentorship for self-directed investors in Dubai</Link>.
+              A professional who can keep one private sitting in a month, rather than every fortnight, can read{" "}
+              <Link href="/blog-vip-one-to-one-forex-programme-dubai">a VIP one-to-one hour for a busy month</Link>.
             </p>
             <h2>How the forex trading course runs in the UAE</h2>
             <p>

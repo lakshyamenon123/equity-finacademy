@@ -122,6 +122,8 @@ const PAGES = new Set([
   "/best-forex-course-dubai",
   "/blog",
   "/blog-after-private-forex-lesson-dubai",
+  "/blog-forex-mentorship-self-directed-investors-dubai",
+  "/blog-vip-one-to-one-forex-programme-dubai",
   "/blog-candlestick-patterns",
   "/blog-choose-forex-academy-uae",
   "/blog-choose-forex-mentor-dubai",
@@ -269,9 +271,11 @@ export function middleware(request) {
   // redirect it. Search Console listed those URLs as "Page with redirect" and
   // validation failed while the 301 was in place. The page returns 200. The
   // canonical, in the HTML and the Link header, stays the clean contact URL.
-  // The form ignores the parameter. Internal links use /contact with no query.
-  // A different capitalisation, such as /Contact?course=, still goes to
-  // /contact in one hop, and keeps the query so that hop is not a loop.
+  // The form reads `course` from that query, and from a hash such as
+  // #basic-intermediate, so the track can still be preselected. Internal
+  // links use the hash. The fragment is not a second crawl URL. A different
+  // capitalisation, such as /Contact?course=, still goes to /contact in one
+  // hop, and keeps the query so that hop is not a loop.
   const isContact = stripped.toLowerCase() === "/contact";
 
   for (const key of [...params.keys()]) {

@@ -2,7 +2,7 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import JsonLd from "../components/JsonLd";
 import DubaiMap from "../components/DubaiMap";
-import ShortLeadForm from "../components/ShortLeadForm";
+import ContactCourseForm from "../components/ContactCourseForm";
 import RelatedTraining from "../components/RelatedTraining";
 import Link from "next/link";
 import { pageMetadata } from "../lib/seo";
@@ -105,7 +105,7 @@ export default function ContactPage() {
               <p style={{ marginTop: 0 }}>
                 Private and group forex training at Equity Fin Academy starts from AED 1,500, with the programme tailored to your experience, schedule and goals.
               </p>
-              <ShortLeadForm
+              <ContactCourseForm
                 id="contact-lead-form"
                 interest={INTEREST_FEES}
                 options={["Private one-to-one", "Small group", "Online", "Not sure yet"]}

@@ -98,7 +98,8 @@ export default function FamilyOfficeAbuDhabiPost() {
                 <Link href="/blog-forex-portfolio-diversification-uae">forex beside a portfolio</Link>. The Abu Dhabi note that lists exposure you may already have, before a trading account, is{" "}
                 <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for professionals in the capital</Link>. Stay here when the constraint is a family office or a personal book in the capital, rather than the definition of diversification. How a professional week in Abu Dhabi books a private hour, without this capital question, is{" "}
                 <Link href="/blog-private-forex-mentorship-abu-dhabi">private forex mentorship in Abu Dhabi</Link>. The teacher is{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>. The classroom is in Dubai, UAE. Online study from Abu Dhabi uses the same instructor on Gulf Standard Time.
+                <Link href="/gopi-chandran">Gopi Chandran</Link>. The classroom is in Dubai, UAE. Online study from Abu Dhabi uses the same instructor on Gulf Standard Time. An investor in Dubai who decides a personal sleeve alone, with no office staff and no second principal, should read{" "}
+                <Link href="/blog-forex-mentorship-self-directed-investors-dubai">forex mentorship for self-directed investors</Link>.
               </p>
 
               <h2>Three amounts, and the class discusses one of them</h2>

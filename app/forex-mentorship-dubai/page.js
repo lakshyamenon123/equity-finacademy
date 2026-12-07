@@ -159,7 +159,9 @@ export default function ForexMentorshipDubaiPage() {
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link>.
             </p>
             <p>
-              If the private hour has already lapsed for several weeks, read{" "}
+              Investors who already decide a personal sleeve, with no second principal in the room, can read{" "}
+              <Link href="/blog-forex-mentorship-self-directed-investors-dubai">forex mentorship for self-directed investors in Dubai</Link>. A professional who can keep one private sitting in a month, rather than a fortnight, can read{" "}
+              <Link href="/blog-vip-one-to-one-forex-programme-dubai">a VIP one-to-one hour for a busy month</Link>. If the private hour has already lapsed for several weeks, read{" "}
               <Link href="/blog-return-private-forex-mentorship-dubai">returning to private forex mentorship after a gap</Link> before you book three formats to make up the time. The note a short evening can still finish is{" "}
               <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. Broker statements, kept apart from that note, are{" "}
               <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits for UAE traders</Link>. That page is education. It is not tax advice.
