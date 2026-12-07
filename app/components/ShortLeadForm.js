@@ -16,6 +16,9 @@ export default function ShortLeadForm({
   successText = "Thank you. The academy will reply on WhatsApp.",
   onSuccess,
   children,
+  course = "",
+  onCourseChange,
+  courseOptions = [],
 }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -36,7 +39,11 @@ export default function ShortLeadForm({
       return;
     }
     setPending(true);
-    const message = choice ? `Preference: ${choice}` : "";
+    const courseName = courseOptions.find((item) => item.id === course)?.label || "";
+    const bits = [];
+    if (courseName) bits.push(`Course: ${courseName}`);
+    if (choice) bits.push(`Preference: ${choice}`);
+    const message = bits.join(". ");
     const result = await submitLead({ name, phone: phoneValue, interest, message });
     setPending(false);
     const href = whatsappHref(
@@ -90,6 +97,19 @@ export default function ShortLeadForm({
           onChange={(e) => setPhone(e.target.value)}
         />
       </label>
+      {courseOptions.length && onCourseChange ? (
+        <label>
+          Course
+          <select name="course" value={course} onChange={(e) => onCourseChange(e.target.value)}>
+            <option value="">Not chosen yet</option>
+            {courseOptions.map((item) => (
+              <option key={item.id} value={item.id}>
+                {item.label}
+              </option>
+            ))}
+          </select>
+        </label>
+      ) : null}
       {options.length ? (
         <label>
           {optionLabel}

@@ -102,7 +102,8 @@ export default function PrivateOneToOneFortnightPost() {
                 <Link href="/blog-one-to-one-forex-classes-dubai">how to prepare for one-to-one forex classes</Link>. What to ask in the first of those sittings is{" "}
                 <Link href="/blog-first-private-forex-lesson-dubai">your first private forex lesson in Dubai</Link>. A weekly capital routine, for a senior week that can still hold two short blocks, is{" "}
                 <Link href="/blog-forex-education-senior-executives-dubai">forex education for senior executives</Link>. Stay here when the honest cadence is once a fortnight. The teacher is{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time.
+                <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. If the honest cadence is one sitting in the month, rather than once a fortnight, read{" "}
+                <Link href="/blog-vip-one-to-one-forex-programme-dubai">a VIP one-to-one hour for a busy month</Link>.
               </p>
 
               <h2>A weekly cohort is the wrong promise</h2>

@@ -1,8 +1,8 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import Link from "next/link";
-import OpenChatLink from "../components/OpenChatLink";
 import JsonLd from "../components/JsonLd";
+import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
 import { pageMetadata } from "../lib/seo";
 import { advancedTopics, basicTopics } from "../lib/curriculum";
 import { breadcrumbSchema, faqPageSchema, webPageSchema } from "../lib/schema";
@@ -99,7 +99,9 @@ export default function PricingPage() {
                   <li><Check />Practical sessions on Star Trader (SCA-regulated)</li>
                   <li><Check />Candlestick, market structure &amp; smart money fundamentals</li>
                 </ul>
-                <OpenChatLink className="btn btn-outline btn-block">Enquire About Pricing</OpenChatLink>
+                <Link href={contactCourseHref(BASIC_COURSE)} className="btn btn-outline btn-block">
+                  Enquire About Pricing
+                </Link>
               </div>
 
               <div className="pricing-card featured reveal">
@@ -113,7 +115,9 @@ export default function PricingPage() {
                   <li><Check />Market profile, SMC &amp; risk psychology</li>
                   <li><Check />Lifetime support via WhatsApp</li>
                 </ul>
-                <OpenChatLink className="btn btn-primary btn-block">Enquire About Pricing</OpenChatLink>
+                <Link href={contactCourseHref(ADVANCED_COURSE)} className="btn btn-primary btn-block">
+                  Enquire About Pricing
+                </Link>
               </div>
             </div>
           </div>
