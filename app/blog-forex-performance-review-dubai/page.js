@@ -109,7 +109,8 @@ export default function ForexPerformanceReviewPost() {
               <p>
                 Keep the two pages apart on purpose. The journal can live in a note on your phone, written the same day in Gulf Standard Time. Where that note should live so a short evening can finish it is{" "}
                 <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals in Dubai</Link>. Broker statements stay out of this meeting. The folder an adviser could read is{" "}
-                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits for UAE traders</Link>, and that page is not tax advice. The review is one page, paper or a single note, with the week written at the top. When the review starts to collect screenshots, close it. A folder of pictures without a count is how a professional avoids the sentence they do not want to write.
+                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits for UAE traders</Link>, and that page is not tax advice. A December close of the practice file, written once at the end of the year, is{" "}
+                <Link href="/blog-december-close-private-forex-practice-dubai">a December close for a private forex practice</Link>. It is not this weekly meeting. The review is one page, paper or a single note, with the week written at the top. When the review starts to collect screenshots, close it. A folder of pictures without a count is how a professional avoids the sentence they do not want to write.
               </p>
 
               <h2>Put the meeting where the week can keep it</h2>

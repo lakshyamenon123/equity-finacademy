@@ -60,6 +60,32 @@ const posts = [
     time: "8 min read",
   },
   {
+    href: "/blog-december-close-private-forex-practice-dubai",
+    icon: (
+      <>
+        <rect x="4" y="5" width="16" height="15" rx="2" />
+        <path d="M8 3v4M16 3v4M4 10h16M8 14h8" />
+      </>
+    ),
+    cat: "Year Close",
+    title: "A December Close for a Private Forex Practice in Dubai",
+    desc: "Four lines before a year-end private hour: the symbol you kept, the weeks you opened it, the blanks, and the question still open.",
+    time: "12 min read",
+  },
+  {
+    href: "/blog-pause-personal-forex-coaching-uae",
+    icon: (
+      <>
+        <rect x="7" y="4" width="3.2" height="16" rx="0.6" />
+        <rect x="13.8" y="4" width="3.2" height="16" rx="0.6" />
+      </>
+    ),
+    cat: "Planned Gap",
+    title: "How to Pause Personal Forex Coaching Before a Planned Gap",
+    desc: "The note to send before private or group classes stop for a few weeks, and what you leave unchanged until you return.",
+    time: "12 min read",
+  },
+  {
     href: "/blog-forex-mentorship-self-directed-investors-dubai",
     icon: (
       <>
@@ -1086,6 +1112,14 @@ const blogListingSchema = {
 
 const blogFaq = [
   {
+    q: "I want to close the year on my practice chart. Which note is that?",
+    text: "A December close for a private forex practice in Dubai is four lines: the symbol you kept, the weeks you opened it, the weeks you left blank, and the question still open. It is not the weekly performance review, and it is not the statement folder.",
+  },
+  {
+    q: "I need to stop classes for a few weeks. Which note is that?",
+    text: "How to pause personal forex coaching in the UAE is the note you send before the gap starts. Returning to private forex mentorship is the note you send when the hours have already been missed.",
+  },
+  {
     q: "What do I write in the fifteen minutes after a private lesson?",
     text: "Four lines: the time in Gulf Standard Time, the symbol, the one change on the chart, and the question for the next sitting with two times you can keep. That note is The Fifteen Minutes After a Private Forex Lesson in Dubai. It can become one row in the journal. It is not a second system.",
   },
@@ -1182,7 +1216,7 @@ export default function BlogIndexPage() {
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
             <p>
-              <Link href="/blog-forex-mentorship-self-directed-investors-dubai">Forex mentorship for self-directed investors in Dubai</Link> is the private hour when you already decide the sleeve and no second principal has to agree. <Link href="/blog-vip-one-to-one-forex-programme-dubai">A VIP one-to-one hour for a busy month</Link> is one sitting on the same two tracks, with the other weeks left as a review or a blank. <Link href="/blog-forex-news-day-private-hour-dubai">A private forex hour on a news day</Link> is what the sitting does when a release falls on the same date. <Link href="/blog-forex-study-note-spouse-cfo-dubai">A forex study note for a spouse or CFO</Link> is the page you can hand someone who will not attend. <Link href="/blog-after-private-forex-lesson-dubai">The fifteen minutes after a private forex lesson</Link> is what you write before the next meeting takes the detail. <Link href="/blog-private-forex-hour-two-decision-makers-dubai">A private forex hour for two decision-makers</Link> is the message to send when two principals will both attend. <Link href="/blog-return-private-forex-mentorship-dubai">Returning to private forex mentorship after a gap</Link> is the note to send when the private hour has been quiet for weeks. <Link href="/blog-personal-capital-map-before-forex-dubai">A personal capital map before forex study</Link> is the three lines to write before that hour looks at a chart. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private one-to-one or a group, when the numbers stay private</Link> is the room to book when a balance cannot be said aloud. <Link href="/blog-premium-forex-programme-dubai">What a premium forex programme should include</Link> is the checklist before you pay for the month. <Link href="/blog-one-symbol-private-forex-hour-dubai">One symbol for a private forex hour</Link> is how an investor who already watches several markets chooses the chart that hour will open.
+              <Link href="/blog-december-close-private-forex-practice-dubai">A December close for a private forex practice</Link> is four lines before a year-end private hour. <Link href="/blog-pause-personal-forex-coaching-uae">How to pause personal forex coaching</Link> is the note you send before a planned gap, if that hour should not be booked yet. <Link href="/blog-forex-mentorship-self-directed-investors-dubai">Forex mentorship for self-directed investors in Dubai</Link> is the private hour when you already decide the sleeve and no second principal has to agree. <Link href="/blog-vip-one-to-one-forex-programme-dubai">A VIP one-to-one hour for a busy month</Link> is one sitting on the same two tracks, with the other weeks left as a review or a blank. <Link href="/blog-forex-news-day-private-hour-dubai">A private forex hour on a news day</Link> is what the sitting does when a release falls on the same date. <Link href="/blog-forex-study-note-spouse-cfo-dubai">A forex study note for a spouse or CFO</Link> is the page you can hand someone who will not attend. <Link href="/blog-after-private-forex-lesson-dubai">The fifteen minutes after a private forex lesson</Link> is what you write before the next meeting takes the detail. <Link href="/blog-private-forex-hour-two-decision-makers-dubai">A private forex hour for two decision-makers</Link> is the message to send when two principals will both attend. <Link href="/blog-return-private-forex-mentorship-dubai">Returning to private forex mentorship after a gap</Link> is the note to send when the private hour has been quiet for weeks. <Link href="/blog-personal-capital-map-before-forex-dubai">A personal capital map before forex study</Link> is the three lines to write before that hour looks at a chart. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private one-to-one or a group, when the numbers stay private</Link> is the room to book when a balance cannot be said aloud. <Link href="/blog-premium-forex-programme-dubai">What a premium forex programme should include</Link> is the checklist before you pay for the month. <Link href="/blog-one-symbol-private-forex-hour-dubai">One symbol for a private forex hour</Link> is how an investor who already watches several markets chooses the chart that hour will open.
             </p>
             <p>
               <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> separates a residency question, a bank transfer, and a learning account. It is education. It is not legal or tax advice. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses in Dubai</Link> gives each format one job before you pay. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link> is one file a short evening can finish. <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link> is a different folder: broker statements you could hand an adviser. That page is education. It is not tax advice. <Link href="/blog-forex-risk-framework-business-owners-dubai">A forex risk framework for business owners in Dubai</Link> is the weekly loss line a company week is not allowed to rewrite.               <Link href="/blog-executive-forex-study-schedule-dubai">How to fit forex learning around a busy executive schedule</Link> is the choice between a weekend one-to-one review and a weekday evening hour. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> keeps a learning amount apart from capital that already has a job.

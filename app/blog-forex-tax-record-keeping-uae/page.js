@@ -204,7 +204,8 @@ export default function ForexTaxRecordKeepingPost() {
 
               <h2>A year-end index, without a total</h2>
               <p>
-                When the calendar year is closing, copy twelve month names onto the front of the folder. Next to each, write filed, not received, or demo. A demo export does not sit in the live year. Do not add a dirham total. Do not write a rate, a form name, or a guess about what a person or a company owes. If a month is blank, the blank is the fact an adviser needs. Filling it from memory makes the folder worse.
+                When the calendar year is closing, copy twelve month names onto the front of the folder. Next to each, write filed, not received, or demo. A demo export does not sit in the live year. Do not add a dirham total. Do not write a rate, a form name, or a guess about what a person or a company owes. If a month is blank, the blank is the fact an adviser needs. Filling it from memory makes the folder worse. The practice file is a different page. Four lines about the chart you studied, with no statement and no total, are{" "}
+                <Link href="/blog-december-close-private-forex-practice-dubai">a December close for a private forex practice</Link>. This folder stays the statements.
               </p>
               <p>
                 Some statements print a server date that is not Gulf Standard Time. Write the date on the file, and write the Gulf Standard Time date beside it when you have converted it. Say which clock is which. UAE clocks do not move in summer. That fact does not place the broker&apos;s server in Dubai. The class will not choose the clock. An adviser who already knows the entity can ask. A candle can show the same kind of difference, which is noted in{" "}
