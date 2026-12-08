@@ -110,6 +110,11 @@ const LEGACY = {
   "/blog/private-forex-mentorship-jumeirah-dubai-hills": "/blog-premium-forex-programme-dubai",
   "/blog-vip-forex-mentorship-downtown-dubai-marina": "/blog-executive-forex-study-schedule-dubai",
   "/blog/vip-forex-mentorship-downtown-dubai-marina": "/blog-executive-forex-study-schedule-dubai",
+  // Old short paths that 404. One hop to the live page. A trailing slash is
+  // stripped before this lookup, so /blog/forex/ does not stop at /blog/forex.
+  "/blog/forex": "/blog",
+  "/forex-course": "/courses",
+  "/forex-training": "/forex-training-academy-dubai",
 };
 
 // Live paths, including public files. A different case, a .html copy, or a
@@ -130,6 +135,7 @@ const PAGES = new Set([
   "/blog-common-mistakes",
   "/blog-currency-exposure-abu-dhabi-professionals",
   "/blog-currency-pairs-uae",
+  "/blog-december-close-private-forex-practice-dubai",
   "/blog-demo-vs-live-mt5-uae",
   "/blog-evaluate-forex-mentor-teaching-uae",
   "/blog-evening-group-forex-classes-dubai",
@@ -175,6 +181,7 @@ const PAGES = new Set([
   "/blog-market-structure",
   "/blog-mt5-order-ticket-dubai",
   "/blog-one-symbol-private-forex-hour-dubai",
+  "/blog-pause-personal-forex-coaching-uae",
   "/blog-one-to-one-forex-classes-dubai",
   "/blog-personal-capital-map-before-forex-dubai",
   "/blog-personal-finance-classes-near-me-dubai",

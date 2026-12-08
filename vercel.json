@@ -224,6 +224,36 @@
       "source": "/blog-vip-forex-mentorship-downtown-dubai-marina/",
       "destination": "https://www.equityfinacademy.com/blog-executive-forex-study-schedule-dubai",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/forex",
+      "destination": "https://www.equityfinacademy.com/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/forex/",
+      "destination": "https://www.equityfinacademy.com/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/forex-course",
+      "destination": "https://www.equityfinacademy.com/courses",
+      "statusCode": 301
+    },
+    {
+      "source": "/forex-course/",
+      "destination": "https://www.equityfinacademy.com/courses",
+      "statusCode": 301
+    },
+    {
+      "source": "/forex-training",
+      "destination": "https://www.equityfinacademy.com/forex-training-academy-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/forex-training/",
+      "destination": "https://www.equityfinacademy.com/forex-training-academy-dubai",
+      "statusCode": 301
     }
   ],
   "headers": [

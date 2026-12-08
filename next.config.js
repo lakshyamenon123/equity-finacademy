@@ -73,6 +73,9 @@ const nextConfig = {
       ["/sitemap", `${CANONICAL_ORIGIN}/sitemap.xml`],
       ["/blog-private-forex-mentorship-jumeirah-dubai-hills", `${CANONICAL_ORIGIN}/blog-premium-forex-programme-dubai`],
       ["/blog-vip-forex-mentorship-downtown-dubai-marina", `${CANONICAL_ORIGIN}/blog-executive-forex-study-schedule-dubai`],
+      ["/blog/forex", `${CANONICAL_ORIGIN}/blog`],
+      ["/forex-course", `${CANONICAL_ORIGIN}/courses`],
+      ["/forex-training", `${CANONICAL_ORIGIN}/forex-training-academy-dubai`],
     ];
     return pairs.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },

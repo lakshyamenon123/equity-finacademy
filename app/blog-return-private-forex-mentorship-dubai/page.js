@@ -99,7 +99,8 @@ export default function ReturnPrivateMentorshipPost() {
               <p>
                 The teacher is <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. The two tracks do not change because the diary did. What a single sitting contains, once you are back in the room or on the link, is{" "}
                 <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. How a week that still repeats chooses a weekend review or a weekday evening is{" "}
-                <Link href="/blog-executive-forex-study-schedule-dubai">a study schedule for a busy executive</Link>. Stay here when the hours have already been missed.
+                <Link href="/blog-executive-forex-study-schedule-dubai">a study schedule for a busy executive</Link>. Stay here when the hours have already been missed. If the gap has not started, and you can still name the last date you will attend, write that note first:{" "}
+                <Link href="/blog-pause-personal-forex-coaching-uae">how to pause personal forex coaching before a planned gap</Link>.
               </p>
 
               <h2>A gap is a date, not a new syllabus</h2>
