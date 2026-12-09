@@ -60,6 +60,32 @@ const posts = [
     time: "8 min read",
   },
   {
+    href: "/blog-private-forex-training-dubai-marina-jlt",
+    icon: (
+      <>
+        <path d="M4 18h16M6 18V9l6-4 6 4v9" />
+        <path d="M10 18v-4h4v4" />
+      </>
+    ),
+    cat: "Dubai Marina",
+    title: "Private Forex Training for Dubai Marina and Jumeirah Lakes Towers",
+    desc: "Where you will be when the hour starts: online from Marina or JLT, or in the classroom in Dubai on a day you can reach it.",
+    time: "12 min read",
+  },
+  {
+    href: "/blog-private-forex-routine-travel-week-dubai",
+    icon: (
+      <>
+        <rect x="4" y="7" width="16" height="11" rx="2" />
+        <path d="M8 7V5h8v2M4 12h16" />
+      </>
+    ),
+    cat: "Travel Week",
+    title: "A Private Forex Routine for a Week Spent Away from Dubai",
+    desc: "The symbol, the question, and the learning amount that travel with you, and when the week is a blank instead of a lesson.",
+    time: "12 min read",
+  },
+  {
     href: "/blog-december-close-private-forex-practice-dubai",
     icon: (
       <>
@@ -1112,6 +1138,14 @@ const blogListingSchema = {
 
 const blogFaq = [
   {
+    q: "I live in Dubai Marina or Jumeirah Lakes Towers. Which note is that?",
+    text: "Private forex training for Dubai Marina and Jumeirah Lakes Towers is the commute: online from the apartment, or an in-person hour on a day you can reach the classroom in Dubai. Palm Jumeirah, Emirates Hills, and Business Bay have their own note. There is no Marina campus.",
+  },
+  {
+    q: "I will be out of Dubai for a week and I still want the private hour. Which note is that?",
+    text: "A private forex routine for a week spent away from Dubai is the file you carry and the message that moves one hour online, or names the week as blank. Pausing personal forex coaching is the note when the next few weeks have no hour you will sit.",
+  },
+  {
     q: "I want to close the year on my practice chart. Which note is that?",
     text: "A December close for a private forex practice in Dubai is four lines: the symbol you kept, the weeks you opened it, the weeks you left blank, and the question still open. It is not the weekly performance review, and it is not the statement folder.",
   },
@@ -1216,7 +1250,7 @@ export default function BlogIndexPage() {
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
             <p>
-              <Link href="/blog-december-close-private-forex-practice-dubai">A December close for a private forex practice</Link> is four lines before a year-end private hour. <Link href="/blog-pause-personal-forex-coaching-uae">How to pause personal forex coaching</Link> is the note you send before a planned gap, if that hour should not be booked yet. <Link href="/blog-forex-mentorship-self-directed-investors-dubai">Forex mentorship for self-directed investors in Dubai</Link> is the private hour when you already decide the sleeve and no second principal has to agree. <Link href="/blog-vip-one-to-one-forex-programme-dubai">A VIP one-to-one hour for a busy month</Link> is one sitting on the same two tracks, with the other weeks left as a review or a blank. <Link href="/blog-forex-news-day-private-hour-dubai">A private forex hour on a news day</Link> is what the sitting does when a release falls on the same date. <Link href="/blog-forex-study-note-spouse-cfo-dubai">A forex study note for a spouse or CFO</Link> is the page you can hand someone who will not attend. <Link href="/blog-after-private-forex-lesson-dubai">The fifteen minutes after a private forex lesson</Link> is what you write before the next meeting takes the detail. <Link href="/blog-private-forex-hour-two-decision-makers-dubai">A private forex hour for two decision-makers</Link> is the message to send when two principals will both attend. <Link href="/blog-return-private-forex-mentorship-dubai">Returning to private forex mentorship after a gap</Link> is the note to send when the private hour has been quiet for weeks. <Link href="/blog-personal-capital-map-before-forex-dubai">A personal capital map before forex study</Link> is the three lines to write before that hour looks at a chart. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private one-to-one or a group, when the numbers stay private</Link> is the room to book when a balance cannot be said aloud. <Link href="/blog-premium-forex-programme-dubai">What a premium forex programme should include</Link> is the checklist before you pay for the month. <Link href="/blog-one-symbol-private-forex-hour-dubai">One symbol for a private forex hour</Link> is how an investor who already watches several markets chooses the chart that hour will open.
+              <Link href="/blog-private-forex-training-dubai-marina-jlt">Private forex training for Dubai Marina and Jumeirah Lakes Towers</Link> is the commute, online from the apartment or in the classroom on a day you can reach. <Link href="/blog-private-forex-routine-travel-week-dubai">A private forex routine for a week away from Dubai</Link> is the file you carry, and the message that moves one hour or names a blank. <Link href="/blog-december-close-private-forex-practice-dubai">A December close for a private forex practice</Link> is four lines before a year-end private hour. <Link href="/blog-pause-personal-forex-coaching-uae">How to pause personal forex coaching</Link> is the note you send before a planned gap, if that hour should not be booked yet. <Link href="/blog-forex-mentorship-self-directed-investors-dubai">Forex mentorship for self-directed investors in Dubai</Link> is the private hour when you already decide the sleeve and no second principal has to agree. <Link href="/blog-vip-one-to-one-forex-programme-dubai">A VIP one-to-one hour for a busy month</Link> is one sitting on the same two tracks, with the other weeks left as a review or a blank. <Link href="/blog-forex-news-day-private-hour-dubai">A private forex hour on a news day</Link> is what the sitting does when a release falls on the same date. <Link href="/blog-forex-study-note-spouse-cfo-dubai">A forex study note for a spouse or CFO</Link> is the page you can hand someone who will not attend. <Link href="/blog-after-private-forex-lesson-dubai">The fifteen minutes after a private forex lesson</Link> is what you write before the next meeting takes the detail. <Link href="/blog-private-forex-hour-two-decision-makers-dubai">A private forex hour for two decision-makers</Link> is the message to send when two principals will both attend. <Link href="/blog-return-private-forex-mentorship-dubai">Returning to private forex mentorship after a gap</Link> is the note to send when the private hour has been quiet for weeks. <Link href="/blog-personal-capital-map-before-forex-dubai">A personal capital map before forex study</Link> is the three lines to write before that hour looks at a chart. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private one-to-one or a group, when the numbers stay private</Link> is the room to book when a balance cannot be said aloud. <Link href="/blog-premium-forex-programme-dubai">What a premium forex programme should include</Link> is the checklist before you pay for the month. <Link href="/blog-one-symbol-private-forex-hour-dubai">One symbol for a private forex hour</Link> is how an investor who already watches several markets chooses the chart that hour will open.
             </p>
             <p>
               <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> separates a residency question, a bank transfer, and a learning account. It is education. It is not legal or tax advice. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses in Dubai</Link> gives each format one job before you pay. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link> is one file a short evening can finish. <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link> is a different folder: broker statements you could hand an adviser. That page is education. It is not tax advice. <Link href="/blog-forex-risk-framework-business-owners-dubai">A forex risk framework for business owners in Dubai</Link> is the weekly loss line a company week is not allowed to rewrite.               <Link href="/blog-executive-forex-study-schedule-dubai">How to fit forex learning around a busy executive schedule</Link> is the choice between a weekend one-to-one review and a weekday evening hour. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> keeps a learning amount apart from capital that already has a job.
@@ -1265,6 +1299,14 @@ export default function BlogIndexPage() {
                   </tr>
                 </thead>
                 <tbody>
+                  <tr>
+                    <td>Home or a desk in Dubai Marina or Jumeirah Lakes Towers</td>
+                    <td><Link href="/blog-private-forex-training-dubai-marina-jlt">Private forex training for Dubai Marina and JLT</Link></td>
+                  </tr>
+                  <tr>
+                    <td>One week away from Dubai, with an hour you can still keep or a blank you should name</td>
+                    <td><Link href="/blog-private-forex-routine-travel-week-dubai">A private forex routine for a travel week</Link></td>
+                  </tr>
                   <tr>
                     <td>What to write in the fifteen minutes after a private lesson</td>
                     <td><Link href="/blog-after-private-forex-lesson-dubai">After a private forex lesson in Dubai</Link></td>
@@ -1478,6 +1520,18 @@ export default function BlogIndexPage() {
             <ul className="guide-list">
               <li>
                 <Link href="/courses">Forex course tracks</Link> lists Basic to Intermediate and Advanced Institutional Strategies in teaching order.
+              </li>
+              <li>
+                <Link href="/forex-academy-in-dubai">Forex academy in Dubai</Link> is the city page: the classroom is in Dubai, UAE, and the same tracks run online on Gulf Standard Time.
+              </li>
+              <li>
+                <Link href="/forex-training-academy-dubai">Forex training academy in Dubai</Link> is the in-person school day. <Link href="/forex-training-academy-uae">Forex training academy in the UAE</Link> is the same teaching from another emirate.
+              </li>
+              <li>
+                <Link href="/private-group-forex-training-dubai">Private and group forex training in Dubai</Link> is the choice of room: your chart, or a shared time.
+              </li>
+              <li>
+                <Link href="/forex-mentorship-dubai">Forex mentorship in Dubai</Link> is the longer private relationship with Gopi Chandran, after you know you want more than one sitting.
               </li>
               <li>
                 <Link href="/forex-course-abu-dhabi">Forex course for Abu Dhabi</Link> is the drive-or-online choice for people in the capital. The classroom stays in Dubai.

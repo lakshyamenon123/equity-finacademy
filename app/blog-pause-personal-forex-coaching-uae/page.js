@@ -103,7 +103,8 @@ export default function PausePersonalForexCoachingPost() {
 
               <h2>A missed evening is not a pause</h2>
               <p>
-                One evening that moves is an ordinary booking. Tell the academy the new time, keep the same symbol, and come back to the same chart. A slipped Thursday is not a reason to restart personal forex coaching. This page starts when the next few weeks have no hour you will actually sit, and you would rather say that now than explain it later.
+                One evening that moves is an ordinary booking. Tell the academy the new time, keep the same symbol, and come back to the same chart. A slipped Thursday is not a reason to restart personal forex coaching. A single week in another city, when you can still keep one hour online or you should name the week as blank, is{" "}
+                <Link href="/blog-private-forex-routine-travel-week-dubai">a private forex routine for a week away from Dubai</Link>. This page starts when the next few weeks have no hour you will actually sit, and you would rather say that now than explain it later.
               </p>
               <p>
                 The teacher is <Link href="/gopi-chandran">Gopi Chandran</Link>. The two tracks stay Basic to Intermediate and Advanced Institutional Strategies, in the order on the <Link href="/courses">courses page</Link>. A pause does not invent a third list for people who are away, and it does not freeze the group cohort for everyone else. Write what is true about your own seat.

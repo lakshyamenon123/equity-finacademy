@@ -204,6 +204,13 @@ export default function HowToStartForexTradingDubaiPost() {
                 <Link href="/contact">contact</Link>.
               </p>
 
+              <p>
+                The school you are booking, once the fortnight has a shape, is the{" "}
+                <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>. A private hour that continues after the first lesson, rather than a single group cohort, is{" "}
+                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. In-person training is the{" "}
+                <Link href="/forex-training-academy-dubai">forex training academy in Dubai</Link>. The same tracks from another emirate are the{" "}
+                <Link href="/forex-training-academy-uae">forex training academy in the UAE</Link>.
+              </p>
               <AcademyLinks lead="When the month of reading is done, the live class is the" />
               <PostCta path="/blog-how-to-start-forex-trading-dubai" />
             </div>

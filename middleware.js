@@ -196,6 +196,8 @@ const PAGES = new Set([
   "/blog-private-forex-mentorship-hour-dubai",
   "/blog-premium-forex-programme-dubai",
   "/blog-private-one-to-one-forex-training-dubai",
+  "/blog-private-forex-routine-travel-week-dubai",
+  "/blog-private-forex-training-dubai-marina-jlt",
   "/blog-private-or-group-when-the-numbers-are-private-dubai",
   "/blog-private-vs-group-forex-classes-dubai",
   "/blog-return-private-forex-mentorship-dubai",

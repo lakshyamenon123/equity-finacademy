@@ -184,7 +184,9 @@ export default function ExecutiveForexStudySchedulePost() {
               <p>
                 The programme those districts share is{" "}
                 <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Home on Palm Jumeirah or in Emirates Hills, or a desk in Business Bay, when the question is the drive rather than the diary, is{" "}
-                <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">the neighbourhood note</Link>.
+                <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">the neighbourhood note</Link>. Dubai Marina and Jumeirah Lakes Towers, when the tower is the question rather than the whole diary, are{" "}
+                <Link href="/blog-private-forex-training-dubai-marina-jlt">private forex training for Dubai Marina and JLT</Link>. A week spent in another city, with one hour to move or a blank to name, is{" "}
+                <Link href="/blog-private-forex-routine-travel-week-dubai">a private forex routine for a travel week</Link>.
               </p>
 
               <h2>What belongs in forty-five minutes</h2>

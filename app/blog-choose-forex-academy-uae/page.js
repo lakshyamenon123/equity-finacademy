@@ -111,6 +111,13 @@ export default function ChooseAcademyPost() {
                 <Link href="/forex-course-sharjah">Sharjah</Link> notes rather than assume a local campus. If you need
                 something fully remote, the <Link href="/online-forex-course-uae">online study page</Link> explains learning online across the UAE.
               </p>
+              <p>
+                The city page, once the checks are worth continuing, is the{" "}
+                <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>. In-person training is the{" "}
+                <Link href="/forex-training-academy-dubai">forex training academy in Dubai</Link>. Study from another emirate, on the same tracks, is the{" "}
+                <Link href="/forex-training-academy-uae">forex training academy in the UAE</Link>. If the relationship you want is a private hour across more than one sitting, read{" "}
+                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link> before you compare schools on a label.
+              </p>
 
               <h2>5. Reviews live somewhere you do not control</h2>
               <p>
