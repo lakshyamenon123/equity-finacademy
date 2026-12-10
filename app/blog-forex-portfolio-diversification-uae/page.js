@@ -116,7 +116,8 @@ export default function ForexPortfolioDiversificationPost() {
               <PostCta path="/blog-forex-portfolio-diversification-uae" placement="mid" />
               <h2>Private study when you already make capital decisions</h2>
               <p>
-                A currency quote, a candle, and a swing high are still new even if a term sheet is not. The beginner track exists for that gap. Skipping it wastes the private hour on vocabulary. A senior executive who wants that work as a weekly capital routine, with the dirhams named before the ticket, should read{" "}
+                A currency quote, a candle, and a swing high are still new even if a term sheet is not. The beginner track exists for that gap. Skipping it wastes the private hour on vocabulary. If you have already decided to study, and what you hold is a flat plus a share account, the course path is{" "}
+                <Link href="/blog-forex-course-stocks-property-investors-dubai">a forex course for Dubai investors who already hold stocks and property</Link>. This page stays on whether a currency market belongs beside that capital. The other page is what the hours still have to teach, and why the flat is not the learning amount. A senior executive who wants that work as a weekly capital routine, with the dirhams named before the ticket, should read{" "}
                 <Link href="/blog-forex-education-senior-executives-dubai">forex education for senior executives in Dubai</Link>.
               </p>
               <p>

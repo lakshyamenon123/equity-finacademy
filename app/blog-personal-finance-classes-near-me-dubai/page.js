@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-personal-finance-classes-near-me-dubai";
 const headline = "Personal Finance and Budgeting Classes Near Me in Dubai";
 const description =
-  "Personal finance and budgeting classes near you are a budget hour: salary, bills, what is left. A chart class in Dubai is a different room. From AED 1,500.";
+  "Personal finance or budgeting classes near you in Dubai? A budget hour is salary and bills. A chart hour is forex, a share, or gold. From AED 1,500.";
 
 const financeFaq = [
   {
@@ -34,7 +34,7 @@ const financeFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Personal Finance Classes Near Me | Budget or Chart",
+  title: "Personal Finance Classes Near Me in Dubai | Budget or Chart",
   description,
   keywords:
     "personal finance classes near me Dubai, budgeting classes near me Dubai, stock trading classes near me Dubai, investing classes near me Dubai, forex classes Dubai",
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-10",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-10",
   type: "BlogPosting",
 });
 
@@ -79,7 +79,7 @@ export default function PersonalFinanceClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">CLASSES NEAR ME</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="10 Nov 2026 · updated 3 Dec 2026 · 10 min read" />
+              <AuthorByline detail="10 Nov 2026 · updated 10 Dec 2026 · 10 min read" />
 
               <p>
                 Personal finance classes near me, and budgeting classes near me, are a search for an hour about money you already have: salary in dirhams, rent, school fees, a card balance, and what is left. Equity Fin Academy does not teach that hour. If that is the class you need, keep looking. If the phone suggested those words and you actually wanted a live chart, this page says how to tell the rooms apart before you cross Dubai.
@@ -157,7 +157,9 @@ export default function PersonalFinanceClassesNearMePost() {
                 A search for budgeting classes near me wants an hour on the money already coming in: rent, school fees, a card balance, and what is left at the end of the month. Write the month as it is. Income in one column. Bills you already pay in the next. What remains is the fact. That hour is worth taking when the question is where the salary goes. It will not explain why a currency pair stalled, and a chart class will not build the budget.
               </p>
               <p>
-                A search for retirement planning classes near me wants a longer horizon: what to set aside, and which licensed adviser to ask about a pension. Equity Fin Academy does not teach either hour. There is no budgeting worksheet and no retirement plan on this site.
+                A search for retirement planning classes near me wants a longer horizon: what to set aside, and which licensed adviser to ask about a pension. Equity Fin Academy does not teach either hour. There is no budgeting worksheet and no retirement plan on this site. If the month is already written and you want a currency chart beside a flat and a share account, the course shape is{" "}
+                <Link href="/blog-forex-course-stocks-property-investors-dubai">a forex course for Dubai investors who already hold stocks and property</Link>. The three lines that keep living costs out of that hour are{" "}
+                <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map before forex study</Link>.
               </p>
               <p>
                 Those searches still land here because the words sit next to &quot;personal finance classes near me&quot; and &quot;investing classes near me&quot;. Read the topic lines before you travel. If the lines are rent, bills, and a pension, you want a different teacher. If the lines are a candle, a pair, or MetaTrader, you wanted a market class and the search wording drifted. Say which one you mean. The market version for a share is <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link>. The mixed map is <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>.

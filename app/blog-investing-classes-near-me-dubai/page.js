@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai and the UAE";
 const description =
-  "Investing classes near me in Dubai: a live hour on forex, a share, or gold. In the city or online. Private or small group. Free demo. From AED 1,500.";
+  "Investing classes near you in Dubai: a live hour on forex, one share, or gold. In the city or online. Private or small group. Free demo. From AED 1,500.";
 
 const investingFaq = [
   {
@@ -34,7 +34,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Free Demo",
+  title: "Investing Classes Near Me in Dubai | Live Chart Hour",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-10",
   type: "BlogPosting",
 });
 
@@ -80,7 +80,7 @@ export default function InvestingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">INVESTING CLASSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="3 Nov 2026 · updated 5 Dec 2026 · 9 min read" />
+              <AuthorByline detail="3 Nov 2026 · updated 10 Dec 2026 · 9 min read" />
 
               <p>
                 Investing classes near me, for someone in Dubai, means a live hour you can attend in the city or join online from Abu Dhabi, Sharjah, or another emirate. You name one market. Equity Fin Academy teaches forex, and the same MetaTrader 5 hour can open a share, an index, or gold. Private or small group, with <Link href="/gopi-chandran">Gopi Chandran</Link>. A <Link href="/free-demo">free demo</Link> is how you see the hour before you travel. Training starts from AED 1,500.
