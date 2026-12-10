@@ -100,14 +100,19 @@ const nextConfig = {
         source: "/contact",
         headers: [{ key: "Link", value: `<${CANONICAL_ORIGIN}/contact>; rel="canonical"` }],
       },
-      // /favicon.ico is a real icon file and must return 200. It is not a
-      // document and it is not in the sitemap. Do not send noindex: Google
-      // uses this URL as the icon beside results. Font files live in
-      // /_next/static/media/ (woff2 from next/font). robots.txt disallows
-      // that folder. CSS is /_next/static/css/ and JavaScript is
-      // /_next/static/chunks/. Those stay allowed, and they are not given
-      // X-Robots-Tag, so the page can still render. noindex on a font
-      // response is a second signal if a crawler fetches it.
+      // /favicon.ico must return 200 as an icon. It is not a document and it
+      // is not in the sitemap. robots.txt allows it so Googlebot can fetch
+      // the file (favicon guidelines require crawl access). X-Robots-Tag:
+      // noindex stops the URL being indexed as a page. The header does not
+      // change the icon bytes. Font files live in /_next/static/media/
+      // (woff2 from next/font). robots.txt allows that folder for the same
+      // reason: a Disallow would hide noindex. CSS is /_next/static/css/
+      // and JavaScript is /_next/static/chunks/. Those stay allowed, and
+      // they are not given X-Robots-Tag, so the page can still render.
+      {
+        source: "/favicon.ico",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
       {
         source: "/apple-touch-icon.png",
         headers: [{ key: "X-Robots-Tag", value: "noindex" }],

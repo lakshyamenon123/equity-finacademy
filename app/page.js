@@ -392,7 +392,7 @@ export default function HomePage() {
                 <Link href="/courses">Forex trading courses in Dubai</Link> lists the two tracks in teaching order. <Link href="/blog-trading-classes-dubai-formats-fees">Trading classes in Dubai</Link> compares private, group, weekend, and online seats, and what a fee quote should name. <Link href="/blog-premium-forex-programme-dubai">What a premium programme should include</Link> is the checklist before you pay.
               </li>
               <li>
-                <Link href="/blog-investing-classes-near-me-dubai">Investing classes near me in Dubai</Link> sorts a map search into forex, stocks, and gold.
+                <Link href="/blog-investing-classes-near-me-dubai">Investing classes near me in Dubai</Link> sorts a map search into forex, stocks, and gold. <Link href="/blog-forex-course-stocks-property-investors-dubai">A forex course when you already hold stocks and property</Link> is the path after that sort, with the flat kept out of the learning amount.
               </li>
               <li>
                 <Link href="/blog-stock-trading-classes-near-me-dubai">Stock trading classes near me in Dubai</Link> is the share, the index, or gold. <Link href="/stock-market-course-dubai">The stock market course</Link> is the same work written as a course page.
@@ -492,6 +492,8 @@ export default function HomePage() {
               <Link href="/blog-forex-position-sizing-high-capital-uae" className="topic-chip">Position size for a large account</Link>
               <Link href="/blog-forex-broker-due-diligence-uae" className="topic-chip">Forex broker checklist</Link>
               <Link href="/blog-forex-performance-review-dubai" className="topic-chip">Weekly performance review</Link>
+              <Link href="/blog-compare-one-to-one-forex-mentors-dubai" className="topic-chip">Compare mentors on a first call</Link>
+              <Link href="/blog-forex-course-stocks-property-investors-dubai" className="topic-chip">Forex course if you hold stocks and property</Link>
               <Link href="/blog-evaluate-forex-mentor-teaching-uae" className="topic-chip">Mentor teaching checklist</Link>
               <Link href="/blog-private-one-to-one-forex-training-dubai" className="topic-chip">Private one-to-one forex training</Link>
               <Link href="/blog-premium-executive-forex-mentorship-dubai" className="topic-chip">Executive mentorship brief</Link>

@@ -266,6 +266,10 @@
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
     },
     {
+      "source": "/favicon.ico",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
       "source": "/apple-touch-icon.png",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
     },

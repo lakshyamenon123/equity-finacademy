@@ -46,17 +46,22 @@ User-agent: *
 Allow: /
 # Do not disallow /_next/static as a whole. Googlebot needs the CSS in
 # /_next/static/css/ and the JavaScript in /_next/static/chunks/ to render
-# the page. Font files in /_next/static/media/ are woff2. Crawlers are asked
-# not to fetch them. Browsers still can. A font response also carries
-# X-Robots-Tag: noindex. CSS and JavaScript are not given that header.
+# the page. Font files in /_next/static/media/ are woff2. They are allowed
+# so a crawler can fetch the file and read X-Robots-Tag: noindex. A Disallow
+# would hide that header, so Google could not apply it. Browsers load the
+# fonts either way. The header does not change the font file. CSS and
+# JavaScript are not given noindex, so the page can still render.
 Allow: /_next/static/css/
 Allow: /_next/static/chunks/
-Disallow: /_next/static/media/
+Allow: /_next/static/media/
 
-# /favicon.ico is the icon beside results. It is allowed, it returns 200 as
-# an icon file, it is not in the sitemap, and it is not sent with noindex.
-# /apple-touch-icon.png, /og-image.png, and /mentor.jpg are images, not pages.
-# They stay out of the sitemap and are sent with noindex.
+# /favicon.ico is the icon beside results. It stays allowed so Googlebot
+# can fetch it. A robots.txt block would hide noindex, and the favicon
+# guidelines require the file to be crawlable. It returns 200 as an icon
+# file, it is not in the sitemap, and the response sends X-Robots-Tag:
+# noindex so the URL is not indexed as a page. /apple-touch-icon.png,
+# /og-image.png, and /mentor.jpg are images, not pages. They stay out of
+# the sitemap and are sent with noindex.
 Allow: /favicon.ico
 
 Sitemap: https://www.equityfinacademy.com/sitemap.xml

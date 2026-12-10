@@ -127,7 +127,11 @@ export default function ChooseForexMentorPost() {
 
               <h2>How a first private hour differs from a first conversation</h2>
               <p>
-                The first conversation can be a message. The first private hour should already have a chart. Bring one symbol and one timeframe. EURUSD on the one-hour chart is a fine default if you do not have a pair yet. Gold is fine if gold is the chart you care about. A share is fine if you have read <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link> and you know the academy marks that symbol inside the same tracks, on MetaTrader 5, rather than as a separate diploma.
+                The first conversation can be a message. If you will speak to two mentors on the same evening, the sheet you fill during the calls is{" "}
+                <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one forex mentors in Dubai on a first call</Link>. This page is the longer list of questions. That page is what you can reread after you hang up. What you watch once a demo is booked stays in the teaching-process note.
+              </p>
+              <p>
+                The first private hour should already have a chart. Bring one symbol and one timeframe. EURUSD on the one-hour chart is a fine default if you do not have a pair yet. Gold is fine if gold is the chart you care about. A share is fine if you have read <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link> and you know the academy marks that symbol inside the same tracks, on MetaTrader 5, rather than as a separate diploma.
               </p>
               <p>
                 What to carry, and what to ask once you are in the chair, is in <Link href="/blog-first-private-forex-lesson-dubai">your first private forex lesson in Dubai</Link>. The preparation list, including the platform and the question written in one sentence, is in <Link href="/blog-one-to-one-forex-classes-dubai">how to prepare for one-to-one forex classes</Link>. If the platform is not installed, do that before the hour. The steps are in <Link href="/blog-start-forex-trading-uae-mt5">how to start forex trading in the UAE with MT5</Link>. The fields on the order window, so the hour is not spent finding the stop-loss box, are in <Link href="/blog-mt5-order-ticket-dubai">how to read the MT5 order ticket</Link>.
