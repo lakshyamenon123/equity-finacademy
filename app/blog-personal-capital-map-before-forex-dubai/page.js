@@ -158,6 +158,10 @@ export default function PersonalCapitalMapPost() {
                 A weekly routine for a senior diary, once the three lines exist, is{" "}
                 <Link href="/blog-forex-education-senior-executives-dubai">forex education for senior executives in Dubai</Link>. That page is the hour you keep. This page is the paper you bring.
               </p>
+              <p>
+                If one transfer has already arrived in your own name, and you need to separate what is already promised, the course fee, and a learning balance before you ask for a seat, use{" "}
+                <Link href="/blog-forex-course-lump-sum-business-owners-dubai">a forex course for Dubai business owners with a lump sum to allocate</Link>. The three lines on this page remain the wider map.
+              </p>
 
               <h2>What you hand the mentor, and what you leave at home</h2>
               <p>

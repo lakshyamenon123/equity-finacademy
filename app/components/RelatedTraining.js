@@ -1,6 +1,8 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/blog-forex-course-lump-sum-business-owners-dubai", label: "Lump sum before a forex course" },
+  { href: "/blog-one-to-one-forex-mentor-review-results-abu-dhabi-difc", label: "Review your results with a mentor" },
   { href: "/blog-compare-one-to-one-forex-mentors-dubai", label: "Compare one-to-one mentors on a first call" },
   { href: "/blog-forex-course-stocks-property-investors-dubai", label: "Forex course if you hold stocks and property" },
   { href: "/blog-personal-capital-map-before-forex-dubai", label: "Personal capital map before forex study" },

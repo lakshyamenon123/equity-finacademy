@@ -171,7 +171,8 @@ export default function DifcForexMentorshipPost() {
                 The six checks are on <Link href="/why-choose-us">Why Choose Us</Link>. Questions for any teacher are in <Link href="/blog-choose-forex-mentor-dubai">how to choose a forex mentor in Dubai</Link>. The academy is rated 5.0 on Google from 30+ reviews, and more than 2,000 students have trained through Equity Global and live classes. Those figures describe the school. They do not describe your next trade. Read the listing from the <Link href="/success-stories">reviews page</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>.
               </p>
               <p>
-                Ask for a free demo class, or a one-to-one meeting with Gopi, when you want to see the teaching before you choose a track. Say private or group, Dubai or online, the hours you can keep on Gulf Standard Time, and that the chart is a personal one. Ask for the fee in AED. A demo is a look at the teaching. It is not a conversation about your employer.
+                Ask for a free demo class, or a one-to-one meeting with Gopi, when you want to see the teaching before you choose a track. Say private or group, Dubai or online, the hours you can keep on Gulf Standard Time, and that the chart is a personal one. Ask for the fee in AED. A demo is a look at the teaching. It is not a conversation about your employer. If the hour should look at results you already have, prepare{" "}
+                <Link href="/blog-one-to-one-forex-mentor-review-results-abu-dhabi-difc">the results file for a one-to-one mentor</Link> before you ask for a time.
               </p>
               <p>
                 Use the chat on this site, the <Link href="/contact">contact form</Link>, or{" "}

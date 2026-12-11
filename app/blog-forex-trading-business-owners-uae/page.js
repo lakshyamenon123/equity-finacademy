@@ -169,7 +169,8 @@ export default function ForexTradingBusinessOwnersPost() {
 
               <h2>Private mentorship, once the money is separate</h2>
               <p>
-                Private one-to-one mentorship here is an hour with Gopi on the chart you brought. The time can move, because a founder&apos;s week moves. Name the Gulf Standard Time you can keep. The academy is open 24/7, which is not the same thing as a mentor waiting at the minute you text. The wider coaching relationship is described on{" "}
+                Private one-to-one mentorship here is an hour with Gopi on the chart you brought. The time can move, because a founder&apos;s week moves. Name the Gulf Standard Time you can keep. When the money is one transfer already in your name, write the split in{" "}
+                <Link href="/blog-forex-course-lump-sum-business-owners-dubai">the lump-sum note for a forex course</Link> before the hour is booked. The academy is open 24/7, which is not the same thing as a mentor waiting at the minute you text. The wider coaching relationship is described on{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. The difference between that private hour and a group cohort is on{" "}
                 <Link href="/private-group-forex-training-dubai">private and group training</Link>.
               </p>

@@ -226,6 +226,10 @@ export default function ForexPerformanceReviewPost() {
                 Bring the page to a private lesson if you want the counts watched. The hour can stay on the sentence for next week, the stop that moved, and the symbol in the history. A group class follows the shared list on the <Link href="/courses">courses page</Link>. Your page is how you show where you are in that list. It does not replace the candle, the swing, or the quote.
               </p>
               <p>
+                Professionals in Abu Dhabi or DIFC who want a teacher to look at a history they have already counted should prepare the file in{" "}
+                <Link href="/blog-one-to-one-forex-mentor-review-results-abu-dhabi-difc">a one-to-one hour that reviews your own results</Link>. The twenty-five minute meeting on this page can still be held alone.
+              </p>
+              <p>
                 What to carry into the first private hour, besides this page, is in{" "}
                 <Link href="/blog-first-private-forex-lesson-dubai">your first private forex lesson in Dubai</Link>. A coaching plan that covers several weeks is in{" "}
                 <Link href="/blog-personal-forex-coaching-uae">personal forex coaching in the UAE</Link>. The offer, as mentorship rather than as a single note, is{" "}
