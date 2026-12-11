@@ -492,6 +492,8 @@ export default function HomePage() {
               <Link href="/blog-forex-position-sizing-high-capital-uae" className="topic-chip">Position size for a large account</Link>
               <Link href="/blog-forex-broker-due-diligence-uae" className="topic-chip">Forex broker checklist</Link>
               <Link href="/blog-forex-performance-review-dubai" className="topic-chip">Weekly performance review</Link>
+              <Link href="/blog-forex-course-lump-sum-business-owners-dubai" className="topic-chip">Lump sum before a forex course</Link>
+              <Link href="/blog-one-to-one-forex-mentor-review-results-abu-dhabi-difc" className="topic-chip">Review your results with a mentor</Link>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai" className="topic-chip">Compare mentors on a first call</Link>
               <Link href="/blog-forex-course-stocks-property-investors-dubai" className="topic-chip">Forex course if you hold stocks and property</Link>
               <Link href="/blog-evaluate-forex-mentor-teaching-uae" className="topic-chip">Mentor teaching checklist</Link>
