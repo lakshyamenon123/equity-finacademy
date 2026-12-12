@@ -162,7 +162,7 @@ export default function ConfirmPrivateForexHourDayBefore() {
                     <tr>
                       <td>The last meeting is in DIFC, Downtown Dubai, or Business Bay, and you can reach the classroom without the drive becoming the lesson.</td>
                       <td>Classroom in Dubai, and the district you will be coming from.</td>
-                      <td>You are already on that side of the city. Ask for directions on WhatsApp after this note is sent. The pages do not print a floor or a building name.</td>
+                      <td>You are already on that side of the city. Ask for directions on WhatsApp after this note is sent. The classroom is in Dubai, UAE.</td>
                     </tr>
                     <tr>
                       <td>The meeting is in DIFC, Downtown Dubai, or Business Bay, but the hour is after you would have gone home to Palm Jumeirah or Dubai Marina.</td>
@@ -235,10 +235,7 @@ export default function ConfirmPrivateForexHourDayBefore() {
                   WhatsApp +971 55 904 7030
                 </a>
                 . A <Link href="/free-demo">free demo class</Link> is a look at the teaching before a first hour. If tomorrow is already a booked sitting, the demo is not a substitute for this note. The wider coaching relationship is{" "}
-                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. The catalogue of the other notes is the <Link href="/blog">blog</Link>.
-              </p>
-              <p>
-                Forex trading can lose the money in the trading account. A clear confirmation does not remove that loss. Nothing on this page is a forecast, or a promise about results.
+                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>                . The catalogue of the other notes is the <Link href="/blog">blog</Link>.
               </p>
 
               <h2>Questions about the day-before note</h2>
