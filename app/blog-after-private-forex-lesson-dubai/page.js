@@ -99,7 +99,8 @@ export default function AfterPrivateForexLessonPost() {
               <p>
                 This page is that quarter of an hour. It is not a new strategy, and it is not the weekly meeting with a month of rows. The file those rows live in is{" "}
                 <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals in Dubai</Link>. The meeting is{" "}
-                <Link href="/blog-forex-performance-review-dubai">a weekly forex performance review</Link>. Stay here for the capture on the day of the lesson.
+                <Link href="/blog-forex-performance-review-dubai">a weekly forex performance review</Link>. The decision a week later, whether the next seat is another private hour or the group, is{" "}
+                <Link href="/blog-week-after-first-private-forex-hour-dubai">a week after your first private forex hour</Link>. Stay here for the capture on the day of the lesson.
               </p>
 
               <h2>Four lines, and then stop</h2>
