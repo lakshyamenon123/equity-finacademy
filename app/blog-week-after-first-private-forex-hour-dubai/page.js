@@ -193,7 +193,7 @@ export default function WeekAfterFirstPrivateForexHour() {
 
               <h2>The district does not choose the room</h2>
               <p>
-                Home on Palm Jumeirah or in Dubai Marina, and a desk in Downtown Dubai, DIFC, or Business Bay, changes where you sit. It does not change the four lines. The classroom remains in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. The pages do not print a floor or a building name. If the drive is the part you will cancel, the next hour is online, on the same tracks, on Gulf Standard Time.
+                Home on Palm Jumeirah or in Dubai Marina, and a desk in Downtown Dubai, DIFC, or Business Bay, changes where you sit. It does not change the four lines. The classroom remains in Dubai, UAE. Ask for directions on WhatsApp after a time is agreed. If the drive is the part you will cancel, the next hour is online, on the same tracks, on Gulf Standard Time.
               </p>
               <p>
                 If tomorrow&apos;s place is still unset, and an hour is already booked, the note to send is{" "}
@@ -240,9 +240,6 @@ export default function WeekAfterFirstPrivateForexHour() {
                   WhatsApp +971 55 904 7030
                 </a>
                 . The catalogue of the other notes is the <Link href="/blog">blog</Link>.
-              </p>
-              <p>
-                Forex trading can lose the money in the trading account. A clear week does not remove that loss. Nothing on this page is a forecast, or a recommendation to buy or sell.
               </p>
 
               <h2>Questions a week after the first hour</h2>
