@@ -126,6 +126,8 @@ const PAGES = new Set([
   "/apple-touch-icon.png",
   "/best-forex-course-dubai",
   "/blog",
+  "/blog-crop-forex-chart-before-mentor-dubai",
+  "/blog-primary-and-fallback-forex-hour-dubai",
   "/blog-after-private-forex-lesson-dubai",
   "/blog-compare-one-to-one-forex-mentors-dubai",
   "/blog-forex-course-lump-sum-business-owners-dubai",
