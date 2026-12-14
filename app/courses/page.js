@@ -16,10 +16,10 @@ import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 
 const coursesTitle = "Forex trading courses in Dubai";
 const coursesDescription =
-  "Forex trading courses in Dubai, UAE. Private, group, weekend, or online. Compare the format, then ask for the fee in AED. Free demo. From AED 1,500.";
+  "Forex trading courses in Dubai, UAE, and chart classes for a share, an index, or gold. Private, group, weekend, or online. Free demo. From AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Courses in Dubai | Private and Group",
+  title: "Forex Trading Courses in Dubai, UAE | Private",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",

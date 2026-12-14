@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-trading-classes-dubai-formats-fees";
 const headline = "Trading Classes in Dubai: How to Compare Formats and Fees Honestly";
 const description =
-  "Trading classes in Dubai: private, group, weekend, and online seats, and what a fee quote in AED should list. Training starts from AED 1,500.";
+  "Trading classes in Dubai, UAE: private, group, weekend, or online, for forex, a share, or gold. What a fee quote in AED should list. From AED 1,500.";
 
 const formatFaq = [
   {
@@ -38,7 +38,7 @@ const formatFaq = [
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Trading Classes in Dubai | Formats and Fees",
+  title: "Trading Classes in Dubai, UAE | Formats and Fees",
   description,
   keywords:
     "trading classes in Dubai, forex classes Dubai fees, private forex class Dubai, group forex class Dubai, weekend trading class Dubai",
@@ -51,7 +51,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-14",
   type: "BlogPosting",
 });
 

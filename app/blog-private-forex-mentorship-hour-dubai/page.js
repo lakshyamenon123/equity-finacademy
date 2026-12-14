@@ -214,7 +214,9 @@ export default function PrivateMentorshipHourPost() {
               </p>
               <p>
                 The comparison between a private hour and a group cohort is{" "}
-                <Link href="/private-group-forex-training-dubai">private and group training in Dubai</Link>. Use the group when you want the shared list and you can keep the same hour. Use the private sitting when the chart is yours and the diary will not match a cohort. The first time you sit down, if you want the packing list rather than this agenda, is{" "}
+                <Link href="/private-group-forex-training-dubai">private and group training in Dubai</Link>. Use the group when you want the shared list and you can keep the same hour. Use the private sitting when the chart is yours and the diary will not match a cohort. If a balance cannot be said with other students, read{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. If you are still choosing who teaches, the sheet you fill twice is{" "}
+                <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>. The first time you sit down, if you want the packing list rather than this agenda, is{" "}
                 <Link href="/blog-first-private-forex-lesson-dubai">your first private forex lesson in Dubai</Link>.
               </p>
 

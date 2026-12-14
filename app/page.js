@@ -14,9 +14,9 @@ import { VIDEOS } from "./lib/videos";
 import EquitiCta from "./components/EquitiCta";
 
 export const metadata = pageMetadata({
-  title: "Forex Classes in Dubai, UAE | Private & Group",
+  title: "Forex & Trading Classes in Dubai, UAE",
   description:
-    "Investing and forex classes in Dubai, UAE. Private or group, in the room or online. Book a free demo class. Training from AED 1,500.",
+    "Forex, investing, and stock trading classes in Dubai, UAE. Private or group, in the room or online. Book a free demo. Training from AED 1,500.",
   keywords:
     "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
   path: "/",
@@ -171,6 +171,21 @@ export default function HomePage() {
             </p>
             <p>
               The topic order is on <Link href="/courses">the courses page</Link>. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you choose a track. Private and group training starts from AED 1,500. The fee for your format is quoted when you ask, on <Link href="/contact">the contact page</Link>.
+            </p>
+            <p>
+              If you are still choosing the teacher,{" "}
+              <Link href="/blog-compare-one-to-one-forex-mentors-dubai">compare one-to-one forex mentors on a first call</Link>.
+              If a balance cannot be said in a group, the room is{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+              The agenda once you sit down is{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+              Currency you may already live with, before any of that, is{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              A day that crosses DIFC, Downtown Dubai, Business Bay, the Marina, and Palm Jumeirah still needs a closed door:{" "}
+              <Link href="/blog-private-forex-hour-room-difc-marina-palm">how to set the room for a private forex hour</Link>.
+              If the words you used were wealth growth, write{" "}
+              <Link href="/blog-risk-budget-forex-wealth-growth-dubai">a risk budget before forex sits beside wealth</Link>{" "}
+              before the chart is discussed.
             </p>
           </div>
         </section>
@@ -404,7 +419,7 @@ export default function HomePage() {
                 <Link href="/blog-forex-classes-near-me-dubai">Forex classes near me in Dubai</Link> is the visit checklist once you know you want forex.
               </li>
               <li>
-                <Link href="/blog-private-and-group-forex-classes-dubai">Private and group classes used together</Link> is a month that includes both. <Link href="/blog-private-vs-group-forex-classes-dubai">Private versus group</Link> is the choice between them.
+                <Link href="/blog-private-and-group-forex-classes-dubai">Private and group classes used together</Link> is a month that includes both. <Link href="/blog-private-vs-group-forex-classes-dubai">Private versus group</Link> is the choice between them. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">When the numbers stay private</Link> is the room if a balance cannot be said aloud.
               </li>
               <li>
                 <Link href="/blog-currency-pairs-uae">Currency pairs</Link>, <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin on MT5</Link>, and <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link> are the notes to read before the first ticket.
@@ -495,6 +510,9 @@ export default function HomePage() {
               <Link href="/blog-forex-course-lump-sum-business-owners-dubai" className="topic-chip">Lump sum before a forex course</Link>
               <Link href="/blog-one-to-one-forex-mentor-review-results-abu-dhabi-difc" className="topic-chip">Review your results with a mentor</Link>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai" className="topic-chip">Compare mentors on a first call</Link>
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai" className="topic-chip">Private or group, when numbers stay private</Link>
+              <Link href="/blog-private-forex-hour-room-difc-marina-palm" className="topic-chip">The room for a private forex hour</Link>
+              <Link href="/blog-risk-budget-forex-wealth-growth-dubai" className="topic-chip">A risk budget before forex</Link>
               <Link href="/blog-forex-course-stocks-property-investors-dubai" className="topic-chip">Forex course if you hold stocks and property</Link>
               <Link href="/blog-evaluate-forex-mentor-teaching-uae" className="topic-chip">Mentor teaching checklist</Link>
               <Link href="/blog-private-one-to-one-forex-training-dubai" className="topic-chip">Private one-to-one forex training</Link>

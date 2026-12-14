@@ -170,7 +170,8 @@ export default function PersonalCapitalMapPost() {
                 <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private one-to-one or a group, when the numbers stay private</Link>.
               </p>
               <p>
-                If you also watch a share or gold, do not add them to the map as extra sleeves on the same evening. Name one symbol for the hour. The rule for that choice is{" "}
+                If the sleeve exists and you still need a weekly loss line and a review date, that rule is{" "}
+                <Link href="/blog-risk-budget-forex-wealth-growth-dubai">a risk budget before forex sits beside wealth</Link>. If you also watch a share or gold, do not add them to the map as extra sleeves on the same evening. Name one symbol for the hour. The rule for that choice is{" "}
                 <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for a private forex hour</Link>. The course that can mark a share, an index, or gold on the same platform is the{" "}
                 <Link href="/stock-market-course-dubai">stock market course in Dubai</Link>. The topic order, for forex, is on the <Link href="/courses">courses page</Link>.
               </p>

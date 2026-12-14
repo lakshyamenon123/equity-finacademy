@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-compare-one-to-one-forex-mentors-dubai";
 const headline = "How to Compare One-to-One Forex Mentors in Dubai on a First Call";
 const description =
-  "A first-call sheet for comparing two one-to-one forex mentors in Dubai. Fill it twice before a demo. Private hours from AED 1,500.";
+  "A first-call sheet for two one-to-one forex mentors in Dubai, with a filled sample so a blank cell is obvious. Fill it twice before a demo. From AED 1,500.";
 
 const callFaq = [
   {
@@ -32,6 +32,10 @@ const callFaq = [
   {
     q: "I work in DIFC, Business Bay, or the Marina. Does the call change?",
     text: "The sheet is the same. Say where you will be, and whether the drive to a classroom in Dubai, UAE, is realistic on Gulf Standard Time. There is no separate campus for Downtown Dubai, DIFC, Business Bay, Dubai Marina, Palm Jumeirah, or Abu Dhabi, and no fee by district. Online is the same teacher when the drive is not.",
+  },
+  {
+    q: "Are the two sample sheets real calls?",
+    text: "No. They are a blank, filled with sample words so a usable cell and an empty cell look different on the page. They are not students, not results, and not a record of anyone who called this academy or any other.",
   },
 ];
 
@@ -51,7 +55,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-10",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-14",
   type: "BlogPosting",
 });
 
@@ -83,7 +87,7 @@ export default function CompareMentorsFirstCallPost() {
             <div className="blog-article">
               <span className="eyebrow">FIRST CALL</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="10 Dec 2026 · 13 min read" />
+              <AuthorByline detail="14 Dec 2026 · 16 min read" />
 
               <p>
                 You have two names and one evening. Each call is fifteen or twenty minutes, on the phone or on WhatsApp, before anyone asks you to book a demo. This page is the sheet you fill twice, once per mentor, so the decision is a page you can reread and not a tone of voice you will forget by morning.
@@ -172,6 +176,82 @@ export default function CompareMentorsFirstCallPost() {
               </ol>
               <p>
                 If a line is blank for both people, you do not have a comparison yet. You have two pleasant conversations. Book neither demo until the blank is filled, or until you decide the blank is a reason to stop. A score out of ten is not required. The three lines are the decision.
+              </p>
+
+              <h2>A blank pair of sheets, filled so the cells are obvious</h2>
+              <p>
+                The table below is a teaching blank. The words are samples, written so you can see a cell that can be compared and a cell that cannot. They are not two people who called Equity Fin Academy, and they are not a result. Copy the grid. Replace every sample word with what you actually heard. If you keep the sample, you have not made a call.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Line</th>
+                      <th>Call A, sample words</th>
+                      <th>Call B, sample words</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Teacher</td>
+                      <td>&quot;One of our senior coaches.&quot; No name, no page.</td>
+                      <td>A person you can find on a page, named before the fee.</td>
+                    </tr>
+                    <tr>
+                      <td>Order</td>
+                      <td>&quot;We start wherever you are.&quot; Nothing you can open tonight.</td>
+                      <td>A list you opened, starting at the quote and the candle.</td>
+                    </tr>
+                    <tr>
+                      <td>Room</td>
+                      <td>&quot;Private, VIP, executive. Same thing.&quot; The chart and the group are mixed.</td>
+                      <td>Your chart, or the shared list, and which one you would be buying.</td>
+                    </tr>
+                    <tr>
+                      <td>Place</td>
+                      <td>&quot;We can meet you in the lobby at DIFC.&quot; A lobby is not a classroom.</td>
+                      <td>Dubai, UAE, or online on Gulf Standard Time. Same teacher. Directions after a time is agreed.</td>
+                    </tr>
+                    <tr>
+                      <td>Fee</td>
+                      <td>&quot;It depends how large the account is.&quot;</td>
+                      <td>A quote in AED for the format you named, kept apart from any broker balance.</td>
+                    </tr>
+                    <tr>
+                      <td>Limit</td>
+                      <td>The line was skipped. The call moved to a story about last month.</td>
+                      <td>Education. You still decide whether an order is placed. You open the account yourself.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Read A as blanks, not as a personality. Teacher, order, fee, and limit did not survive. Place offered a lobby. That call does not earn a demo, even if the voice was warm. Read B as a sheet you can check. You can open the topic order. You can see whether the fee matches the room you asked for. You still have not watched the teaching. The demo is the next page, not a reward for a tidy answer.
+              </p>
+              <p>
+                Do not average the two columns. A named teacher plus a fee that moves with your account size is not &quot;half ready.&quot; A blank on the limit line is a blank. If both calls look like column A, stop. Two weak sheets are not a choice. If you are comparing a private hour with a group seat inside the same call, label them. Mixing them without a label is how column A hides inside a longer answer. The room, when a balance cannot be said with other students, is{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+              </p>
+
+              <h2>The evening after both calls, before any demo</h2>
+              <p>
+                Wait until the next day if you are tired. Reread the three lines under the table with the sample still in sight, so you notice if you have started repairing someone&apos;s answer in your head. Then do one of three things.
+              </p>
+              <ul>
+                <li>Book one demo, with the person whose sheet you can check, and write the time you already had on the paper from before the call.</li>
+                <li>Send one follow-up that asks for the blank cell, and book nothing until it comes back in a sentence you can file.</li>
+                <li>Book neither. Two pleasant calls are allowed to end as two pleasant calls.</li>
+              </ul>
+              <p>
+                What you watch inside the demo, once it exists, stays in{" "}
+                <Link href="/blog-evaluate-forex-mentor-teaching-uae">how to evaluate a mentor&apos;s teaching process</Link>. What a paid sitting contains after you have chosen is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If the call drifted into salary, a home, or US shares and tried to call that a hedge, park it. That list, for a life in Abu Dhabi, is{" "}
+                <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. A first call does not settle it.
+              </p>
+              <p>
+                The door you will close on the day of the demo is a separate note from this sheet. A lobby in DIFC, a café in Downtown Dubai, or a car between Business Bay and Palm Jumeirah is not a room. How to set one is{" "}
+                <Link href="/blog-private-forex-hour-room-difc-marina-palm">the room for a private forex hour</Link>. If the words you used on the call were wealth growth, write{" "}
+                <Link href="/blog-risk-budget-forex-wealth-growth-dubai">a risk budget</Link> before the demo is asked to talk about the portfolio.
               </p>
               <p>
                 A public recording can sit beside the sheet, not instead of it. Watch a few minutes and notice whether the steps stay in an order you can follow. The English lesson below, from Equity Global English, is one sample of how a platform is explained. It is not a first call, and it is not a private hour. What you should see once a demo is booked stays in the teaching-process note. What to carry into the chair, after you have chosen, is{" "}
