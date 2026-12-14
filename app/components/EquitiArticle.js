@@ -5,7 +5,7 @@ import EquitiCta from "./EquitiCta";
 import Footer from "./Footer";
 import Header from "./Header";
 import JsonLd from "./JsonLd";
-import { EQUITI_DISCLOSURE, EQUITI_INDEPENDENCE } from "../lib/equiti";
+import { EQUITI_INDEPENDENCE } from "../lib/equiti";
 
 export default function EquitiArticle({ path, eyebrow, headline, crumb, detail = "4 Dec 2026", schemas = [], children }) {
   return (
@@ -39,9 +39,8 @@ export default function EquitiArticle({ path, eyebrow, headline, crumb, detail =
           </div>
         </section>
       </main>
-      <aside className="equiti-page-foot" aria-label="Equiti disclosure">
+      <aside className="equiti-page-foot" aria-label="Equiti independence">
         <div className="container">
-          <p>{EQUITI_DISCLOSURE}</p>
           <p>{EQUITI_INDEPENDENCE}</p>
         </div>
       </aside>

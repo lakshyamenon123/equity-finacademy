@@ -3,7 +3,6 @@ import FaqList from "../components/FaqList";
 import EquitiArticle from "../components/EquitiArticle";
 import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
-import { EQUITI_DISCLOSURE } from "../lib/equiti";
 
 const path = "/equiti-gold-trading-kuwait-gcc";
 const headline = "Trading Gold (XAUUSD) with Equiti on MT5 — for Kuwait and the GCC";
@@ -61,9 +60,8 @@ export default function EquitiGoldPage() {
         ]),
       ]}
     >
-      <h2>Disclosure</h2>
       <p>
-        {EQUITI_DISCLOSURE} I teach forex at Equity Fin Academy in Dubai. The academy is not Equiti and does not hold your trading balance. If you are searching for a broker for gold trading in Kuwait, this page is how Equiti’s published XAUUSD contract actually works. It is not a ranking, and it is not a forecast of the gold price.
+        I teach forex at Equity Fin Academy in Dubai. The academy is not Equiti and does not hold your trading balance. If you are searching for a broker for gold trading in Kuwait, this page is how Equiti’s published XAUUSD contract actually works. It is not a ranking, and it is not a forecast of the gold price.
       </p>
 
       <h2>Why gold comes up so often for GCC traders</h2>
