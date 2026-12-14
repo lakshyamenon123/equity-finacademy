@@ -15,12 +15,12 @@ import PostCta from "../components/PostCta";
 const path = "/blog-forex-classes-near-me-dubai";
 const headline = "Forex Classes Near Me in Dubai: What to Check Before You Visit";
 const description =
-  "Forex classes near me in Dubai. Book a free demo class, private or group, in the room or online. See the hour before you travel. From AED 1,500.";
+  "Forex classes near you in Dubai, UAE. Private or group, in the room or online. Book a free demo before you travel. Training from AED 1,500.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Forex Classes Near Me in Dubai | Free Demo",
+  title: "Forex Classes Near Me in Dubai, UAE | Free Demo",
   description,
   keywords:
     "forex classes near me Dubai, trading classes in Dubai, forex classes Dubai, group forex class Dubai, personal forex coaching UAE",
@@ -33,7 +33,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-29",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-14",
   type: "BlogPosting",
 });
 

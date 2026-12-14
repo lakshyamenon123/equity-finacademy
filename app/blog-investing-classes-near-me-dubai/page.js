@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai and the UAE";
 const description =
-  "Investing classes near you in Dubai: a live hour on forex, one share, or gold. In the city or online. Private or small group. Free demo. From AED 1,500.";
+  "Investing classes near you in Dubai, UAE. A live private or small-group hour on forex, a share, or gold. In the city or online. Free demo. From AED 1,500.";
 
 const investingFaq = [
   {
@@ -34,7 +34,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Live Chart Hour",
+  title: "Investing Classes Near Me in Dubai, UAE",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-14",
   type: "BlogPosting",
 });
 

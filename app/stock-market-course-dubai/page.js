@@ -15,10 +15,10 @@ const path = "/stock-market-course-dubai";
 const whatsapp = whatsappHref("Hi, I'm interested in the stock market course in Dubai");
 
 const pageDescription =
-  "Stock market course in Dubai for shares, indices, and gold on MetaTrader 5. Private or group, in the city or online. Free demo. From AED 1,500.";
+  "Stock trading classes and a stock market course in Dubai, UAE, for shares, indices, and gold. Private or group, in the city or online. Free demo. From AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai | Shares, Indices, Gold",
+  title: "Stock Market Course in Dubai, UAE | Classes",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",

@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-personal-finance-classes-near-me-dubai";
 const headline = "Personal Finance and Budgeting Classes Near Me in Dubai";
 const description =
-  "Personal finance or budgeting classes near you in Dubai? A budget hour is salary and bills. A chart hour is forex, a share, or gold. From AED 1,500.";
+  "Searched investing or personal finance classes near you in Dubai? A budget hour is bills. A chart hour is forex, a share, or gold. Free demo. From AED 1,500.";
 
 const financeFaq = [
   {
@@ -34,7 +34,7 @@ const financeFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Personal Finance Classes Near Me in Dubai | Budget or Chart",
+  title: "Personal Finance or Chart Classes in Dubai, UAE",
   description,
   keywords:
     "personal finance classes near me Dubai, budgeting classes near me Dubai, stock trading classes near me Dubai, investing classes near me Dubai, forex classes Dubai",
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-10",
-  dateModified: "2026-12-10",
+  dateModified: "2026-12-14",
   type: "BlogPosting",
 });
 

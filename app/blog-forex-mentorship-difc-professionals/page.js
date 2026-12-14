@@ -159,7 +159,7 @@ export default function DifcForexMentorshipPost() {
                   A doctor, an engineer, or a banker whose problem is the rota, rather than the language of markets, should read <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link>.
                 </li>
                 <li>
-                  A founder whose week will not repeat, including study from Palm Jumeirah, Emirates Hills, or a meeting day in Business Bay, should read <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">private forex coaching for an irregular week</Link>.
+                  A founder whose week will not repeat, including study from Palm Jumeirah, Emirates Hills, or a meeting day in Business Bay, should read <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">private forex coaching for an irregular week</Link>. The door you close in DIFC, Downtown Dubai, Business Bay, the Marina, or on Palm Jumeirah is <Link href="/blog-private-forex-hour-room-difc-marina-palm">how to set the room for a private forex hour</Link>.
                 </li>
                 <li>
                   Capital you already hold, and whether a currency market belongs beside it, is <Link href="/blog-forex-portfolio-diversification-uae">forex beside a portfolio</Link>. The one-page brief before you pay, so mentorship does not become a conversation about that wealth, is <Link href="/blog-premium-executive-forex-mentorship-dubai">premium executive forex mentorship in Dubai</Link>. Company cash kept apart from a trading balance is <Link href="/blog-forex-trading-business-owners-uae">forex education for business owners</Link>.
