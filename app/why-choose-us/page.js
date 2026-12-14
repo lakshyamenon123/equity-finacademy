@@ -502,6 +502,10 @@ export default function WhyChooseUsPage() {
               <span className="eyebrow">RELATED PAGES</span>
               <h2>Read the page that matches the question</h2>
             </div>
+            <p style={{ maxWidth: "68ch", marginBottom: 18 }}>
+              If the question is which school to sit with, start with{" "}
+              <Link href="/best-forex-academy-dubai">the criteria for a forex academy in Dubai</Link>.
+            </p>
             <RelatedTraining current={path} />
           </div>
         </section>

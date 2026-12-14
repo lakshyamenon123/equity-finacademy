@@ -176,9 +176,9 @@ export default function PersonalCapitalMapPost() {
                 <Link href="/stock-market-course-dubai">stock market course in Dubai</Link>. The topic order, for forex, is on the <Link href="/courses">courses page</Link>.
               </p>
 
-              <h2>Forex can lose the sleeve</h2>
+              <h2>The course fee and the broker balance</h2>
               <p>
-                Forex trading can lose the money placed at a broker. Leverage can make a small move on the chart a large move against the sleeve. A course fee, a demo, and this page do not remove that risk. Nothing here is a forecast, a recommendation to buy or sell, or advice about tax, law, or wealth you already hold. You choose the amount, if any, you are willing to lose, and you write it before the platform opens.
+                The course fee and the amount at a broker are different transfers. You write the learning amount before the platform opens.
               </p>
               <p>
                 The course fee and the sleeve are different transfers. Training starts from AED 1,500. The figure for a private hour or a group seat is quoted in AED when you enquire. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself if you choose to. The academy does not move the sleeve.

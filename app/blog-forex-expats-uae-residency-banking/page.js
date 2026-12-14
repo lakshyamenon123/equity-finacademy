@@ -152,7 +152,7 @@ export default function ForexExpatsUaePost() {
 
               <h2>A salary account and a trading account are different objects</h2>
               <p>
-                Most expats in the UAE are paid into a local bank account. Rent, school fees, remittances home, and a card payment already have a claim on that money. A forex account is a balance at a broker, used to trade currency pairs, and forex trading can lose the money placed there. Calling the broker balance &quot;the same as savings&quot; does not make the loss smaller.
+                Most expats in the UAE are paid into a local bank account. Rent, school fees, remittances home, and a card payment already have a claim on that money. A forex account is a balance at a broker, used to trade currency pairs. Calling the broker balance &quot;the same as savings&quot; does not make the loss smaller.
               </p>
               <p>
                 Before any transfer, write three dirham figures, even if your salary arrives in another currency. Money already promised this month stays in the bank. Money you would not put to work this quarter stays in the bank. A third amount, which you can lose without changing the first two, is the learning balance. Name the pocket it comes from. If you cannot name it, you are not ready to fund an account. Stay on a demo. What a demo will not show you is in{" "}
@@ -188,7 +188,7 @@ export default function ForexExpatsUaePost() {
                 <Link href="/blog-forex-broker-due-diligence-uae">a forex broker checklist for residents of the UAE</Link>. Do that reading in your own name. An employer&apos;s treasury policy, if you have one, is a fourth document. It is not a substitute for the broker&apos;s terms.
               </p>
               <p>
-                Practical sessions at this academy use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open that account yourself if you choose to use it. The course fee and the broker balance are separate. A listing on a register does not remove the risk of loss. How a symbol is quoted, before you care about a broker logo, is in{" "}
+                Practical sessions at this academy use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open that account yourself if you choose to use it. The course fee and the broker balance are separate. How a symbol is quoted, before you care about a broker logo, is in{" "}
                 <Link href="/blog-currency-pairs-uae">currency pairs for UAE learners</Link>. The window you will be asked to read in class is{" "}
                 <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>.
               </p>
@@ -263,7 +263,7 @@ export default function ForexExpatsUaePost() {
                 <Link href="/success-stories">reviews page</Link>.
               </p>
               <p>
-                Forex trading can lose the money in the trading account. Nothing on this page is a forecast, a recommendation to buy or sell, legal advice, tax advice, or a promise about results. The course fee and any balance at a broker are separate. A salary, a remittance, and a residency file stay outside the ticket.
+                The course fee and any balance at a broker are separate. A salary, a remittance, and a residency file stay outside the ticket.
               </p>
 
               <h2>Questions expats ask before a first class</h2>

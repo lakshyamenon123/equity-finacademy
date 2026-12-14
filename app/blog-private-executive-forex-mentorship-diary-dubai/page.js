@@ -217,7 +217,7 @@ export default function PrivateExecutiveMentorshipDiaryPost() {
                 <Link href="/success-stories">reviews page</Link>. The fee is quoted in AED when you ask. Training starts from AED 1,500. What a quote includes is on <Link href="/pricing">pricing</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>.
               </p>
               <p>
-                Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. Forex trading can lose the money in the trading account. A tidy calendar does not remove that loss. It decides when you will look, and when you will not.
+                Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The calendar decides when you will look, and when you will not.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

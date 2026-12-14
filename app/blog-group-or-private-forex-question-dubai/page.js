@@ -236,7 +236,7 @@ export default function GroupOrPrivateQuestionPost() {
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>
-                Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. Forex trading can lose the money in the trading account. A clearer question does not remove that loss. It decides which room is allowed to hear it.
+                Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The question decides which room is allowed to hear it.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

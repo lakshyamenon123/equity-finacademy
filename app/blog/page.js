@@ -82,7 +82,7 @@ const posts = [
     ),
     cat: "Risk Budget",
     title: "A Risk Budget Before Forex Is Added to Wealth You Want to Grow",
-    desc: "Five lines before a learning sleeve sits beside wealth you already manage. A course does not grow a portfolio. The sleeve can go to zero.",
+    desc: "Five lines before a learning sleeve sits beside wealth you already manage. A course does not grow a portfolio.",
     time: "12 min read",
   },
   {
@@ -1393,7 +1393,7 @@ export default function BlogIndexPage() {
               Forex class notes for Dubai and the UAE.
             </h1>
             <p style={{ maxWidth: "66ch", marginTop: 18 }}>
-              This page is the catalogue. Each article below is one question, written so you can read it before a live class in Dubai, UAE, or online across the UAE. The two tracks are on <Link href="/courses">forex courses</Link>. The school pages are the{" "}
+              This page is the catalogue. Each article below is one question, written so you can read it before a live class in Dubai, UAE, or online across the UAE. Before the notes, <Link href="/best-forex-academy-dubai">how to choose the best forex trading academy in Dubai</Link> is the checklist for the school. The two tracks are on <Link href="/courses">forex courses</Link>. The school pages are the{" "}
               <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> and the{" "}
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link>. When the reading is done, the message goes to <Link href="/contact">contact</Link>.
             </p>

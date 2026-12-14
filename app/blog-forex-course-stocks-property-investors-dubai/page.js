@@ -114,7 +114,7 @@ export default function ForexCourseStocksPropertyPost() {
                 <Link href="/blog-personal-finance-classes-near-me-dubai">personal finance and budgeting classes near me in Dubai</Link> and keep looking. If the month is already written and the question is which surplus, if any, may sit beside the flat and the shares, use the capital map. This course starts after those lines exist. It does not replace them.
               </p>
               <p>
-                Forex trading can lose the money placed at a broker. Leverage can turn a small move on the chart into a large move against that amount. Nothing on this page is a reason to sell a property, a forecast, or advice about tax, law, or the shares you already hold.
+                Leverage can turn a small move on the chart into a large move against that amount. Nothing on this page is a reason to sell a property, a forecast, or advice about tax, law, or the shares you already hold.
               </p>
 
               <h2>A US share is already a dollar price</h2>

@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-risk-budget-forex-wealth-growth-dubai";
 const headline = "A Risk Budget Before Forex Is Added to Wealth You Want to Grow";
 const description =
-  "Five lines before forex sits beside wealth you already manage in Dubai or the UAE. A course does not grow a portfolio. The learning sleeve can go to zero. From AED 1,500.";
+  "Five lines before forex sits beside wealth you already manage in Dubai or the UAE. A course does not grow a portfolio. From AED 1,500.";
 
 const budgetFaq = [
   {

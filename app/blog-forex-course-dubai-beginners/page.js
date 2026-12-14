@@ -62,8 +62,7 @@ export default function BeginnersCoursePost() {
               <AuthorByline detail="23 Oct 2026 · 8 min read" />
 
               <p>
-                A beginner forex course should feel slower than the ads. You are learning a market that can lose money,
-                with a specific list of topics. This is that list for Equity Fin Academy in Dubai, UAE — what happens before you enrol, what the Basic to Intermediate class covers, and what we will
+                A beginner forex course should feel slower than the ads. The class follows a specific list of topics. This is that list for Equity Fin Academy in Dubai, UAE — what happens before you enrol, what the Basic to Intermediate class covers, and what we will
                 not pretend is included.
               </p>
 
@@ -75,7 +74,7 @@ export default function BeginnersCoursePost() {
               </p>
               <p>
                 You do not need trading capital to start learning. Capital matters later, on a demo and then on a small
-                live account, and only with money you can afford to lose. That is also the answer in the{" "}
+                live account. That is also the answer in the{" "}
                 <Link href="/faq">FAQ</Link>.
               </p>
 
@@ -178,7 +177,7 @@ export default function BeginnersCoursePost() {
               <p>
                 Courses start from AED 1,500. Ask for the fee in AED for the track and the format you named. The
                 inclusions are on <Link href="/pricing">pricing</Link>. The course fee and any money at a broker are
-                separate payments. Forex trading can lose the money in the trading account. A beginner cohort does
+                separate payments. A beginner cohort does
                 not remove that loss. It decides the order in which you meet the subject.
               </p>
 

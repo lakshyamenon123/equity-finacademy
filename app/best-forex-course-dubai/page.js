@@ -137,6 +137,8 @@ export default function BestForexCourseDubaiPage() {
               </li>
             </ol>
             <p>
+              If the question is the school rather than the syllabus, read{" "}
+              <Link href="/best-forex-academy-dubai">how to choose the academy behind a Dubai forex course</Link>.
               A longer version of this checklist, written for the whole UAE rather than Dubai alone, is in{" "}
               <Link href="/blog-choose-forex-academy-uae">how to choose a forex training academy in the UAE</Link>.
               Beginners who want the classroom sequence itself should read{" "}

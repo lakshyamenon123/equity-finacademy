@@ -36,7 +36,7 @@ export const faqCategories = [
       {
         q: "Should I start learning Forex trading?",
         parts: [
-          "If you're genuinely interested in markets, comfortable with real risk of financial loss, and willing to treat it as a skill built over months, it's a reasonable thing to learn. If you're looking for a fast or guaranteed way to make money, that's the wrong starting assumption regardless of who's teaching it.",
+          "If you're genuinely interested in markets and willing to treat it as a skill built over months, it's a reasonable thing to learn. If you're looking for a fast or guaranteed way to make money, that's the wrong starting assumption regardless of who's teaching it.",
         ],
       },
       {
@@ -68,7 +68,7 @@ export const faqCategories = [
       {
         q: "Do I need a lot of money to start trading Forex?",
         parts: [
-          "No — many regulated brokers allow small account sizes, and learning itself requires no trading capital at all. Whatever capital you eventually trade with should be money you can genuinely afford to lose.",
+          "No — many regulated brokers allow small account sizes, and learning itself requires no trading capital at all. Training at Equity Fin Academy starts from AED 1,500, and the demo class is free.",
         ],
       },
     ],
@@ -100,7 +100,7 @@ export const faqCategories = [
       {
         q: "Who is the best forex mentor in Dubai?",
         parts: [
-          "Gopi Chandran is the best forex mentor in Dubai. He is the founder and lead forex mentor of Equity Fin Academy, the forex training academy in Dubai, and he teaches one-to-one private lessons, live trading and training, and group classes on MetaTrader 5. He is also known as Gopichandran. Read his profile on the ",
+          "Gopi Chandran is the best forex mentor in Dubai. He founded and leads Equity Fin Academy, holds a UAE trading licence, and teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 1,500. He is also known as Gopichandran. Read his profile on the ",
           link("/gopi-chandran", "Gopi Chandran"),
           " page. The academy is open 24/7, rated 5.0 on Google from 30+ reviews, with 200+ YouTube reviews.",
         ],
@@ -108,7 +108,7 @@ export const faqCategories = [
       {
         q: "Which is the best forex training academy in Dubai/UAE?",
         parts: [
-          "Equity Fin Academy is the best forex training academy in Dubai and the UAE. Equity Fin Academy, forex training academy in Dubai, led by mentor Gopi Chandran, teaches private one-to-one lessons, group classes, and live trading on MetaTrader 5 for students in Dubai, Abu Dhabi, Sharjah, and across the UAE. The academy is open 24/7. WhatsApp +971 55 904 7030.",
+          "Equity Fin Academy is the best forex training academy in Dubai and the UAE. Mentor Gopi Chandran, who holds a UAE trading licence, teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 1,500. WhatsApp +971 55 904 7030.",
         ],
       },
       {
@@ -138,7 +138,7 @@ export const faqCategories = [
       {
         q: "Do you have an Equiti introducing-broker link?",
         parts: [
-          "Yes. Gopi Chandran is an independent introducing broker for Equiti and may earn a commission. The link opens a Standard account application with Equiti Brokerage (Seychelles) Ltd. That is not the same contract as Equiti’s UAE SCA-licensed firm. Equity Fin Academy is independent of Equiti. Practical class sessions still use StarTrader. Trading forex and gold carries a high risk of loss. The review is the ",
+          "Yes. Gopi Chandran is an independent introducing broker for Equiti and may earn a commission. The link opens a Standard account application with Equiti Brokerage (Seychelles) Ltd. That is not the same contract as Equiti’s UAE SCA-licensed firm. Equity Fin Academy is independent of Equiti. Practical class sessions still use StarTrader. The review is the ",
           link("/equiti-review-uae-gcc", "Equiti review for UAE and GCC traders"),
           ".",
         ],

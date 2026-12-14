@@ -200,7 +200,7 @@ export default function DecemberClosePrivateForexPracticePost() {
                 &quot;I want one private hour to close the practice year. EUR/USD, demo. I opened that chart in most weeks and left two weeks blank while I was travelling. The question still open is whether I can mark the last swing without help. Thursday 10 December, 8pm Gulf Standard Time, online from Abu Dhabi. Please quote the fee in AED. I am not asking for a total of the year.&quot; Change the symbol, the blanks, the city, and the time so the lines are true. A message that says &quot;year-end review package&quot; cannot be answered, because there is no second product.
               </p>
               <p>
-                Private and group training starts from AED 1,500. The figure for the hour you named is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. Forex trading can lose the money in the trading account. A tidy December page does not remove that loss. It shows whether you looked.
+                Private and group training starts from AED 1,500. The figure for the hour you named is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The page shows whether you looked.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

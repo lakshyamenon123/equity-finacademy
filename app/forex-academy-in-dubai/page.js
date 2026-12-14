@@ -298,6 +298,10 @@ export default function ForexAcademyDubaiPage() {
                 promises. We built Equity Fin Academy around exactly those four things.
               </p>
             </div>
+            <p style={{ maxWidth: "70ch" }}>
+              The longer version, with a format table and a mentor section, is{" "}
+              <Link href="/best-forex-academy-dubai">a checklist for choosing a forex academy in Dubai</Link>.
+            </p>
             <p>
               <Link href="/why-choose-us" className="btn btn-outline">
                 Read why students choose the academy

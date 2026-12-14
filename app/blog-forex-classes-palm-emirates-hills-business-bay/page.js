@@ -179,7 +179,7 @@ export default function PalmEmiratesHillsBusinessBayPost() {
                 <Link href="/blog-live-forex-trading-session-dubai">a live forex session</Link>.
               </p>
               <p>
-                Forex trading can lose the money in the account. Write, before any live ticket, what a bad month is allowed to cost in dirhams. The class can check the arithmetic. It cannot choose the number, and a villa or an office address does not change it. The note is{" "}
+                Write, before any live ticket, what a bad month is allowed to cost in dirhams. The class can check the arithmetic. It cannot choose the number, and a villa or an office address does not change it. The note is{" "}
                 <Link href="/blog-risk-management">how much to risk per trade</Link>.
               </p>
 

@@ -161,7 +161,7 @@ export default function FirstPrivateForexLessonPost() {
                 “Can you look at every trade from the last month?” is several lessons. Pick the one trade you can explain, or the one you cannot explain at all. The rest can wait. “Which broker is safe?” is a fair question and a long one. The English channel has a separate recording on questions to ask a broker in the UAE. In the first lesson, confirm that practical sessions use an SCA-regulated broker, that you open the account yourself, and that the course fee stays separate. Then return to the chart.
               </p>
               <p>
-                A request for a guaranteed result, a win rate, or a timeline to consistency is outside what a class can answer. Forex can lose money. If you need a promised return, this is the wrong hour and the wrong market. The academy is rated 5.0 on Google from 30+ reviews, and more than 2,000 students have trained through Equity Global and live classes. Those figures describe the school. They are not a result on your account. Read the listing from the <Link href="/success-stories">reviews page</Link>.
+                A request for a guaranteed result, a win rate, or a timeline to consistency is outside what a class can answer. If you need a promised return, this is the wrong hour and the wrong market. The academy is rated 5.0 on Google from 30+ reviews, and more than 2,000 students have trained through Equity Global and live classes. Those figures describe the school. They are not a result on your account. Read the listing from the <Link href="/success-stories">reviews page</Link>.
               </p>
 
               <PostCta path="/blog-first-private-forex-lesson-dubai" placement="mid" />

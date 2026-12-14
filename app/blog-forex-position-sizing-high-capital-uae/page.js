@@ -94,7 +94,7 @@ export default function PositionSizingHighCapitalPost() {
               <AuthorByline detail="25 Nov 2026 · 13 min read" />
 
               <p>
-                A large balance does not tell you the volume to type. It tells you that most of the money should never reach the ticket. This note is for a business owner, a senior executive, or an investor in the UAE who can fund an account easily and can also lose more than they meant to, because the platform will accept a size the person did not calculate. Forex trading can lose the money placed at a broker, including more than the loss you wrote down if price gaps or a stop is not filled where you marked it. A lesson is education. It is not a forecast, and it is not a payment for a profit.
+                A large balance does not tell you the volume to type. It tells you that most of the money should never reach the ticket. This note is for a business owner, a senior executive, or an investor in the UAE who can fund an account easily and can also lose more than they meant to, because the platform will accept a size the person did not calculate. A lesson is education. It is not a forecast, and it is not a payment for a profit.
               </p>
               <p>
                 The beginner version of the arithmetic, including a 5,000 dirham illustration and a stop, is in{" "}

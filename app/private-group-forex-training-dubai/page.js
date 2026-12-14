@@ -128,7 +128,7 @@ export default function PrivateGroupForexTrainingPage() {
               <li>You are new, and you want the topics in order: pairs, candles, structure, then risk. That sequence is the Basic to Intermediate track on the <Link href="/courses">courses page</Link>.</li>
               <li>You want other people hearing the same explanation, so a question you would not have asked still gets answered.</li>
               <li>You can come to Dubai. The academy is open 24/7. Calling first means someone is free to match you to a track or a private lesson.</li>
-              <li>You do not need a guarantee. Forex can lose money. The academy does not promise profits, in a group or in a private lesson.</li>
+              <li>You do not need a guarantee. The academy does not promise profits, in a group or in a private lesson.</li>
             </ul>
             <p>
               Traders who already know structure use the advanced cohort: market profile, volume with smart
