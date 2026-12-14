@@ -19,7 +19,7 @@ const description =
 const budgetFaq = [
   {
     q: "Will a forex course grow the wealth I already have?",
-    text: "No. A course teaches you to read a chart and to build an order on a platform. It does not grow a portfolio, and it does not pay a return. Forex trading can lose the money you place at a broker. Write the amount you can lose before you book the hour.",
+    text: "No. A course teaches you to read a chart and to build an order on a platform. It does not grow a portfolio, and it does not pay a return. Write the amount you can lose before you book the hour.",
   },
   {
     q: "Is this the same page as the personal capital map?",
@@ -86,7 +86,7 @@ export default function RiskBudgetWealthPost() {
               <AuthorByline detail="14 Dec 2026 · 12 min read" />
 
               <p>
-                The sentence arrives often from people who already hold capital in Dubai or Abu Dhabi. They want trading beside a portfolio so that wealth grows. The honest reply is a page, not a product. A forex course does not grow a portfolio. It can teach a chart. Forex trading can lose the money placed at a broker. Leverage can make a small move on the screen a large move against the sleeve you set aside.
+                The sentence arrives often from people who already hold capital in Dubai or Abu Dhabi. They want trading beside a portfolio so that wealth grows. The honest reply is a page, not a product. A forex course does not grow a portfolio. It can teach a chart. Leverage can make a small move on the screen a large move against the sleeve you set aside.
               </p>
               <p>
                 This note is the budget for that sleeve, written before anyone discusses a ticket. It is not{" "}
