@@ -49,7 +49,7 @@ export default function HomePage() {
               <p className="hero-sub">
                 The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
                 <Link href="/executive-market-briefing">See the briefing</Link>.{" "}
-                <Link href="/gopi-chandran">Meet Gopi Chandran</Link>.
+                <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>.
               </p>
               <p className="hero-sub">
                 WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.
@@ -372,7 +372,7 @@ export default function HomePage() {
             <div className="teaser-row">
               <Link href="/gopi-chandran" className="teaser reveal">
                 <span className="eyebrow mt-0">THE MENTOR</span>
-                <h3>Meet Gopi Chandran</h3>
+                <h3>Gopi Chandran, forex mentor</h3>
                 <p>Founder and lead forex mentor of Equity Fin Academy in Dubai. Private lessons, group classes, and live trading.</p>
                 <span className="arrow">Read the mentor profile →</span>
               </Link>
@@ -557,7 +557,7 @@ export default function HomePage() {
               <Link href="/blog-evening-group-forex-classes-dubai" className="topic-chip">Evening group classes</Link>
               <Link href="/forex-course-abu-dhabi" className="topic-chip">Forex course for Abu Dhabi</Link>
               <Link href="/success-stories" className="topic-chip">Google reviews</Link>
-              <Link href="/gopi-chandran" className="topic-chip">Gopi Chandran</Link>
+              <Link href="/gopi-chandran" className="topic-chip">Gopi Chandran, forex mentor</Link>
               <Link href="/contact" className="topic-chip">Book a class in Dubai</Link>
               <Link href="/blog-personal-finance-classes-near-me-dubai" className="topic-chip">Personal finance classes near me</Link>
               <Link href="/blog-private-and-group-forex-classes-dubai" className="topic-chip">Private and group classes together</Link>

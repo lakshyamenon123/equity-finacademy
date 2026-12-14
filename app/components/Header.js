@@ -40,7 +40,7 @@ export default function Header({ active }) {
                 About Us
               </Link>
               <Link href="/gopi-chandran" aria-current={current(active, "gopi")}>
-                Gopi Chandran
+                Gopi Chandran, forex mentor
               </Link>
               <Link href="/why-choose-us" aria-current={current(active, "why-choose-us")}>
                 Why Choose Us
@@ -148,7 +148,7 @@ export default function Header({ active }) {
             About Us
           </Link>
           <Link href="/gopi-chandran" aria-current={current(active, "gopi")}>
-            Gopi Chandran
+            Gopi Chandran, forex mentor
           </Link>
           <Link href="/why-choose-us" aria-current={current(active, "why-choose-us")}>
             Why Choose Us

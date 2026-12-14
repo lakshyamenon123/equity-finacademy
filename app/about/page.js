@@ -45,7 +45,7 @@ export default function AboutPage() {
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               Equity Fin Academy, forex training academy in Dubai, led by mentor Gopi Chandran, teaches private
               one-to-one lessons, live trading, and group classes for Dubai, Abu Dhabi, Sharjah, and the UAE.{" "}
-              <Link href="/gopi-chandran">Gopi Chandran, Forex Mentor, Dubai</Link>.
+              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>.
             </p>
           </div>
         </section>
@@ -66,7 +66,7 @@ export default function AboutPage() {
               <h2>Gopi Chandran</h2>
               <p>Founder and lead forex mentor of Equity Fin Academy. More than 2,000 students trained.</p>
               <p>
-                <Link href="/gopi-chandran">Read the mentor profile</Link>
+                <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>
               </p>
             </div>
 

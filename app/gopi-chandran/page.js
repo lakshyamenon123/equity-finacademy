@@ -4,30 +4,51 @@ import FaqList from "../components/FaqList";
 import JsonLd from "../components/JsonLd";
 import Link from "next/link";
 import Image from "next/image";
-import OpenChatLink from "../components/OpenChatLink";
-import { mentorFaq } from "../lib/mentorFaq";
+import DemoEnquiry from "../components/DemoEnquiry";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, mentorProfileSchema, personSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, mentorProfileSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
 import { EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH } from "../lib/videos";
 
 const path = "/gopi-chandran";
-const title = "Gopi Chandran, Forex Mentor in Dubai";
+const title = "Gopi Chandran – Forex Mentor in Dubai | Equity Fin Academy";
 const description =
-  "Gopi Chandran (Gopichandran) is the founder and forex mentor of Equity Fin Academy in Dubai. Private lessons, group classes, and MetaTrader 5.";
+  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai. Private one-to-one mentoring, small group classes, and live MetaTrader 5 sessions. Training from AED 1,500.";
+
+const mentorPageFaq = [
+  {
+    q: "Who is Gopi Chandran?",
+    text: "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.",
+  },
+  {
+    q: "Who is the best forex mentor in Dubai?",
+    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, for executives, professionals, business owners, and investors. A demo class is free, and training is from AED 1,500. WhatsApp +971 55 904 7030.",
+  },
+  {
+    q: "Where can I learn forex one-to-one in Dubai?",
+    text: "You can learn forex one-to-one in Dubai with Gopi Chandran at Equity Fin Academy. Classes are private mentoring or small groups, with live trading sessions on MetaTrader 5. Book a free demo class, or message WhatsApp +971 55 904 7030. The academy website is https://www.equityfinacademy.com.",
+  },
+  {
+    q: "What do students learn with Gopi Chandran?",
+    text: "The Elite Forex Course at Equity Fin Academy is 20 sessions: 10 theory and 10 live trading. With Gopi Chandran, students cover indicators, price action, advanced price action (smart money concepts), MT5 AI and algorithmic trading, and strategies used by hedge funds.",
+  },
+  {
+    q: "How much does training with Equity Fin Academy cost?",
+    text: "Training at Equity Fin Academy is from AED 1,500. The demo class with Gopi Chandran is free. WhatsApp +971 55 904 7030 to ask about a private hour or a small group seat in Dubai.",
+  },
+];
 
 export const metadata = pageMetadata({
-  title: `${title} | Equity Fin Academy`,
+  title,
   description,
   keywords:
-    "Gopi Chandran, Gopichandran, forex mentor Dubai, best forex mentor Dubai, forex trainer Dubai, Equity Fin Academy founder, forex mentor UAE",
+    "Gopi Chandran, forex mentor Dubai, Equity Fin Academy, forex training Dubai, gold trading mentor UAE, MetaTrader 5 mentor",
   path,
 });
 
 export default function GopiChandranPage() {
   return (
     <>
-      <JsonLd data={personSchema()} />
       <JsonLd data={mentorProfileSchema()} />
       <JsonLd
         data={breadcrumbSchema([
@@ -35,7 +56,7 @@ export default function GopiChandranPage() {
           { name: "Gopi Chandran", path },
         ])}
       />
-      <JsonLd data={faqPageSchema(mentorFaq)} />
+      <JsonLd data={faqPageSchema(mentorPageFaq)} />
       <Header active="gopi" />
 
       <main>
@@ -46,28 +67,15 @@ export default function GopiChandranPage() {
               <span className="sep">/</span>
               <span className="current">Gopi Chandran</span>
             </nav>
-            <span className="eyebrow">FOREX MENTOR · DUBAI · OPEN 24/7</span>
+            <span className="eyebrow">FOREX MENTOR · DUBAI, UAE</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
               Gopi Chandran, Forex Mentor in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
-              Gopi Chandran, also written Gopichandran, is the founder and lead forex mentor of Equity Fin Academy
-              in Dubai. Equity Fin Academy, forex training academy in Dubai, led by mentor Gopi Chandran, teaches
-              one-to-one private lessons, live trading and training, and group classes on MetaTrader 5 for Dubai, Abu
-              Dhabi, Sharjah, and the UAE.
+              Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin
+              Academy in Dubai. He worked in financial institutions, and now trades full time and teaches students. He
+              trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.
             </p>
-            <div className="cta-row" style={{ marginTop: 22 }}>
-              <Link href="/free-demo" className="btn btn-primary">
-                Free demo class
-              </Link>
-              <a href="https://wa.me/971559047030" className="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                WhatsApp +971 55 904 7030
-              </a>
-              <a href="tel:+971559047030" className="btn btn-outline">
-                Call
-              </a>
-              <OpenChatLink className="btn btn-outline">Enquire</OpenChatLink>
-            </div>
           </div>
         </section>
 
@@ -77,44 +85,47 @@ export default function GopiChandranPage() {
               <div className="founder-mark">
                 <Image
                   src="/mentor.jpg"
-                  alt="Gopi Chandran, founder and lead forex mentor of Equity Fin Academy in Dubai"
+                  alt="Gopi Chandran, forex mentor and founder of Equity Fin Academy in Dubai"
                   fill
                   sizes="(max-width: 860px) 100vw, 40vw"
                   style={{ objectFit: "cover", objectPosition: "center top" }}
+                  priority
                 />
               </div>
-              <span className="role">FOUNDER &amp; LEAD FOREX MENTOR</span>
+              <span className="role">FOUNDER &amp; LEAD MENTOR</span>
               <h2>Gopi Chandran</h2>
-              <p>Also written Gopichandran. Founder of Equity Fin Academy and the Equity Global channels.</p>
+              <p>Forex and gold trader. Founder of Equity Fin Academy, Dubai, UAE.</p>
             </div>
 
             <div className="reveal">
-              <h2 style={{ fontSize: "1.6rem" }}>The mentor who leads the academy</h2>
+              <h2 style={{ fontSize: "1.6rem" }}>From financial institutions to full-time trading and teaching</h2>
               <p style={{ maxWidth: "62ch" }}>
-                Gopi Chandran founded Equity Fin Academy and still leads the lessons. Students sit with him for a
-                private hour, join a group class, or watch a live trading session, in Dubai or online from another
-                emirate. The academy page is <Link href="/about">About Us</Link>.                 The class formats are on{" "}
-                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. Owners who need the hour to move can read{" "}
-                <Link href="/blog-executive-forex-coaching-dubai">executive forex coaching</Link>. Investors who already hold capital can read{" "}
-                <Link href="/blog-forex-portfolio-diversification-uae">forex beside a portfolio</Link>. Gopi is also an independent introducing broker for Equiti. The review, and the disclosure, are on the{" "}
-                <Link href="/equiti-review-uae-gcc">Equiti review for UAE and GCC traders</Link>. Equity Fin Academy is independent of Equiti. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission.
+                Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in
+                financial institutions, and now trades full time and teaches students. He holds a trading licence in
+                the UAE. His own trading is in gold (XAUUSD) and forex, on MetaTrader 5, including algorithmic trading
+                with expert advisors.
+              </p>
+              <p style={{ maxWidth: "62ch" }}>
+                The academy page is <Link href="/about">About Equity Fin Academy</Link>. Class formats are on{" "}
+                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>, and the city page is the{" "}
+                <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>.
               </p>
               <ul className="credential-list">
                 <li>
                   <span className="tag">ROLE</span>
-                  <span>Founder and lead forex mentor of Equity Fin Academy, the forex training academy in Dubai.</span>
+                  <span>Founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE.</span>
                 </li>
                 <li>
-                  <span className="tag">LESSONS</span>
-                  <span>One-to-one private lessons, live trading and training, and group classes.</span>
+                  <span className="tag">LICENCE</span>
+                  <span>Holds a trading licence in the UAE. Trades full time and teaches students.</span>
                 </li>
                 <li>
-                  <span className="tag">PLATFORM</span>
-                  <span>Practical chart work is taught on MetaTrader 5, including forex and XAUUSD.</span>
+                  <span className="tag">MARKETS</span>
+                  <span>Trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading (EAs).</span>
                 </li>
                 <li>
-                  <span className="tag">STUDENTS</span>
-                  <span>More than 2,000 students trained through Equity Global and live mentorship.</span>
+                  <span className="tag">BACKGROUND</span>
+                  <span>Worked in financial institutions before teaching and trading full time.</span>
                 </li>
               </ul>
             </div>
@@ -125,110 +136,103 @@ export default function GopiChandranPage() {
           <div className="container">
             <div className="section-head reveal">
               <span className="eyebrow">HOW HE TEACHES</span>
-              <h2>Private lessons, live trading, and group classes.</h2>
+              <h2>Private one-to-one mentoring and live MetaTrader 5 sessions</h2>
             </div>
-            <div className="format-grid">
+            <div className="prose-block reveal">
+              <p>
+                Gopi Chandran teaches UAE executives, professionals, business owners, and investors who want private
+                mentorship rather than a crowded classroom. At Equity Fin Academy the formats are private one-to-one
+                mentoring and small group classes, with live trading sessions on MetaTrader 5, in Dubai, UAE.
+              </p>
+              <p>
+                A private hour stays on the student&apos;s chart and questions. A small group follows the same mentor
+                on a shared session. Both are live on MetaTrader 5, the platform he uses for forex, gold, and
+                algorithmic trading.
+              </p>
+            </div>
+            <div className="format-grid" style={{ marginTop: 28 }}>
               <article className="format-card reveal">
                 <span className="num">01</span>
-                <h3>One-to-one private lessons</h3>
-                <p>A booked lesson on your chart and your questions, in Dubai or online across the UAE.</p>
+                <h3>Private one-to-one</h3>
+                <p>Mentoring with Gopi Chandran on your chart, in Dubai, for executives, professionals, business owners, and investors.</p>
                 <Link href="/private-group-forex-training-dubai">Private training →</Link>
               </article>
               <article className="format-card reveal">
                 <span className="num">02</span>
-                <h3>Live trading and training</h3>
-                <p>Live sessions on MetaTrader 5, so the lesson sits on the platform you will use after class.</p>
-                <Link href="/courses">Course tracks →</Link>
+                <h3>Small group classes</h3>
+                <p>A small class with the same mentor, for students who want the curriculum in a shared room.</p>
+                <Link href="/courses">Course outline →</Link>
               </article>
               <article className="format-card reveal">
                 <span className="num">03</span>
-                <h3>Group classes</h3>
-                <p>Basic to Intermediate, or Advanced Institutional Strategies, taught to a shared syllabus.</p>
-                <Link href="/courses">View the syllabus →</Link>
+                <h3>Live MT5 sessions</h3>
+                <p>Live trading sessions on MetaTrader 5, including gold (XAUUSD), forex, and algorithmic trading.</p>
+                <Link href="/forex-mentorship-dubai">Mentorship in Dubai →</Link>
               </article>
             </div>
           </div>
         </section>
 
-        <div className="stats-strip">
-          <div className="container stats-grid">
-            <div className="stat-block reveal">
-              <span className="value">5.0</span>
-              <span className="label">Google rating, 30+ reviews</span>
-            </div>
-            <div className="stat-block reveal">
-              <span className="value" data-counter="200" data-suffix="+">200+</span>
-              <span className="label">YouTube reviews</span>
-            </div>
-            <div className="stat-block reveal">
-              <span className="value">24/7</span>
-              <span className="label">Open in Dubai</span>
-            </div>
-            <div className="stat-block reveal">
-              <span className="value" data-counter="2000" data-suffix="+">2000+</span>
-              <span className="label">Students trained</span>
-            </div>
-          </div>
-        </div>
-
         <section>
           <div className="container prose-block">
-            <span className="eyebrow">WHERE TO WATCH AND WRITE</span>
-            <h2>YouTube, Instagram, and WhatsApp.</h2>
+            <span className="eyebrow">WHAT STUDENTS LEARN</span>
+            <h2>Elite Forex Course</h2>
             <p>
-              Gopi Chandran publishes free lessons on two YouTube channels. English lessons are on{" "}
-              <a href={EQUITY_GLOBAL_ENGLISH.url} target="_blank" rel="noopener noreferrer">
-                Equity Global English
-              </a>
-              . Malayalam lessons are on{" "}
-              <a href={EQUITY_GLOBAL.url} target="_blank" rel="noopener noreferrer">
-                Equity Global
-              </a>
-              . Day-to-day updates are on Instagram as{" "}
-              <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">
-                equity_global
-              </a>
-              . The academy is rated 5.0 on Google from 30+ reviews, and the channels carry 200+ YouTube reviews and
-              comments.
+              The Elite Forex Course at Equity Fin Academy is 20 sessions: 10 theory and 10 live trading. Gopi Chandran
+              teaches indicators, price action, advanced price action (smart money concepts), MT5 AI and algorithmic
+              trading, and strategies used by hedge funds. Training is from AED 1,500. A demo class is free.
             </p>
             <p>
-              The academy is open 24/7. To book a private lesson or a group seat, WhatsApp{" "}
+              Public lessons are on{" "}
+              <a href={EQUITY_GLOBAL_ENGLISH.url} target="_blank" rel="noopener noreferrer">
+                Equity Global English on YouTube
+              </a>
+              ,{" "}
+              <a href={EQUITY_GLOBAL.url} target="_blank" rel="noopener noreferrer">
+                Equity Global on YouTube
+              </a>
+              , and{" "}
+              <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">
+                Instagram @equity_global
+              </a>
+              . To book, WhatsApp{" "}
               <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">
                 +971 55 904 7030
               </a>
-              . Classes are in person in Dubai and online for Abu Dhabi, Sharjah, and the rest of the UAE. The{" "}
-              <Link href="/contact">contact page</Link> has the map. Fees are quoted when you enquire. The syllabuses are on{" "}
-              <Link href="/courses">forex courses</Link>. Notes from the lessons are on the <Link href="/blog">blog</Link>, including{" "}
-              <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>,{" "}
-              <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link>, and{" "}
-              <Link href="/blog-evaluate-forex-mentor-teaching-uae">how to evaluate a mentor&apos;s teaching process</Link>. Abu Dhabi students can read the{" "}
-              <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. The public Google listing is explained on the{" "}
-              <Link href="/success-stories">reviews page</Link>.
+              . The website is{" "}
+              <a href="https://www.equityfinacademy.com">https://www.equityfinacademy.com</a>.
             </p>
           </div>
         </section>
 
-        <section className="tight soft">
+        <section className="tight soft" id="free-demo">
+          <div className="container founder-grid">
+            <div className="reveal">
+              <span className="eyebrow">FREE DEMO CLASS</span>
+              <h2>Book a free demo with Gopi Chandran</h2>
+              <p style={{ maxWidth: "52ch" }}>
+                Send your name, mobile, and a time. The form saves the enquiry, then opens WhatsApp so you can message
+                Equity Fin Academy on +971 55 904 7030. Say whether you want private one-to-one mentoring or a small
+                group class in Dubai.
+              </p>
+              <p>
+                <Link href="/free-demo">See the weekly demo slots</Link>
+              </p>
+            </div>
+            <div className="info-card offer-card reveal">
+              <h2 style={{ fontSize: "1.35rem", marginTop: 0 }}>Free demo enquiry</h2>
+              <DemoEnquiry id="gopi-demo" />
+            </div>
+          </div>
+        </section>
+
+        <section>
           <div className="container">
             <div className="section-head reveal">
               <span className="eyebrow">COMMON QUESTIONS</span>
               <h2>Gopi Chandran and Equity Fin Academy</h2>
             </div>
-            <FaqList items={mentorFaq} />
-          </div>
-        </section>
-
-        <section className="tight">
-          <div className="container">
-            <div className="cta-banner reveal">
-              <div>
-                <h2>Ask Gopi Chandran about a class.</h2>
-                <p>WhatsApp +971 55 904 7030. Say whether you want a private lesson or a group class, and which emirate you are in.</p>
-              </div>
-              <a href="https://wa.me/971559047030" className="btn btn-light" target="_blank" rel="noopener noreferrer">
-                WhatsApp
-              </a>
-            </div>
+            <FaqList items={mentorPageFaq} />
           </div>
         </section>
       </main>

@@ -85,7 +85,7 @@ export default function Footer() {
               <Link href="/free-trading-plan">Free Trading Plan</Link>
               <Link href="/executive-market-briefing">Executive Market Briefing</Link>
               <Link href="/about">About Us</Link>
-              <Link href="/gopi-chandran">Gopi Chandran</Link>
+              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>
               <Link href="/why-choose-us">Why Choose Us</Link>
               <Link href="/courses">Forex Courses</Link>
               <Link href="/pricing">Pricing</Link>
