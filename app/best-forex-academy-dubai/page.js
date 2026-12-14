@@ -124,7 +124,7 @@ export default function BestForexAcademyDubaiPage() {
               tell you who will be in the room, whether a private hour exists,
               or what the first dirham figure is. Those are the facts a
               professional week can use. The mentor profile is{" "}
-              <Link href="/gopi-chandran">Gopi Chandran</Link>. The topic lists
+              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. The topic lists
               are on <Link href="/courses">forex courses</Link>. The city page
               is the{" "}
               <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>
@@ -375,9 +375,8 @@ export default function BestForexAcademyDubaiPage() {
             <p>
               {" "}
               The mentor is Gopi Chandran. He founded Equity Fin Academy and
-              leads the lessons. He holds a UAE trading licence. His profile,
-              including the MBA in Finance and the Equity Global channels, is on
-              the <Link href="/gopi-chandran">mentor page</Link> and on{" "}
+              leads the lessons. He holds a UAE trading licence. His profile is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>, and the academy background is on{" "}
               <Link href="/about">About</Link>. When you book a private hour or
               a group class, that is the person who teaches.{" "}
             </p>{" "}
@@ -500,8 +499,7 @@ export default function BestForexAcademyDubaiPage() {
               students have trained through that channel and live mentorship.
               Those figures describe teaching reach. They are not a result on a
               trading account. Read the public lessons if you want to hear the
-              explanations before you book. The full profile, with the same
-              facts written as a biography, is{" "}
+              explanations before you book. The mentor profile is{" "}
               <Link href="/gopi-chandran">
                 Gopi Chandran, forex mentor in Dubai
               </Link>

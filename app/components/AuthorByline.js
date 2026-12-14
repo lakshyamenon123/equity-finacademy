@@ -5,7 +5,7 @@ export default function AuthorByline({ detail }) {
     <div className="meta">
       By{" "}
       <Link href="/gopi-chandran" rel="author">
-        Gopi Chandran, Forex Mentor, Dubai
+        Gopi Chandran
       </Link>
       {detail ? ` · ${detail}` : ""}
     </div>

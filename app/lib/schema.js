@@ -2,6 +2,45 @@ import { advancedTopics, basicTopics } from "./curriculum";
 import { EQUITY_GLOBAL } from "./videos";
 import { SITE, absoluteUrl } from "./site";
 
+export const PERSON_ID = `${SITE.url}/gopi-chandran#person`;
+const ORG_ID = `${SITE.url}/#organization`;
+
+const KNOWS_ABOUT = [
+  "forex trading",
+  "gold trading",
+  "price action",
+  "smart money concepts",
+  "MetaTrader 5",
+  "algorithmic trading",
+];
+
+const PERSON_SUMMARY =
+  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai. He worked in financial institutions, and now trades full time and teaches students. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.";
+
+function personNode() {
+  return {
+    "@type": "Person",
+    "@id": PERSON_ID,
+    name: "Gopi Chandran",
+    alternateName: "Gopichandran",
+    jobTitle: "Founder and Lead Mentor",
+    url: absoluteUrl("/gopi-chandran"),
+    image: `${SITE.url}/mentor.jpg`,
+    description: PERSON_SUMMARY,
+    worksFor: {
+      "@type": "EducationalOrganization",
+      "@id": ORG_ID,
+      name: SITE.name,
+      url: absoluteUrl("/"),
+    },
+    "@reverse": {
+      founder: { "@id": ORG_ID },
+    },
+    sameAs: SITE.sameAs,
+    knowsAbout: KNOWS_ABOUT,
+  };
+}
+
 const postalAddress = {
   "@type": "PostalAddress",
   addressLocality: SITE.address.addressLocality,
@@ -167,10 +206,10 @@ export function organizationSchema() {
     ],
     sameAs: SITE.sameAs,
     availableLanguage: ["en-AE"],
-    // Same @id as personSchema(), so the founder is the mentor page's Person node.
+    // Same @id as the Person node on /gopi-chandran.
     founder: {
       "@type": "Person",
-      "@id": `${SITE.url}/#gopi`,
+      "@id": PERSON_ID,
     },
     areaServed,
   };
@@ -203,6 +242,8 @@ export function localAcademySchema({ description, path }) {
   };
 }
 
+// ProfilePage wrapper. The Person node is mainEntity, with @id PERSON_ID,
+// so Organization.founder and Article.author can point at the same person.
 export function mentorProfileSchema() {
   const url = absoluteUrl("/gopi-chandran");
   return {
@@ -211,39 +252,17 @@ export function mentorProfileSchema() {
     "@id": `${url}#profile`,
     url,
     name: "Gopi Chandran, Forex Mentor in Dubai",
-    description:
-      "Profile of Gopi Chandran, founder and lead forex mentor of Equity Fin Academy in Dubai.",
+    description: PERSON_SUMMARY,
     inLanguage: "en-AE",
     isPartOf: { "@id": `${SITE.url}/#website` },
-    mainEntity: { "@id": `${SITE.url}/#gopi` },
-    about: { "@id": `${SITE.url}/#gopi` },
+    mainEntity: personNode(),
   };
 }
 
 export function personSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": `${SITE.url}/#gopi`,
-    name: "Gopi Chandran",
-    alternateName: "Gopichandran",
-    jobTitle: "Forex Mentor & Founder",
-    url: absoluteUrl("/gopi-chandran"),
-    image: `${SITE.url}/mentor.jpg`,
-    description:
-      "Gopi Chandran is the founder and lead forex mentor of Equity Fin Academy, the forex training academy in Dubai. He teaches one-to-one private lessons, live trading and training, and group classes on MetaTrader 5.",
-    worksFor: {
-      "@type": "EducationalOrganization",
-      "@id": `${SITE.url}/#organization`,
-      name: SITE.name,
-      url: absoluteUrl("/"),
-    },
-    sameAs: [
-      "https://www.youtube.com/@equityglobalenglish9299",
-      "https://www.youtube.com/channel/UCTjkKXSStHPPA64qCCSPTOg",
-      "https://www.instagram.com/equity_global/",
-    ],
-    knowsAbout: ["forex", "XAUUSD", "MT5"],
+    ...personNode(),
   };
 }
 
@@ -263,15 +282,11 @@ export function articleSchema({ headline, description, path, datePublished, date
     image: [`${SITE.url}/og-image.png`],
     author: {
       "@type": "Person",
-      "@id": `${SITE.url}/#gopi`,
-      name: "Gopi Chandran",
-      url: absoluteUrl("/gopi-chandran"),
+      "@id": PERSON_ID,
     },
     publisher: {
-      "@type": "EducationalOrganization",
-      "@id": `${SITE.url}/#organization`,
-      name: SITE.name,
-      url: absoluteUrl("/"),
+      "@type": "Organization",
+      "@id": ORG_ID,
     },
   };
   if (datePublished) article.datePublished = datePublished;

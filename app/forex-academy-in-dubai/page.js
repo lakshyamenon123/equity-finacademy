@@ -186,7 +186,7 @@ export default function ForexAcademyDubaiPage() {
         <section className="tight">
           <div className="container prose-block">
             <p>
-              The training offer, with both formats, is the{" "}
+              The mentor is <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. The training offer, with both formats, is the{" "}
               <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> page. Students outside Dubai should use the{" "}
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link> page. A map search has its own checklist:{" "}
               <Link href="/blog-forex-classes-near-me-dubai">forex classes near me in Dubai</Link>. The study order, if you are not ready to book, is{" "}
