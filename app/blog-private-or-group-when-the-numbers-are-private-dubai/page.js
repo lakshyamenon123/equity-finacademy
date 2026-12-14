@@ -177,7 +177,7 @@ export default function PrivateOrGroupPrivacyPost() {
 
               <h2>The risk does not change with the room</h2>
               <p>
-                Forex trading can lose the money placed at a broker. A private hour does not make a loss smaller, and a group does not make a loss theoretical. Leverage can enlarge a loss relative to the money you posted. This page is education about which room can hear your numbers. It is not a forecast, a recommendation to buy or sell, or advice about tax, law, or wealth you already hold. You choose the amount, if any, you are willing to lose.
+                A private hour does not make a loss smaller, and a group does not make a loss theoretical. Leverage can enlarge a loss relative to the money you posted. This page is education about which room can hear your numbers. It is not a forecast, a recommendation to buy or sell, or advice about tax, law, or wealth you already hold. You choose the amount, if any, you are willing to lose.
               </p>
               <p>
                 The course fee and any broker balance are separate. You open the trading account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5.

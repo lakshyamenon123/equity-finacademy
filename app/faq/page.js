@@ -41,7 +41,9 @@ export default function FaqPage() {
               Forex trading FAQ for Dubai and the UAE.
             </h1>
             <p style={{ maxWidth: "60ch", marginTop: 18 }}>
-              {faqCount} straight answers, organised by topic. Can&apos;t find yours? <OpenChatLink className="text-link">Ask us directly</OpenChatLink>.
+              {faqCount} straight answers, organised by topic. For the school comparison, read{" "}
+              <Link href="/best-forex-academy-dubai">a longer answer on how to choose an academy in Dubai</Link>.
+              Can&apos;t find yours? <OpenChatLink className="text-link">Ask us directly</OpenChatLink>.
             </p>
           </div>
         </section>

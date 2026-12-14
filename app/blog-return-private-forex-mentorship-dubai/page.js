@@ -224,7 +224,7 @@ export default function ReturnPrivateMentorshipPost() {
               </div>
               <p>
                 The three lines that say which dirhams the hour is allowed to see, if you never wrote them before the gap, are{" "}
-                <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map before forex study</Link>. Fill them before you talk about catching up. Forex trading can lose the money in the learning account. A quiet month is not a debt the next ticket has to repay, and this page is not a forecast.
+                <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map before forex study</Link>. Fill them before you talk about catching up. A quiet month is not a debt the next ticket has to repay, and this page is not a forecast.
               </p>
 
               <h2>The night before, on the platform</h2>

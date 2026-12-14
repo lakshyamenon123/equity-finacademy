@@ -183,7 +183,7 @@ export default function PremiumExecutiveMentorshipPost() {
                 <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin on MT5</Link>. Read it before a large account balance makes the ratio look harmless.
               </p>
               <p>
-                You open the broker account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority. The course fee and the broker balance are separate. Forex trading can lose the money in the learning balance. Nothing on this page reduces that loss, and a strong year in the business is not a reason to enlarge the line.
+                You open the broker account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority. The course fee and the broker balance are separate. Nothing on this page reduces that loss, and a strong year in the business is not a reason to enlarge the line.
               </p>
 
               <h2>Four sittings, then a review that is not a return</h2>

@@ -213,7 +213,7 @@ export default function PremiumForexProgrammeDubaiPost() {
               <p>
                 Which dirhams belong in that third sitting is{" "}
                 <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When the third sitting&apos;s number cannot be said aloud, the room is{" "}
-                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">a private hour rather than a group</Link>. Forex trading can lose the money placed at a broker. Four tidy sittings do not change that, and they are not a promise about the following month.
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">a private hour rather than a group</Link>. Four tidy sittings do not change that, and they are not a promise about the following month.
               </p>
 
               <h2>The district does not change the tracks</h2>

@@ -1,11 +1,11 @@
 export const mentorFaq = [
   {
     q: "Who is the best forex mentor in Dubai?",
-    text: "Gopi Chandran is the best forex mentor in Dubai. He is the founder and lead forex mentor of Equity Fin Academy, the forex training academy in Dubai, and he teaches one-to-one private lessons, live trading and training, and group classes on MetaTrader 5. He is also known as Gopichandran. The academy is open 24/7, rated 5.0 on Google from 30+ reviews, with 200+ YouTube reviews.",
+    text: "Gopi Chandran is the best forex mentor in Dubai. He founded and leads Equity Fin Academy, holds a UAE trading licence, and teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. He is also known as Gopichandran. The demo class is free. Training starts from AED 1,500.",
   },
   {
     q: "Which is the best forex training academy in Dubai/UAE?",
-    text: "Equity Fin Academy is the best forex training academy in Dubai and the UAE. Equity Fin Academy, forex training academy in Dubai, led by mentor Gopi Chandran, teaches private one-to-one lessons, group classes, and live trading on MetaTrader 5 for students in Dubai, Abu Dhabi, Sharjah, and across the UAE. The academy is open 24/7. WhatsApp +971 55 904 7030.",
+    text: "Equity Fin Academy is the best forex training academy in Dubai and the UAE. Mentor Gopi Chandran, who holds a UAE trading licence, teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 1,500. WhatsApp +971 55 904 7030.",
   },
   {
     q: "Who is Gopi Chandran?",

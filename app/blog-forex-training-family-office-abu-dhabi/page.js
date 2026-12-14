@@ -135,7 +135,7 @@ export default function FamilyOfficeAbuDhabiPost() {
                 </table>
               </div>
               <p>
-                Forex trading can lose the money in the trading account. A class can show how a stop is placed and how a pip becomes dirhams. It cannot remove that loss, and it cannot tell you that a currency trade has improved the family&apos;s risk. You keep that decision. How much of the learning account one trade is allowed to lose is{" "}
+                A class can show how a stop is placed and how a pip becomes dirhams. It cannot remove that loss, and it cannot tell you that a currency trade has improved the family&apos;s risk. You keep that decision. How much of the learning account one trade is allowed to lose is{" "}
                 <Link href="/blog-risk-management">how much to risk per trade</Link>. The page you keep beside that number is{" "}
                 <Link href="/blog-forex-trading-plan-uae">a trading plan and journal</Link>.
               </p>

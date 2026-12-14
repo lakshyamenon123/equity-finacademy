@@ -29,7 +29,7 @@ const exposureFaq = [
   },
   {
     q: "Is a forex trading account the same as holding US shares?",
-    text: "No. A share you already hold is a position with its own price. A forex account is a separate balance at a broker you open yourself, used to trade currency pairs, and it can lose the money placed there. The course fee and that balance are separate.",
+    text: "No. A share you already hold is a position with its own price. A forex account is a separate balance at a broker you open yourself, used to trade currency pairs. The course fee and that balance are separate.",
   },
   {
     q: "Will the class tell me what share of my portfolio to put in currencies?",

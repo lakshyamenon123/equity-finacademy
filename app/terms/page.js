@@ -59,7 +59,7 @@ export default function TermsPage() {
 
             <h2>Lessons are education</h2>
             <p>
-              A class teaches how to read a chart, how a MetaTrader 5 ticket is filled in, and how a position is sized. Forex prices move, and a trade can lose money. Nothing on this site, in a lesson, or in a reply is a promise of profit, a target return, or a result you should expect because other students studied here.
+              A class teaches how to read a chart, how a MetaTrader 5 ticket is filled in, and how a position is sized. Nothing on this site, in a lesson, or in a reply is a promise of profit, a target return, or a result you should expect because other students studied here.
             </p>
             <p>
               The academy is rated 5.0 on Google from 30+ reviews. More than 2,000 students have trained through Equity Global and live classes. The Equity Global channels carry 200+ YouTube reviews and comments. Those figures describe reach and a public rating. They are not a forecast for your account. Read the listing from the <Link href="/success-stories">reviews page</Link>. This site does not reprint those reviews as testimonials.
@@ -89,10 +89,10 @@ export default function TermsPage() {
               Practical sessions use StarTrader on MetaTrader 5. StarTrader is regulated by the UAE Securities and Commodities Authority. The link on this site is the academy&apos;s affiliate link. You open the account yourself. The academy does not open it for you, does not hold the funds, and does not ask for the broker password.
             </p>
             <p>
-              Separately, some pages link to an Equiti introducing-broker application. That link opens an account with Equiti Brokerage (Seychelles) Ltd. Equity Fin Academy is independent of Equiti. The link does not replace StarTrader for practical class sessions. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss. You open any broker account yourself. The academy does not hold those funds and does not ask for the password.
+              Separately, some pages link to an Equiti introducing-broker application. That link opens an account with Equiti Brokerage (Seychelles) Ltd. Equity Fin Academy is independent of Equiti. The link does not replace StarTrader for practical class sessions. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. You open any broker account yourself. The academy does not hold those funds and does not ask for the password.
             </p>
             <p>
-              The course fee and the broker balance are separate. A demo account is for practice. Funding a live account is your decision, with money you can afford to lose. The academy does not set your deposit.
+              The course fee and the broker balance are separate. A demo account is for practice. Funding a live account is your decision. The academy does not set your deposit.
             </p>
 
             <h2>Enquiries</h2>

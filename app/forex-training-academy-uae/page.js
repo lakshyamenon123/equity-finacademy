@@ -159,7 +159,8 @@ export default function ForexTrainingAcademyUaePage() {
             <h2>What to ask any forex course in the UAE, including this one</h2>
             <p>
               Ask who is in the room when you are stuck. Ask whether live trading is included or sold later. Ask for the fee in the same conversation as the dates. Ask what happens after the last class, and notice if lifetime contact is reserved for one track. A checklist for that conversation is{" "}
-              <Link href="/blog-choose-forex-academy-uae">how to choose a forex academy in the UAE</Link>. Use it here. The academy would rather lose a seat than win one on a sentence this page did not say.
+              <Link href="/blog-choose-forex-academy-uae">how to choose a forex academy in the UAE</Link>. The Dubai version, written for a professional week, is{" "}
+              <Link href="/best-forex-academy-dubai">choosing a forex academy when you are in the UAE</Link>. Use them here. The academy would rather lose a seat than win one on a sentence this page did not say.
             </p>
             <p>
               The site is in English. English videos are the first tab. Malayalam recordings are available and labelled. You will not be handed a different curriculum because of the language of a preview.

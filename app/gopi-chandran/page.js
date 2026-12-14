@@ -97,7 +97,7 @@ export default function GopiChandranPage() {
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. Owners who need the hour to move can read{" "}
                 <Link href="/blog-executive-forex-coaching-dubai">executive forex coaching</Link>. Investors who already hold capital can read{" "}
                 <Link href="/blog-forex-portfolio-diversification-uae">forex beside a portfolio</Link>. Gopi is also an independent introducing broker for Equiti. The review, and the disclosure, are on the{" "}
-                <Link href="/equiti-review-uae-gcc">Equiti review for UAE and GCC traders</Link>. Equity Fin Academy is independent of Equiti. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
+                <Link href="/equiti-review-uae-gcc">Equiti review for UAE and GCC traders</Link>. Equity Fin Academy is independent of Equiti. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission.
               </p>
               <ul className="credential-list">
                 <li>

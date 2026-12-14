@@ -36,7 +36,7 @@ const formatFaq = [
   },
   {
     q: "Will a mentor give me trades to copy?",
-    text: "No. The hour teaches you to read the chart and the order ticket, and to check a plan you wrote before the session. You place your own orders, on an account you open yourself. The academy does not hold the password. Forex trading can lose the money in that account.",
+    text: "No. The hour teaches you to read the chart and the order ticket, and to check a plan you wrote before the session. You place your own orders, on an account you open yourself. The academy does not hold the password.",
   },
 ];
 
@@ -233,7 +233,7 @@ export default function MentorshipVsSelfStudyPost() {
                 <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link>. Ask for the number in AED when you enquire. Do not treat a higher fee as proof of a better result, and do not treat a free video as proof that you do not need correction.
               </p>
               <p>
-                The course fee and any balance at a broker are separate. You open the broker account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. Forex trading can lose the money in that account. A careful choice of format does not remove that loss. It decides whether someone will look at your work before the loss is large.
+                The course fee and any balance at a broker are separate. You open the broker account yourself. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. The format decides whether someone will look at your work.
               </p>
               <p>
                 If a page asks you to deposit the &quot;course fee&quot; inside a trading account, stop. The fee for teaching and the balance you might lose are different payments. The booking rules are on the <Link href="/terms">terms page</Link>.
@@ -254,7 +254,7 @@ export default function MentorshipVsSelfStudyPost() {
                 The in-person school page is the <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link>. A 5.0 Google rating from 30+ reviews, and more than 2,000 students trained through Equity Global and live classes, describes the school. It does not describe your next month of study. Read the listing from the <Link href="/success-stories">reviews page</Link> rather than from a quote reconstructed here.
               </p>
               <p>
-                Forex trading can lose the money in the trading account. Nothing on this page is a forecast, a recommendation to buy or sell, or a promise about results. The course fee and any balance at a broker are separate.
+                The course fee and any balance at a broker are separate.
               </p>
 
               <h2>Questions about the three paths</h2>

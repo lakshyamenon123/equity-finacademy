@@ -99,7 +99,7 @@ export default function StartForexMt5Post() {
                 identity with the documents StarTrader asks for, then fund the account. The academy does not set the
                 deposit amount, and it does not hold the funds. The course fee, quoted when you{" "}
                 <Link href="/contact">enquire</Link>, is separate from the broker account. Separately, the steps for how to open Equiti on MT5 are on{" "}
-                <Link href="/how-to-open-equiti-mt5-account">how to open an Equiti MT5 account</Link>. That link opens an account with Equiti Brokerage (Seychelles) Ltd. Class practical sessions still use StarTrader. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. Trading forex and gold carries a high risk of loss.
+                <Link href="/how-to-open-equiti-mt5-account">how to open an Equiti MT5 account</Link>. That link opens an account with Equiti Brokerage (Seychelles) Ltd. Class practical sessions still use StarTrader. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission.
               </p>
 
               <h2>Install MetaTrader 5 from an official source</h2>

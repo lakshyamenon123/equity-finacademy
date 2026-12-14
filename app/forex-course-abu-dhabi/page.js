@@ -276,7 +276,7 @@ export default function ForexCourseAbuDhabiPage() {
               <li>You want live correction, not another playlist. The YouTube channel is free and useful; class is the feedback.</li>
               <li>You can name your level honestly. New traders should not skip into the advanced track to save a trip.</li>
               <li>You have read at least one foundation article — <Link href="/blog-candlestick-patterns">candlesticks</Link> or <Link href="/blog-market-structure">market structure</Link> — so the first hour is not spent on vocabulary you could have learned at home.</li>
-              <li>You are comfortable that forex can lose money. If you need a guaranteed return, this is the wrong course and the wrong market.</li>
+              <li>If you need a guaranteed return, this is the wrong course and the wrong market.</li>
             </ul>
             <p>
               Fees are not printed, because they move with the cohort. <Link href="/pricing">Pricing</Link> lists what

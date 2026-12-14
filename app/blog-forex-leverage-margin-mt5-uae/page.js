@@ -131,7 +131,7 @@ export default function ForexLeverageMarginPost() {
                 Pick a volume small enough that the exercise is reading, not trading. On a demo, write the margin MetaTrader 5 shows for that volume on one symbol. Then do the arithmetic the specification implies: contract size, price, and the leverage the account states. If your figure and the terminal&apos;s figure are far apart, you have misread the contract size or the account currency. Bring that mismatch to class. Do not &quot;repair&quot; it by asking for higher leverage.
               </p>
               <p>
-                The margin line is cash the position is using. It is not a measure of how much you can afford to lose. That second number is a dirham amount you choose before the ticket, which is the subject of{" "}
+                The margin line is cash the position is using. It is not the dirham amount you choose before the ticket, which is the subject of{" "}
                 <Link href="/blog-risk-management">how much to risk per trade</Link> and, for a larger balance,{" "}
                 <Link href="/blog-forex-position-sizing-high-capital-uae">position sizing for a high-capital account</Link>. A class in Dubai can check the line you wrote. It cannot choose the loss for you. Book that check as a{" "}
                 <Link href="/free-demo">free demo</Link> or on the{" "}

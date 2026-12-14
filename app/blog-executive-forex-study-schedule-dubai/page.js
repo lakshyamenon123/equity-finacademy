@@ -236,7 +236,7 @@ export default function ExecutiveForexStudySchedulePost() {
                 . The rules of a booking are on the <Link href="/terms">terms page</Link>. What to watch in the demo, before you pay for more hours, is in <Link href="/blog-evaluate-forex-mentor-teaching-uae">how to evaluate a mentor's teaching process</Link>.
               </p>
               <p>
-                Forex trading can lose the money in the trading account. A tidy diary does not remove that loss. Nothing on this page is a forecast, a recommendation to buy or sell, or a promise about results. The course fee and any balance at a broker are separate.
+                The course fee and any balance at a broker are separate.
               </p>
               <h2>Questions about the hour</h2>
               <FaqList items={scheduleFaq} />

@@ -186,7 +186,7 @@ export default function VipMonthlyForexProgrammePost() {
               </p>
               <p>
                 Private and group training starts from AED 1,500. The figure for a single private hour is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. The comparison of the two rooms is{" "}
-                <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. Forex trading can lose the money in the trading account. A tidy month does not remove that loss. It decides when you will look, and when you will not.
+                <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The month decides when you will look, and when you will not.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

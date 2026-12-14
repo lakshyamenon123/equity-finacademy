@@ -161,7 +161,8 @@ export default function ForexTrainingAcademyDubaiPage() {
 
             <h2>Who this Dubai seat is for</h2>
             <p>
-              Come in person if you are in Dubai or you can reach the class without it becoming the hard part. The academy does not publish a floor or a building name on the marketing pages. Ask on WhatsApp and you will be told where to come. People comparing neighbourhoods can start from the{" "}
+              Come in person in Dubai, UAE, or take the same class online if the trip is the hard part. Ask on WhatsApp and you will be told where to come. A written comparison is{" "}
+              <Link href="/best-forex-academy-dubai">how a Dubai professional can compare academies</Link>. People comparing neighbourhoods can start from the{" "}
               <Link href="/forex-academy-in-dubai">Dubai academy overview</Link>, then come back here to book.
             </p>
             <p>

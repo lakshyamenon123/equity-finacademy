@@ -174,7 +174,7 @@ export default function SelfDirectedInvestorMentorshipPost() {
 
               <h2>What stays out of the room</h2>
               <p>
-                Bring a personal practice chart you are free to discuss. Do not bring a password, a full brokerage statement, or a request that the academy manage the book between sittings. The academy does not hold the login. Practical sessions use an account you open yourself. Class practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. The course fee and the broker balance are separate. Forex trading can lose the money in the trading account. A careful sentence about the decision you keep does not remove that loss.
+                Bring a personal practice chart you are free to discuss. Do not bring a password, a full brokerage statement, or a request that the academy manage the book between sittings. The academy does not hold the login. Practical sessions use an account you open yourself. Class practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. The course fee and the broker balance are separate.
               </p>
               <p>
                 The mentorship offer, written as a course rather than as this decision, is{" "}

@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: "Can a trader in Bahrain use this Equiti link?",
-    text: "Equiti’s own application decides whether a resident of Bahrain is accepted. This page does not claim a Bahrain licence. The link is an introducing-broker link for the Seychelles firm, not a local brokerage. Trading forex and gold can lose the money you deposit.",
+    text: "Equiti’s own application decides whether a resident of Bahrain is accepted. This page does not claim a Bahrain licence. The link is an introducing-broker link for the Seychelles firm, not a local brokerage.",
   },
 ];
 

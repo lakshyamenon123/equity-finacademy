@@ -154,7 +154,7 @@ export default function SeniorExecutiveForexRoutinePost() {
                 </table>
               </div>
               <p>
-                Forex trading can lose the money in the trading account. The routine does not remove that loss. It decides, before the ticket opens, which dirhams are allowed to be there. How a stop distance becomes a size, once you can point at the stop, is{" "}
+                The routine decides, before the ticket opens, which dirhams are allowed to be there. How a stop distance becomes a size, once you can point at the stop, is{" "}
                 <Link href="/blog-risk-management">how much to risk per trade</Link>. If you cannot point at the stop, you do not have a size. You have a ceiling. Keep the money in cash until the stop is a price you can say aloud.
               </p>
               <p>

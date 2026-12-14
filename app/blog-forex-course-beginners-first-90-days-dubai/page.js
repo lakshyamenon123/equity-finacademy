@@ -143,7 +143,7 @@ export default function ForexBeginnersFirst90DaysPost() {
                 <li>Pause. The diary deleted the classes. Fix the calendar before you buy another month. The note for a Sunday-to-Thursday week is <Link href="/blog-executive-forex-study-schedule-dubai">a study schedule for a busy executive</Link>.</li>
               </ul>
               <p>
-                Write the outcome in one sentence and keep it. A fourth outcome, &quot;I will know what to do in any market,&quot; is not available at day 90. Forex trading can lose the money in a trading account. A beginner cohort does not remove that loss. It decides the order in which you meet the subject.
+                Write the outcome in one sentence and keep it. A fourth outcome, &quot;I will know what to do in any market,&quot; is not available at day 90. The cohort decides the order in which you meet the subject.
               </p>
 
               <h2>What these ninety days will not do</h2>

@@ -364,7 +364,7 @@ export default function ForexTrainingCareersPost() {
                 <Link href="/blog-forex-portfolio-diversification-uae">forex beside a portfolio</Link>. This page stays on the salary and the rota.
               </p>
               <p>
-                Forex trading can lose the money in the learning balance. The class can check the arithmetic once you have a stop you can point at. It cannot choose the third line, and a good month at the hospital, on site, or at the bank is not permission to rewrite it on a Sunday night.
+                The class can check the arithmetic once you have a stop you can point at. It cannot choose the third line, and a good month at the hospital, on site, or at the bank is not permission to rewrite it on a Sunday night.
               </p>
 
               <PostCta path="/blog-forex-training-doctors-engineers-bankers-uae" placement="mid" />
