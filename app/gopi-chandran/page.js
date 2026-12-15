@@ -11,9 +11,9 @@ import { SITE } from "../lib/site";
 import { EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH } from "../lib/videos";
 
 const path = "/gopi-chandran";
-const title = "Gopi Chandran – Forex Mentor in Dubai | Equity Fin Academy";
+const title = "Gopi Chandran — Forex Mentor in Dubai | Equity Fin Academy";
 const description =
-  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai. Private one-to-one mentoring, small group classes, and live MetaTrader 5 sessions. Training from AED 1,500.";
+  "Gopi Chandran is a UAE-licensed forex mentor in Dubai and founder of Equity Fin Academy. Full-time trader. Equity Global on YouTube. From AED 1,500.";
 
 const mentorPageFaq = [
   {
@@ -36,13 +36,21 @@ const mentorPageFaq = [
     q: "How much does training with Equity Fin Academy cost?",
     text: "Training at Equity Fin Academy is from AED 1,500. The demo class with Gopi Chandran is free. WhatsApp +971 55 904 7030 to ask about a private hour or a small group seat in Dubai.",
   },
+  {
+    q: "Is Gopi Chandran a forex mentor in Dubai?",
+    text: "Yes. Gopi Chandran is a forex mentor in Dubai, UAE. He is the founder and lead mentor of Equity Fin Academy. He holds a UAE trading licence, worked in financial institutions, and now trades full time and teaches students. Private one-to-one mentoring and small group classes are taught in Dubai, UAE, and live online across the UAE.",
+  },
+  {
+    q: "Where can I watch Gopi Chandran teach forex before a class?",
+    text: "Gopi Chandran publishes public lessons on the Equity Global YouTube channel and on Equity Global English, and on Instagram @equity_global. Those recordings are a preview of how topics are taught. A live class at Equity Fin Academy is booked separately. A demo class is free.",
+  },
 ];
 
 export const metadata = pageMetadata({
   title,
   description,
   keywords:
-    "Gopi Chandran, forex mentor Dubai, Equity Fin Academy, forex training Dubai, gold trading mentor UAE, MetaTrader 5 mentor",
+    "Gopi Chandran, Gopi Chandran forex, Gopi Chandran forex mentor Dubai, Equity Fin Academy, forex mentor Dubai, Equity Global",
   path,
 });
 
@@ -69,12 +77,13 @@ export default function GopiChandranPage() {
             </nav>
             <span className="eyebrow">FOREX MENTOR · DUBAI, UAE</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              Gopi Chandran, Forex Mentor in Dubai
+              Gopi Chandran — Forex Mentor in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin
-              Academy in Dubai. He worked in financial institutions, and now trades full time and teaches students. He
-              trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.
+              Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students.
+              He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including
+              algorithmic trading.
             </p>
           </div>
         </section>
@@ -103,12 +112,29 @@ export default function GopiChandranPage() {
                 Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in
                 financial institutions, and now trades full time and teaches students. He holds a trading licence in
                 the UAE. His own trading is in gold (XAUUSD) and forex, on MetaTrader 5, including algorithmic trading
-                with expert advisors.
+                with expert advisors. Public lessons are on the Equity Global YouTube channel.
               </p>
               <p style={{ maxWidth: "62ch" }}>
                 The academy page is <Link href="/about">About Equity Fin Academy</Link>. Class formats are on{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>, and the city page is the{" "}
-                <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>.
+                <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>. The checklist for comparing a
+                school is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The
+                topic order is on <Link href="/courses">forex courses</Link>. To ask for a seat, use{" "}
+                <Link href="/contact">contact</Link>.
+              </p>
+              <p style={{ maxWidth: "62ch" }}>
+                Questions to ask one private mentor, and what the first session should include, are in{" "}
+                <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
+                The sheet for two people still on the phone is{" "}
+                <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>.
+                The agenda of a sitting is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+                When a balance cannot be said in a group, the room is{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+                Currency an Abu Dhabi professional may already live with is{" "}
+                <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+                An owner whose company sits in Business Bay or Downtown Dubai can read{" "}
+                <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">executive forex coaching for those two districts</Link>.
               </p>
               <ul className="credential-list">
                 <li>

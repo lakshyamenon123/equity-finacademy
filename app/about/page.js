@@ -222,8 +222,16 @@ export default function AboutPage() {
               The two tracks are on <Link href="/courses">forex trading courses in Dubai</Link>. What a programme should contain before you pay, including from Jumeirah, Dubai Hills, Downtown, or the Marina, is{" "}
               <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme should include</Link>. If the private hour has been quiet for weeks, send{" "}
               <Link href="/blog-return-private-forex-mentorship-dubai">the note for returning after a gap</Link>. Which dirhams the hour is allowed to see is{" "}
-              <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When those numbers cannot be said in a group, the room is{" "}
+              <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>.               When those numbers cannot be said in a group, the room is{" "}
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private rather than group</Link>.
+              The agenda of one sitting is{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+              The sheet for two mentors still on the phone is{" "}
+              <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>.
+              Currency an Abu Dhabi professional may already live with is{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              Questions for one private mentor, and what the first session should include, are in{" "}
+              <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
             </p>
             <p>
               A release that falls on the booked day is{" "}

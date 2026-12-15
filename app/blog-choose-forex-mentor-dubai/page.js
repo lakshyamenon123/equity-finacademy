@@ -159,6 +159,9 @@ export default function ChooseForexMentorPost() {
 
               <h2>What to send when you are ready to ask</h2>
               <p>
+                Questions for one private mentor, and what the first session should include, are in{" "}
+                <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
+                The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
                 The booking questions, kept apart from this longer note, are in{" "}
                 <Link href="/blog-prepare-executive-market-briefing-dubai">how to prepare for an Executive Market Briefing</Link>, including what to ask before a private hour. Use the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. A usable message: &quot;I am choosing a forex mentor in Dubai. Beginner. Group class first, in Dubai, after 7pm Gulf Standard Time. I have read the mentor profile. Please quote the fee in AED.&quot; If you already have a chart, add the symbol and the timeframe. If you want the private hour instead, say so, and say what the one question is. If you will be online, name the emirate.
               </p>

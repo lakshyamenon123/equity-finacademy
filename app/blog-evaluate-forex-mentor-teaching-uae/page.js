@@ -189,7 +189,8 @@ export default function EvaluateMentorTeachingPost() {
                 Teaching accumulates. The second hour should start from the sentence you wrote, not from zero. Your question should be smaller. You should be able to repeat the mark without being shown it again. If the second conversation could have been the first, the process is a tour, and a tour does not need a longer package.
               </p>
               <p>
-                A private hour is allowed to stay on your chart. A group hour is allowed to follow the shared list, which means your last ticket is not the syllabus. Both are teaching if you can say which one you bought. The difference is in{" "}
+                A private hour is allowed to stay on your chart. A group hour is allowed to follow the shared list, which means your last ticket is not the syllabus. Both are teaching if you can say which one you bought. The questions to ask before that first session, and what the session should include, are in{" "}
+                <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>. The difference is in{" "}
                 <Link href="/blog-private-vs-group-forex-classes-dubai">private versus group classes</Link> and on{" "}
                 <Link href="/private-group-forex-training-dubai">private and group training</Link>. A written plan for several weeks with a coach is in{" "}
                 <Link href="/blog-personal-forex-coaching-uae">personal forex coaching in the UAE</Link>.

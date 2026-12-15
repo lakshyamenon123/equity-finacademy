@@ -51,7 +51,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-15",
   type: "BlogPosting",
 });
 
@@ -173,6 +173,10 @@ export default function PrivateOrGroupPrivacyPost() {
                 The topic order for either message is on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The quote for the room you named is given when you ask. Send the message from the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. A <Link href="/free-demo">free demo class</Link> can be private or group. Say which, so the demo is the room you are judging. If two mentors are still on the phone, fill{" "}
                 <Link href="/blog-compare-one-to-one-forex-mentors-dubai">the first-call sheet</Link> before either demo is booked. The agenda of the private sitting, once the room is chosen, is{" "}
                 <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+                Questions for the person who will teach that sitting are in{" "}
+                <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
+                The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>.
+                The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
               </p>
 
               <h2>The risk does not change with the room</h2>

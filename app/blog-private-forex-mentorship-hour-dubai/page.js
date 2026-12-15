@@ -60,7 +60,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-11-26",
+  dateModified: "2026-12-15",
   type: "BlogPosting",
 });
 
@@ -218,6 +218,11 @@ export default function PrivateMentorshipHourPost() {
                 <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. If you are still choosing who teaches, the sheet you fill twice is{" "}
                 <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>. The first time you sit down, if you want the packing list rather than this agenda, is{" "}
                 <Link href="/blog-first-private-forex-lesson-dubai">your first private forex lesson in Dubai</Link>.
+                Questions to ask one mentor before you book several sittings are in{" "}
+                <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
+                The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
+                An owner whose company sits in Business Bay or Downtown Dubai can read{" "}
+                <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">executive forex coaching for those two districts</Link>.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

@@ -192,7 +192,7 @@ export default function PalmEmiratesHillsBusinessBayPost() {
                 A usable message from the Palm: &quot;Home on Palm Jumeirah. Private lesson, online after 8:30pm, or a Saturday in Dubai. Beginner. Please quote a free demo class or the fee in AED.&quot; From Emirates Hills: &quot;Home in Emirates Hills, desk in Business Bay. Private lesson online once I am home. Thursday is usually late. Sunday evening is real.&quot; From a Business Bay desk: &quot;I can leave the building at 6, or I need the hour online at 8. Group if the evening is fixed. Please quote the fee in AED.&quot; Change every line that is not true.
               </p>
               <p>
-                A rota, rather than a commute, is <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link>. Capital you already manage from Abu Dhabi is{" "}
+                An owner whose company sits in Business Bay or Downtown Dubai, rather than a commute home from a desk, should read <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">executive forex coaching for those two districts</Link>. A rota, rather than a commute, is <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link>. Capital you already manage from Abu Dhabi is{" "}
                 <Link href="/blog-forex-training-family-office-abu-dhabi">forex training for family offices and investors in Abu Dhabi</Link>. The school is the{" "}
                 <Link href="/forex-training-academy-dubai">forex training academy in Dubai</Link>.
               </p>
