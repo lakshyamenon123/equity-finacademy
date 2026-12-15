@@ -161,8 +161,8 @@ export default function ForexTrainingAcademyDubaiPage() {
 
             <h2>Who this Dubai seat is for</h2>
             <p>
-              Come in person in Dubai, UAE, or take the same class online if the trip is the hard part. Ask on WhatsApp and you will be told where to come. A written comparison is{" "}
-              <Link href="/best-forex-academy-dubai">how a Dubai professional can compare academies</Link>. People comparing neighbourhoods can start from the{" "}
+              Come in person in Dubai, UAE, or take the same class online if the trip is the hard part. Ask on WhatsApp and you will be told where to come. The mentor is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. A written comparison is{" "}
+              <Link href="/best-forex-academy-dubai">how a Dubai professional can compare academies</Link>. Questions for one private mentor are in <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>. The sheet for two calls is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>. The agenda of a sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When a balance cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. People comparing neighbourhoods can start from the{" "}
               <Link href="/forex-academy-in-dubai">Dubai academy overview</Link>, then come back here to book.
             </p>
             <p>

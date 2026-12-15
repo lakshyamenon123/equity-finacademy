@@ -55,7 +55,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-10",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-15",
   type: "BlogPosting",
 });
 
@@ -94,7 +94,8 @@ export default function CompareMentorsFirstCallPost() {
               </p>
               <p>
                 It is not the longer essay on{" "}
-                <Link href="/blog-choose-forex-mentor-dubai">how to choose a forex mentor in Dubai</Link>. That note is the list of questions about the teacher, the hour, and the syllabus. It is not{" "}
+                <Link href="/blog-choose-forex-mentor-dubai">how to choose a forex mentor in Dubai</Link>. That note is the list of questions about the teacher, the hour, and the syllabus. The questions for one mentor, and what the first session should include, are in{" "}
+                <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>. It is not{" "}
                 <Link href="/blog-evaluate-forex-mentor-teaching-uae">how to evaluate a mentor&apos;s teaching process</Link>. That note is what you watch once you are in the room. Use this sheet to decide who earns the demo. Use the other two after a person is in front of a chart.
               </p>
 

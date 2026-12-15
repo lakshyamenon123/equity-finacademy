@@ -375,10 +375,22 @@ export default function BestForexAcademyDubaiPage() {
             <p>
               {" "}
               The mentor is Gopi Chandran. He founded Equity Fin Academy and
-              leads the lessons. He holds a UAE trading licence. His profile is{" "}
-              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>, and the academy background is on{" "}
+              leads the lessons. He holds a UAE trading licence. He worked in
+              financial institutions, and now trades full time and teaches
+              students. He hosts the Equity Global YouTube channel. His profile is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran — Forex Mentor in Dubai</Link>, and the academy background is on{" "}
               <Link href="/about">About</Link>. When you book a private hour or
-              a group class, that is the person who teaches.{" "}
+              a group class, that is the person who teaches. Questions for that
+              person, and what a first session should include, are in{" "}
+              <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
+              The sheet for two mentors still on the phone is{" "}
+              <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>.
+              The agenda of one sitting is{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+              When a balance cannot be said in a group, the room is{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+              Currency an Abu Dhabi professional may already live with is{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.{" "}
             </p>{" "}
             <h3>A syllabus you can read</h3>{" "}
             <p>

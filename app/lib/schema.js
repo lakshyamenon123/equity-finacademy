@@ -15,7 +15,7 @@ const KNOWS_ABOUT = [
 ];
 
 const PERSON_SUMMARY =
-  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai. He worked in financial institutions, and now trades full time and teaches students. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.";
+  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.";
 
 function personNode() {
   return {
@@ -251,7 +251,7 @@ export function mentorProfileSchema() {
     "@type": "ProfilePage",
     "@id": `${url}#profile`,
     url,
-    name: "Gopi Chandran, Forex Mentor in Dubai",
+    name: "Gopi Chandran — Forex Mentor in Dubai",
     description: PERSON_SUMMARY,
     inLanguage: "en-AE",
     isPartOf: { "@id": `${SITE.url}/#website` },
@@ -283,6 +283,8 @@ export function articleSchema({ headline, description, path, datePublished, date
     author: {
       "@type": "Person",
       "@id": PERSON_ID,
+      name: "Gopi Chandran",
+      url: absoluteUrl("/gopi-chandran"),
     },
     publisher: {
       "@type": "Organization",
