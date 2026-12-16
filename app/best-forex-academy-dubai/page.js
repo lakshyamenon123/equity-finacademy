@@ -16,7 +16,7 @@ const path = "/best-forex-academy-dubai";
 const title =
   "How to Choose the Best Forex Academy in Dubai | Equity Fin Academy";
 const description =
-  "A practical checklist for choosing a forex academy in Dubai: who teaches, how private one-to-one mentoring works, live sessions on MT5, and a free demo. Training from AED 1,500.";
+  "How to judge the best forex academy in Dubai: mentor access, private 1:1 or a group, live sessions, curriculum depth, a timetable for professionals, and a free demo. From AED 1,500.";
 export const metadata = pageMetadata({
   title,
   description,
@@ -48,6 +48,14 @@ const guideFaq = [
   {
     q: "Which format suits a full working week in the UAE?",
     text: "A Sunday-to-Thursday job can use a weekday evening, a weekend review, or an online seat. Private one-to-one mentoring keeps the hour on your chart. A group class follows Basic to Intermediate or Advanced Institutional Strategies with other students. Weekend hours are for teaching and review while the forex market is shut. All of these formats are with Gopi Chandran, in Dubai, UAE, or online, with live sessions on MetaTrader 5.",
+  },
+  {
+    q: "How do I judge the best forex academy in Dubai?",
+    text: "Judge six things you can write down in one evening: mentor access, whether private one-to-one and a group are both real bookings, whether live market sessions run on MetaTrader 5, whether the curriculum is deep enough to read before you pay, whether the timetable can move for a professional week, and whether a free demo exists before a fee. Equity Fin Academy publishes those facts. The mentor is Gopi Chandran. He holds a UAE trading licence. Training starts from AED 1,500. The demo class is free. In-person classes are in Dubai, UAE, and the same hour is online across the UAE.",
+  },
+  {
+    q: "Who teaches if I book Equity Fin Academy?",
+    text: "Gopi Chandran teaches. He is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. Private one-to-one mentoring and group classes are both with him, in person in Dubai or online on Gulf Standard Time. A demo class is free. Training starts from AED 1,500.",
   },
 ];
 export default function BestForexAcademyDubaiPage() {
@@ -538,6 +546,79 @@ export default function BestForexAcademyDubaiPage() {
             {" "}
             <div className="section-head reveal">
               {" "}
+              <span className="eyebrow">JUDGE THE FIT</span>{" "}
+              <h2>How to judge the best forex academy in Dubai</h2>{" "}
+            </div>{" "}
+            <div className="prose-block">
+              <p>
+                The eight checks above are the full list. This section is the shorter one to use on a weeknight, when you are comparing two academies and you will not reread a brochure. Write six lines. If a line stays blank, you do not yet know whether that academy is the right fit. Equity Fin Academy&apos;s published answer is in the last column so you can test the method on this school as well as on any other.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <caption>Six lines for judging a forex academy in Dubai</caption>
+                  <thead>
+                    <tr>
+                      <th>What you are judging</th>
+                      <th>A useful answer</th>
+                      <th>What Equity Fin Academy publishes</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Mentor access</td>
+                      <td>A named person, and confirmation that you sit with that person in a private hour and in a group.</td>
+                      <td>
+                        <Link href="/gopi-chandran">Gopi Chandran</Link> teaches both. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Private 1:1 versus a group</td>
+                      <td>Two real bookings. The private hour is your chart. The group follows a shared topic order. Neither is a chat thread renamed as mentoring.</td>
+                      <td>
+                        Both are taught in Dubai, UAE, or online. The comparison of the rooms is on <Link href="/private-group-forex-training-dubai">private and group training</Link>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Live market sessions</td>
+                      <td>The mentor marks a level on the platform you will open afterwards. A recording library is a different product.</td>
+                      <td>Live sessions run on MetaTrader 5. You open any broker account yourself. The course fee and a broker balance are separate.</td>
+                    </tr>
+                    <tr>
+                      <td>Curriculum depth</td>
+                      <td>A beginner sequence and a later sequence, readable before you pay, with advanced labels kept until the base exists.</td>
+                      <td>
+                        Basic to Intermediate, then Advanced Institutional Strategies. The lists are on <Link href="/courses">courses</Link>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Flexible scheduling for professionals</td>
+                      <td>A weekday evening, a weekend review, or an online seat on Gulf Standard Time. The school does not assume you can leave the desk at 11:00.</td>
+                      <td>
+                        The academy is open 24/7. Say the hour you can keep. Weekend hours are teaching and review while the forex market is shut.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>A free demo before you pay</td>
+                      <td>One hour you can attend before a course fee, private or in a small group, with a starting price you can see.</td>
+                      <td>
+                        The <Link href="/free-demo">demo class is free</Link>. Training starts from AED 1,500. The quote for the format you name comes back in AED.
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Readers in Abu Dhabi who are judging a course rather than a Dubai classroom should use <Link href="/blog-best-forex-trading-course-abu-dhabi">how to judge the best forex trading course in Abu Dhabi</Link> and the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. Questions to ask an institute before you enrol, and what a private hour should include, are in <Link href="/blog-best-forex-institute-dubai">what to ask a forex institute in Dubai</Link>. The mentor page, once the question is the person, is <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
+              </p>
+              <p>
+                Fill the six lines before you book. If you are still choosing between two mentors on the phone, the short sheet is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>. The agenda of the sitting, after you choose, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When a balance cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section className="tight soft">
+          <div className="container">
+            <div className="section-head reveal">
               <span className="eyebrow">COMMON QUESTIONS</span>{" "}
               <h2>Questions people ask before they book</h2>{" "}
             </div>{" "}

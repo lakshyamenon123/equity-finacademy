@@ -140,7 +140,7 @@ export default function PrivateGroupForexTrainingPage() {
               <Link href="/blog-group-forex-classes-friends-dubai">group forex classes for friends and colleagues</Link> before you send one enquiry for the group. If the private hour is already the choice, read{" "}
               <Link href="/blog-one-to-one-forex-classes-dubai">how to prepare for a one-to-one class</Link>.{" "}
               <Link href="/blog-choose-forex-academy-uae">How to choose an academy in the UAE</Link>{" "}
-              is the checklist if you are still comparing schools.
+              is the checklist if you are still comparing schools. Four notes sit next to this choice. <Link href="/blog-compare-one-to-one-forex-mentors-dubai">How to compare one-to-one mentors on a first call</Link> is the sheet you fill twice before a demo. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account. Questions for the institute, before either room, are in <Link href="/blog-best-forex-institute-dubai">what to ask a forex institute in Dubai</Link>.
             </p>
 
             <h2>How to enquire</h2>

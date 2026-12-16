@@ -6,7 +6,7 @@ import Image from "next/image";
 import { pageMetadata } from "../lib/seo";
 import FaqList from "../components/FaqList";
 import { mentorFaq } from "../lib/mentorFaq";
-import { breadcrumbSchema, faqPageSchema, personSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema } from "../lib/schema";
 
 export const metadata = pageMetadata({
   title: "About Us — Gopi Chandran, Founder | Equity Fin Academy Dubai",
@@ -26,6 +26,7 @@ export default function AboutPage() {
           { name: "About Us", path: "/about" },
         ])}
       />
+      <JsonLd data={organizationSchema()} />
       <JsonLd data={personSchema()} />
       <JsonLd data={faqPageSchema(mentorFaq)} />
       <Header active="about" />
