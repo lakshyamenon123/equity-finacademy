@@ -107,6 +107,8 @@ export default function Footer() {
             <div className="footer-col">
               <h3>Learn</h3>
               <Link href="/blog">Blog</Link>
+              <Link href="/blog-best-forex-trading-course-abu-dhabi">Best Forex Trading Course in Abu Dhabi</Link>
+              <Link href="/blog-best-forex-institute-dubai">Questions for a Forex Institute in Dubai</Link>
               <Link href="/blog-private-forex-hour-room-difc-marina-palm">The Room for a Private Forex Hour</Link>
               <Link href="/blog-risk-budget-forex-wealth-growth-dubai">A Risk Budget Before Forex</Link>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai">Compare Mentors on a First Call</Link>

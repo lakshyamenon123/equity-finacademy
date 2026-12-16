@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import DemoEnquiry from "../components/DemoEnquiry";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, mentorProfileSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, mentorProfileSchema, organizationSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
 import { EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH } from "../lib/videos";
 
@@ -57,6 +57,7 @@ export const metadata = pageMetadata({
 export default function GopiChandranPage() {
   return (
     <>
+      <JsonLd data={organizationSchema()} />
       <JsonLd data={mentorProfileSchema()} />
       <JsonLd
         data={breadcrumbSchema([

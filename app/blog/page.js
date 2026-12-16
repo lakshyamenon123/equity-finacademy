@@ -60,6 +60,32 @@ const posts = [
     time: "8 min read",
   },
   {
+    href: "/blog-best-forex-trading-course-abu-dhabi",
+    icon: (
+      <>
+        <path d="M4 18V6l8-3 8 3v12l-8 3-8-3z" />
+        <path d="M12 3v18" />
+      </>
+    ),
+    cat: "Abu Dhabi",
+    title: "How to Judge the Best Forex Trading Course in Abu Dhabi",
+    desc: "Private 1:1, online, or a group for executives and investors in the capital. The classroom is in Dubai, UAE.",
+    time: "9 min read",
+  },
+  {
+    href: "/blog-best-forex-institute-dubai",
+    icon: (
+      <>
+        <circle cx="12" cy="8" r="3" />
+        <path d="M6 19c1.2-3 3.2-4.5 6-4.5s4.8 1.5 6 4.5" />
+      </>
+    ),
+    cat: "The Institute",
+    title: "Questions to Ask Before You Call a Forex Institute the Best in Dubai",
+    desc: "What to ask before you enrol, and what private mentorship should include. A free demo comes before the fee.",
+    time: "9 min read",
+  },
+  {
     href: "/blog-evaluate-private-forex-mentor-dubai",
     icon: (
       <>
@@ -1419,7 +1445,7 @@ export default function BlogIndexPage() {
               Forex class notes for Dubai and the UAE.
             </h1>
             <p style={{ maxWidth: "66ch", marginTop: 18 }}>
-              This page is the catalogue. Each article below is one question, written so you can read it before a live class in Dubai, UAE, or online across the UAE. Before the notes, <Link href="/best-forex-academy-dubai">how to choose the best forex trading academy in Dubai</Link> is the checklist for the school. The two tracks are on <Link href="/courses">forex courses</Link>. The school pages are the{" "}
+              This page is the catalogue. Each article below is one question, written so you can read it before a live class in Dubai, UAE, or online across the UAE. Before the notes, <Link href="/best-forex-academy-dubai">how to choose the best forex trading academy in Dubai</Link> is the checklist for the school. <Link href="/blog-best-forex-trading-course-abu-dhabi">How to judge the best forex trading course in Abu Dhabi</Link> is the note for executives and investors in the capital. <Link href="/blog-best-forex-institute-dubai">Questions to ask a forex institute in Dubai</Link> is what to ask before you enrol. The two tracks are on <Link href="/courses">forex courses</Link>. The school pages are the{" "}
               <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> and the{" "}
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link>. When the reading is done, the message goes to <Link href="/contact">contact</Link>.
             </p>

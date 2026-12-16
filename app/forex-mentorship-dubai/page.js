@@ -15,9 +15,9 @@ const path = "/forex-mentorship-dubai";
 const whatsapp = whatsappHref("Hi, I'm interested in forex mentorship in Dubai");
 
 export const metadata = pageMetadata({
-  title: "Forex Mentorship in Dubai, UAE | Equity Fin Academy",
+  title: "Best Forex Mentor in Dubai: How to Judge | Gopi Chandran",
   description:
-    "Forex mentorship in Dubai with Gopi Chandran. Private one-to-one lessons and group classes, in the room or online across the UAE. Fee quoted in AED.",
+    "How to judge the best forex mentor in Dubai. Gopi Chandran teaches private 1:1 and group classes at Equity Fin Academy, in Dubai or online. Free demo. From AED 1,500.",
   keywords:
     "forex mentorship dubai, trading coach dubai, forex coach Dubai, forex mentor UAE, live mentorship Dubai, private forex coach Dubai, Equity Fin Academy mentor",
   path,
@@ -43,6 +43,10 @@ const pageFaq = [
   {
     q: "How do I ask for mentorship?",
     text: "WhatsApp +971 55 904 7030 or use the chat. Say whether you want a private hour, a group seat, or the advanced track with WhatsApp after the course. Say whether you will be in Dubai or online. The fee is quoted when you enquire. The academy is open 24/7.",
+  },
+  {
+    q: "How do I judge the best forex mentor in Dubai?",
+    text: "Judge whether you will sit with a named person, whether private one-to-one and a group are both real bookings, whether the hour is a live chart on MetaTrader 5, whether the time can move for a working week, and whether a free demo exists before a fee. At Equity Fin Academy that person is Gopi Chandran, founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 1,500. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
   },
 ];
 
@@ -173,6 +177,31 @@ export default function ForexMentorshipDubaiPage() {
             <p>
               Fees are quoted when you enquire. What changes the number, track by track and format by format, is written on{" "}
               <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link> and summarised on <Link href="/pricing">pricing</Link>. Read those before you send a message that only says &quot;price&quot;. You will still need to ask, because no figure is printed, but you will know which figure you are asking for.
+            </p>
+
+            <h2>How to judge the best forex mentor in Dubai</h2>
+            <p>
+              A search for the best forex mentor in Dubai is a comparison of access, not a trophy. Write five lines before you pay anyone, including this academy. If a line stays blank, you are still reading a brand.
+            </p>
+            <ol className="guide-list">
+              <li>
+                <strong>You sit with the person who is named.</strong> At Equity Fin Academy that person is <Link href="/gopi-chandran">Gopi Chandran</Link>. He founded the academy and leads the lessons. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. He hosts the Equity Global YouTube channel.
+              </li>
+              <li>
+                <strong>Private one-to-one and a group are both real bookings.</strong> The private hour is your chart. The group follows Basic to Intermediate or Advanced Institutional Strategies. The rooms are compared on <Link href="/private-group-forex-training-dubai">private and group forex training</Link>.
+              </li>
+              <li>
+                <strong>The hour is a live chart.</strong> Practical work is on MetaTrader 5. A recording can introduce a word. It does not correct the level you marked. The agenda of one sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+              </li>
+              <li>
+                <strong>The time can live in a professional week.</strong> Weekday evening, weekend review, or online on Gulf Standard Time, from Downtown, the Marina, Palm Jumeirah, Business Bay, DIFC, or another emirate. The public location for an in-person hour is Dubai, UAE.
+              </li>
+              <li>
+                <strong>A free demo comes before a longer fee.</strong> Training starts from AED 1,500. The <Link href="/free-demo">demo class is free</Link>. The quote for the format you name is in AED when you ask.
+              </li>
+            </ol>
+            <p>
+              The school version of the same judgement is <Link href="/best-forex-academy-dubai">how to judge the best forex academy in Dubai</Link>. Questions to ask an institute before you enrol, and what private mentorship should include, are in <Link href="/blog-best-forex-institute-dubai">what to ask a forex institute in Dubai</Link>. Abu Dhabi executives comparing a course, online or private, should read <Link href="/blog-best-forex-trading-course-abu-dhabi">how to judge the best forex trading course in Abu Dhabi</Link> and the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. The sheet for two mentors still on the phone is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare mentors on a first call</Link>. When a balance cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
             </p>
 
             <h2>How to start the conversation</h2>
