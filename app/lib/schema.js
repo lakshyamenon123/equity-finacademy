@@ -4,6 +4,10 @@ import { SITE, absoluteUrl } from "./site";
 
 export const PERSON_ID = `${SITE.url}/gopi-chandran#person`;
 const ORG_ID = `${SITE.url}/#organization`;
+const CRUNCHBASE_URL = "https://www.crunchbase.com/organization/equity-fin-academy";
+
+// Organization profiles only. Person.sameAs stays the mentor's own channels.
+const organizationSameAs = [...SITE.sameAs, CRUNCHBASE_URL];
 
 const KNOWS_ABOUT = [
   "forex trading",
@@ -204,7 +208,7 @@ export function organizationSchema() {
         closes: SITE.closes,
       },
     ],
-    sameAs: SITE.sameAs,
+    sameAs: organizationSameAs,
     availableLanguage: ["en-AE"],
     // Same @id as the Person node on /gopi-chandran.
     founder: {
@@ -346,7 +350,7 @@ function courseEntry({ id, name, description, url, topics, instanceName }) {
       name: SITE.name,
       url: absoluteUrl("/"),
       telephone: SITE.telephoneTel,
-      sameAs: SITE.sameAs,
+      sameAs: organizationSameAs,
       areaServed,
     },
     teaches: topics,
