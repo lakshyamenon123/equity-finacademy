@@ -118,6 +118,11 @@ export default function GoldXauusdCourseDubaiPost() {
                 In person, you sit with the instructor in Dubai, UAE. Online, the same lesson is taught on Gulf Standard Time from Abu Dhabi, Sharjah, or any other emirate. The gold chart does not change. The <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link> is about the drive versus the screen. The <Link href="/online-forex-course-uae">online forex course</Link> is the remote seat. The school pages are <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> and <Link href="/forex-training-academy-uae">forex training academy UAE</Link>.
               </p>
               <p>
+                If you are still choosing the person who will sit with that chart, the questions are in{" "}
+                <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>.
+                The syllabus on this page stays the same either way.
+              </p>
+              <p>
                 Fees are not printed, because a number left on a page goes stale. <Link href="/forex-course-fees-dubai">Forex course fees in Dubai</Link> explains that. Ask on the <Link href="/contact">contact page</Link> or WhatsApp{" "}
                 <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">
                   +971 55 904 7030

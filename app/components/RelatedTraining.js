@@ -1,6 +1,9 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/blog-choose-forex-mentor-gold-xauusd-dubai", label: "Choose a forex mentor for gold (XAUUSD)" },
+  { href: "/blog-q1-2027-forex-learning-roadmap-dubai-executives", label: "Q1 2027 forex roadmap for Dubai executives" },
+  { href: "/blog-trading-journal-system-dubai", label: "Trading journal system for a busy week" },
   { href: "/blog-best-forex-trading-course-abu-dhabi", label: "Best forex trading course in Abu Dhabi" },
   { href: "/blog-best-forex-institute-dubai", label: "Questions to ask a forex institute in Dubai" },
   { href: "/blog-private-forex-hour-room-difc-marina-palm", label: "The room for a private forex hour" },
@@ -17,7 +20,6 @@ const LINKS = [
   { href: "/blog-one-symbol-private-forex-hour-dubai", label: "One symbol for a private forex hour" },
   { href: "/blog-forex-expats-uae-residency-banking", label: "Forex for expats in the UAE" },
   { href: "/blog-forex-mentorship-vs-self-study-dubai", label: "Mentorship, self-study, and online courses" },
-  { href: "/blog-trading-journal-system-dubai", label: "Trading journal system for a busy week" },
   { href: "/blog-forex-tax-record-keeping-uae", label: "Forex record-keeping habits" },
   { href: "/blog-forex-risk-framework-business-owners-dubai", label: "Risk framework for business owners" },
   { href: "/blog-executive-forex-study-schedule-dubai", label: "Study schedule for an executive week" },

@@ -60,6 +60,32 @@ const posts = [
     time: "8 min read",
   },
   {
+    href: "/blog-choose-forex-mentor-gold-xauusd-dubai",
+    icon: (
+      <>
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 3v2M12 19v2M3 12h2M19 12h2" />
+      </>
+    ),
+    cat: "Gold",
+    title: "How to Choose a Forex Mentor in Dubai for Gold (XAUUSD)",
+    desc: "Six questions when the chart is already gold. A private hour can stay on XAUUSD. Training starts from AED 1,500.",
+    time: "12 min read",
+  },
+  {
+    href: "/blog-q1-2027-forex-learning-roadmap-dubai-executives",
+    icon: (
+      <>
+        <rect x="4" y="5" width="16" height="15" rx="2" />
+        <path d="M8 3v4M16 3v4M4 10h16" />
+      </>
+    ),
+    cat: "Q1 2027",
+    title: "A Q1 2027 Forex Learning Roadmap for Dubai Executives",
+    desc: "January, February, and March for a week that is already full. One symbol, one cadence, a decision in March.",
+    time: "12 min read",
+  },
+  {
     href: "/blog-best-forex-trading-course-abu-dhabi",
     icon: (
       <>
@@ -1455,6 +1481,9 @@ export default function BlogIndexPage() {
         <section>
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
+            <p>
+              <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">How to choose a forex mentor in Dubai for gold (XAUUSD)</Link> is the test when the chart is already gold. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 forex learning roadmap for Dubai executives</Link> is January to March, not a weekly diary. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is the file those hours write into: one place, five columns, and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account.
+            </p>
             <p>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai">How to compare one-to-one forex mentors on a first call</Link> is the sheet you fill twice before a demo. <Link href="/blog-evaluate-private-forex-mentor-dubai">How to evaluate a private forex mentor in Dubai</Link> is the questions for one person, and what the first session should include. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account. <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">Executive forex coaching for business owners in Business Bay and Downtown Dubai</Link> is the hour when the company already sits in one of those two districts. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
             </p>

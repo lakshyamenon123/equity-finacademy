@@ -413,7 +413,10 @@ export default function HomePage() {
                 <Link href="/blog-stock-trading-classes-near-me-dubai">Stock trading classes near me in Dubai</Link> is the share, the index, or gold. <Link href="/stock-market-course-dubai">The stock market course</Link> is the same work written as a course page.
               </li>
               <li>
-                <Link href="/blog-personal-finance-classes-near-me-dubai">Personal finance classes near me in Dubai</Link> covers the budget, budgeting, and retirement searches. A chart class is a different room.
+                <Link href="/blog-personal-finance-classes-near-me-dubai">Personal finance classes near me in Dubai</Link> covers budgeting classes near me and retirement planning classes near me. A chart class is a different room.
+              </li>
+              <li>
+                <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is one file and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda of a one-to-one sitting. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">When the numbers stay private</Link> is the room if a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> separates money you already live with from a learning account. <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">A forex mentor for gold (XAUUSD)</Link> is the test when that chart is already open. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 roadmap for Dubai executives</Link> is January to March.
               </li>
               <li>
                 <Link href="/blog-forex-classes-near-me-dubai">Forex classes near me in Dubai</Link> is the visit checklist once you know you want forex.

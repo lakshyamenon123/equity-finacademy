@@ -13,7 +13,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-stock-trading-classes-near-me-dubai";
 const headline = "Stock Trading Classes Near Me in Dubai";
 const description =
-  "Stock trading classes near me in Dubai, UAE. A private 1:1 hour or a small group on a share, an index, or gold. Book the free demo before you pay. From AED 1,500.";
+  "Stock trading classes near me in Dubai: a live private 1:1 or small group on a share, an index, or gold, with Gopi Chandran. Free demo. From AED 1,500.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
@@ -31,7 +31,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-16",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-17",
   type: "BlogPosting",
 });
 
