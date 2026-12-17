@@ -45,6 +45,10 @@ const pageFaq = [
     text: "WhatsApp +971 55 904 7030 or use the chat. Say whether you want a private hour, a group seat, or the advanced track with WhatsApp after the course. Say whether you will be in Dubai or online. The fee is quoted when you enquire. The academy is open 24/7.",
   },
   {
+    q: "Who teaches the private one-to-one hour?",
+    text: "Gopi Chandran, founder and lead mentor of Equity Fin Academy in Dubai, UAE. A private hour is one student, one chart, and a live session on MetaTrader 5, in Dubai or online across the UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 1,500. The demo class is free. WhatsApp +971 55 904 7030.",
+  },
+  {
     q: "How do I judge the best forex mentor in Dubai?",
     text: "Judge whether you will sit with a named person, whether private one-to-one and a group are both real bookings, whether the hour is a live chart on MetaTrader 5, whether the time can move for a working week, and whether a free demo exists before a fee. At Equity Fin Academy that person is Gopi Chandran, founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 1,500. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
   },
@@ -177,6 +181,42 @@ export default function ForexMentorshipDubaiPage() {
             <p>
               Fees are quoted when you enquire. What changes the number, track by track and format by format, is written on{" "}
               <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link> and summarised on <Link href="/pricing">pricing</Link>. Read those before you send a message that only says &quot;price&quot;. You will still need to ask, because no figure is printed, but you will know which figure you are asking for.
+            </p>
+
+            <h2>Private one-to-one forex mentor in Dubai</h2>
+            <p>
+              A private one-to-one hour at Equity Fin Academy is a booked sitting with Gopi Chandran. One student, one chart, one question, live on MetaTrader 5, in Dubai, UAE, or online on Gulf Standard Time. It is the format to ask for when you want a mentor in the chair rather than a webinar, a chat thread, or a recording. Executives, business owners, and investors in Downtown Dubai, the Marina, Palm Jumeirah, Business Bay, DIFC, and Abu Dhabi use the same hour. The district changes the drive. It does not change the teacher.
+            </p>
+            <div className="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>What you book</th>
+                    <th>What the hour is</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Private one-to-one</td>
+                    <td>Gopi Chandran, your chart, and the question you sent. The agenda is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.</td>
+                  </tr>
+                  <tr>
+                    <td>Small group</td>
+                    <td>The same mentor, on Basic to Intermediate or Advanced Institutional Strategies. The lists are on <Link href="/courses">courses</Link>.</td>
+                  </tr>
+                  <tr>
+                    <td>Numbers that cannot be said aloud</td>
+                    <td>A private hour. The note is <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.</td>
+                  </tr>
+                  <tr>
+                    <td>Fee</td>
+                    <td>Training starts from AED 1,500. The figure for the format you name is quoted in AED. The <Link href="/free-demo">demo class is free</Link>.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              If the chart is already gold, the questions for that symbol are in <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>. If you want January to March 2027 written as a quarter rather than as one sitting, read <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">a Q1 2027 roadmap for Dubai executives</Link>. The file those hours write into is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. Currency an Abu Dhabi professional may already live with, before any of this is a trading account, is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
             </p>
 
             <h2>How to judge the best forex mentor in Dubai</h2>

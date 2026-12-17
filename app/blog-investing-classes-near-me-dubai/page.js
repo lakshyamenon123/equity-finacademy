@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai and the UAE";
 const description =
-  "Investing classes near me in Dubai, UAE. Book a private 1:1 hour or a small group on forex, a share, or gold. Free demo before you pay. From AED 1,500.";
+  "Investing classes near me in Dubai: a live private 1:1 or small group on forex, a share, or gold, with mentor Gopi Chandran. Free demo. From AED 1,500.";
 
 const investingFaq = [
   {
@@ -47,7 +47,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-17",
   type: "BlogPosting",
 });
 

@@ -41,6 +41,10 @@ const mentorPageFaq = [
     text: "Yes. Gopi Chandran is a forex mentor in Dubai, UAE. He is the founder and lead mentor of Equity Fin Academy. He holds a UAE trading licence, worked in financial institutions, and now trades full time and teaches students. Private one-to-one mentoring and small group classes are taught in Dubai, UAE, and live online across the UAE.",
   },
   {
+    q: "What should I open if I searched Gopi Chandran forex?",
+    text: "Open this page. Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He hosts the Equity Global YouTube channel and Equity Global English. A search for Gopi Chandran forex can also show other people and other channels. Those are not this academy. He teaches private one-to-one mentoring and small group classes, with live sessions on MetaTrader 5. A demo class is free. Training starts from AED 1,500. WhatsApp +971 55 904 7030.",
+  },
+  {
     q: "Where can I watch Gopi Chandran teach forex before a class?",
     text: "Gopi Chandran publishes public lessons on the Equity Global YouTube channel and on Equity Global English, and on Instagram @equity_global. Those recordings are a preview of how topics are taught. A live class at Equity Fin Academy is booked separately. A demo class is free.",
   },
@@ -202,6 +206,38 @@ export default function GopiChandranPage() {
 
         <section>
           <div className="container prose-block">
+            <span className="eyebrow">GOPI CHANDRAN FOREX</span>
+            <h2>If you searched Gopi Chandran forex</h2>
+            <p>
+              This page is the profile. Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead
+              mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time
+              and teaches students. Public lessons are on{" "}
+              <a href={EQUITY_GLOBAL_ENGLISH.url} target="_blank" rel="noopener noreferrer">
+                Equity Global English
+              </a>{" "}
+              and on{" "}
+              <a href={EQUITY_GLOBAL.url} target="_blank" rel="noopener noreferrer">
+                Equity Global
+              </a>
+              . A search for the name also returns other people and other channels. Those results are not this academy
+              and not these two channels.
+            </p>
+            <p>
+              The private hour is described on <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
+              The national school page is{" "}
+              <Link href="/forex-training-academy-uae">the forex training academy in the UAE</Link>. If the chart is
+              gold, the questions for that mentor are in{" "}
+              <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">
+                how to choose a forex mentor in Dubai for gold
+              </Link>
+              . A quarter for a full working week is{" "}
+              <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">
+                a Q1 2027 forex learning roadmap for Dubai executives
+              </Link>
+              . The checklist for the school, written as how to choose, is{" "}
+              <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>.
+            </p>
+
             <span className="eyebrow">WHAT STUDENTS LEARN</span>
             <h2>Elite Forex Course</h2>
             <p>

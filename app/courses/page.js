@@ -163,7 +163,7 @@ export default function CoursesPage() {
             <span className="eyebrow">WHO THE COURSES ARE FOR</span>
             <h2>Forex trading courses in Dubai, for a week that is already full.</h2>
             <p>
-              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 1,500. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit.
+              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 1,500. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit. The agenda of a private sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If a balance cannot be said in the group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Abu Dhabi professionals who already live with more than one currency should read <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The file a short evening can finish is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>.
             </p>
             <div className="table-wrap">
               <table>

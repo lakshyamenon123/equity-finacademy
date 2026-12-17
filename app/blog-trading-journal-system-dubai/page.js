@@ -71,7 +71,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-17",
   type: "BlogPosting",
 });
 
@@ -103,7 +103,7 @@ export default function TradingJournalSystemPost() {
             <div className="blog-article">
               <span className="eyebrow">JOURNAL</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · updated 3 Dec 2026 · 21 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 17 Dec 2026 · 24 min read" />
 
               <p>
                 A busy professional in Dubai does not fail at a journal because the columns were too few. The file was in three places, the row was promised for Sunday, and Sunday already belonged to the company. This page is the system that can survive that week. It is one file, five columns, and a rule for when the line is written. It is not a new strategy.
@@ -112,7 +112,95 @@ export default function TradingJournalSystemPost() {
                 The words inside a single row are already on{" "}
                 <Link href="/blog-forex-trading-plan-uae">how to write a forex trading plan and journal</Link>. The meeting you hold with those rows, once, is{" "}
                 <Link href="/blog-forex-performance-review-dubai">a weekly forex performance review</Link>. Stay here for the container: where it lives, what a short evening is allowed to finish, and what you carry into a private hour with{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time.
+                <Link href="/gopi-chandran">Gopi Chandran</Link> at Equity Fin Academy. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Training starts from AED 1,500. A demo class is free.
+              </p>
+
+              <h2>A worked week you can copy</h2>
+              <p>
+                The table below is a blank, written so a tired evening has a shape. It is not a client, not a result, and not a week anyone at the academy traded. Sunday to Thursday is the ordinary UAE office week. Times are Gulf Standard Time. The symbol stays EURUSD except for one gold row, so you can see that a second symbol is a second line rather than a second file.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>When (GST)</th>
+                      <th>Book</th>
+                      <th>Symbol</th>
+                      <th>Followed</th>
+                      <th>Sentence</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Sun 4 Jan 2027, 20:40</td>
+                      <td>Demo</td>
+                      <td>EURUSD</td>
+                      <td>Yes</td>
+                      <td>Marked the last swing high and left the platform.</td>
+                    </tr>
+                    <tr>
+                      <td>Mon 5 Jan 2027</td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td>Missing. DIFC day. Written Tuesday.</td>
+                    </tr>
+                    <tr>
+                      <td>Tue 6 Jan 2027, 21:10</td>
+                      <td>Demo</td>
+                      <td>EURUSD</td>
+                      <td>No</td>
+                      <td>No plan line before the click, so followed is no.</td>
+                    </tr>
+                    <tr>
+                      <td>Wed 7 Jan 2027, 21:05</td>
+                      <td>Demo</td>
+                      <td>XAUUSD</td>
+                      <td>Yes</td>
+                      <td>Gold only. One sentence. The euro waited.</td>
+                    </tr>
+                    <tr>
+                      <td>Thu 8 Jan 2027, 21:20</td>
+                      <td>Live</td>
+                      <td>EURUSD</td>
+                      <td>No</td>
+                      <td>I widened the stop after the click.</td>
+                    </tr>
+                    <tr>
+                      <td>Fri 9 Jan 2027</td>
+                      <td></td>
+                      <td></td>
+                      <td></td>
+                      <td>No session. No row required.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                Read that week once before you design a better template. Monday is missing, and the word is written on Tuesday, not rebuilt as a calm story on Sunday. Wednesday is gold, in its own row, because a second symbol does not share the euro line. Thursday is the first live row, and it is allowed to say the stop moved. Friday is empty because nobody sat down. A folder of screenshots would not show any of that.
+              </p>
+              <p>
+                If your chart is already gold and you are still choosing who should read the Wednesday line, use{" "}
+                <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>.
+                If the quarter in front of you is January to March 2027, the calendar around the file is{" "}
+                <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">a Q1 2027 roadmap for Dubai executives</Link>.
+                The agenda of the hour that might read three of these lines is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+              </p>
+
+              <h2>Match the live rows to the platform history</h2>
+              <p>
+                Once a week, before any longer review, open the account history on MetaTrader 5 and the live section of this file. You are looking for tickets with no row, and rows with no ticket. Three passes are enough.
+              </p>
+              <ol>
+                <li>Count the live tickets in the history for that week, in Gulf Standard Time. Write the number in the margin. Do not total the money.</li>
+                <li>Count the live rows in the file for the same dates. A missing line is not a row. A session with no ticket is a row, and it will not appear in the history. That difference is expected.</li>
+                <li>If a live ticket has no row, add the word missing and the date of the ticket. Do not invent the sentence you wish you had written. If a live row has no ticket, check that you did not file a demo fill in the live section.</li>
+              </ol>
+              <p>
+                Stop there. The twenty-five minute meeting with those rows stays on{" "}
+                <Link href="/blog-forex-performance-review-dubai">the weekly performance review</Link>. Broker statements stay in the other folder, on{" "}
+                <Link href="/blog-forex-tax-record-keeping-uae">forex record-keeping habits for UAE traders</Link>. That page is not tax advice. The history check on this page is only the gap between the ticket and the line.
               </p>
 
               <h2>One file, and a place you can open tired</h2>
