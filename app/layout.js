@@ -1,6 +1,7 @@
 import { Spectral, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import EnquiryWidget from "./components/EnquiryWidget";
+import WhatsAppClickTracker from "./components/WhatsAppClickTracker";
 import ExitOffer from "./components/ExitOffer";
 import JsonLd from "./components/JsonLd";
 import MobileCta from "./components/MobileCta";
@@ -77,6 +78,7 @@ export default function RootLayout({ children }) {
         <MobileCta />
         <ExitOffer />
         <PageEffects />
+        <WhatsAppClickTracker />
         <Analytics />
       </body>
     </html>

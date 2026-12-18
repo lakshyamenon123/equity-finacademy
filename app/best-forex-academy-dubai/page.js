@@ -9,6 +9,8 @@ import {
   breadcrumbSchema,
   courseSchemas,
   faqPageSchema,
+  organizationSchema,
+  personSchema,
   webPageSchema,
 } from "../lib/schema";
 import { SITE } from "../lib/site";
@@ -25,6 +27,14 @@ export const metadata = pageMetadata({
   path,
 });
 const guideFaq = [
+  {
+    q: "Who teaches at Equity Fin Academy if I am comparing forex academies in Dubai?",
+    text: "Gopi Chandran teaches. He is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He is a UAE-licensed, full-time trader with experience in financial institutions, and he hosts the YouTube channel Equity Global. Private one-to-one and small-group classes run on MetaTrader 5, in person in Dubai and online across the UAE. A demo class is free. Training starts from AED 1,500. WhatsApp is +971 55 904 7030.",
+  },
+  {
+    q: "What is Equity Fin Academy?",
+    text: "Equity Fin Academy is a forex training academy in Dubai, UAE, founded by Gopi Chandran. It offers private 1:1 mentorship and small group classes for executives, business owners, and investors who manage their own capital. More than 2,000 students have trained here. The academy is rated 5.0 on Google from 30+ reviews. The classroom is in Dubai, UAE, and the same hour is available online across the UAE, including Abu Dhabi. A demo class is free. Training starts from AED 1,500.",
+  },
   {
     q: "What should I compare before I treat a forex academy in Dubai as the best fit?",
     text: "Compare the named mentor, a syllabus you can read, whether private one-to-one mentoring is a real booking, whether live sessions run on MetaTrader 5, and whether you can attend in Dubai, UAE, or online across the UAE. Equity Fin Academy publishes those facts: mentor Gopi Chandran holds a UAE trading licence, training starts from AED 1,500, and the demo class is free.",
@@ -76,6 +86,8 @@ export default function BestForexAcademyDubaiPage() {
         ])}
       />{" "}
       <JsonLd data={faqPageSchema(guideFaq)} />{" "}
+      <JsonLd data={organizationSchema()} />{" "}
+      <JsonLd data={personSchema()} />{" "}
       <JsonLd data={courseSchemas()} /> <Header active="best-academy" />{" "}
       <main>
         {" "}
@@ -398,7 +410,11 @@ export default function BestForexAcademyDubaiPage() {
               When a balance cannot be said in a group, the room is{" "}
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
               Currency an Abu Dhabi professional may already live with is{" "}
-              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              Executives comparing a private mentor can read{" "}
+              <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
+              Self-directed investors comparing the school can read{" "}
+              <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.{" "}
             </p>{" "}
             <h3>A syllabus you can read</h3>{" "}
             <p>

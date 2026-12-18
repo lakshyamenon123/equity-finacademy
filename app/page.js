@@ -181,6 +181,10 @@ export default function HomePage() {
               <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
               Currency you may already live with, before any of that, is{" "}
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              If you are choosing the mentor for a full working week, read{" "}
+              <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai for executives</Link>.
+              If you are comparing the school as a self-directed investor, read{" "}
+              <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
               A day that crosses DIFC, Downtown Dubai, Business Bay, the Marina, and Palm Jumeirah still needs a closed door:{" "}
               <Link href="/blog-private-forex-hour-room-difc-marina-palm">how to set the room for a private forex hour</Link>.
               If the words you used were wealth growth, write{" "}

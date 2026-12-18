@@ -16,7 +16,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-currency-exposure-abu-dhabi-professionals";
 const headline = "Currency Exposure Before a Forex Course: A Note for Abu Dhabi Professionals";
 const description =
-  "What currency exposure an Abu Dhabi professional may already have, and how that differs from opening a forex account or booking a currency trading course.";
+  "Currency exposure for Abu Dhabi professionals, before a forex course at Equity Fin Academy in Dubai. Separate money you already hold from a learning account. Free demo. From AED 1,500.";
 
 const exposureFaq = [
   {
@@ -47,7 +47,7 @@ const whatsapp = whatsappHref(
 );
 
 export const metadata = pageMetadata({
-  title: "Currency Exposure for Abu Dhabi Professionals | Forex Course",
+  title: "Currency Exposure for Abu Dhabi Professionals | Equity Fin Academy",
   description,
   keywords:
     "currency trading course Abu Dhabi, forex course Abu Dhabi, currency exposure UAE, forex for professionals Abu Dhabi, forex trading course Dubai",
@@ -60,7 +60,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-18",
   type: "BlogPosting",
 });
 
@@ -178,7 +178,7 @@ export default function CurrencyExposureAbuDhabiPost() {
 
               <h2>Book a free demo class or a one-to-one meeting</h2>
               <p>
-                Ask for a free demo class, or a one-to-one meeting with Gopi, when the exposure list is written and you still want to study the chart. Say Abu Dhabi or a visit to Dubai, private or group, and the hours you can keep. Ask for the fee in AED. The academy is open 24/7. The rules of a booking are on the <Link href="/terms">terms page</Link>. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The agenda of a sitting, once you have decided to study, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When the numbers on that list cannot be said in a group, the room is <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+                Ask for a free demo class, or a one-to-one meeting with Gopi, when the exposure list is written and you still want to study the chart. Say Abu Dhabi or a visit to Dubai, private or group, and the hours you can keep. Ask for the fee in AED. The academy is open 24/7. The rules of a booking are on the <Link href="/terms">terms page</Link>. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The agenda of a sitting, once you have decided to study, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When the numbers on that list cannot be said in a group, the room is <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Executives choosing the teacher can read <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>. Investors comparing the school can read <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
               </p>
               <p>
                 Use the <Link href="/contact">contact page</Link>, the chat on this site, or{" "}

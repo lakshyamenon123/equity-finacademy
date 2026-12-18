@@ -12,13 +12,15 @@ import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 
 const path = "/stock-market-course-dubai";
-const whatsapp = whatsappHref("Hi, I'm interested in the stock market course in Dubai");
+const whatsapp = whatsappHref(
+  "Hi, I read your Dubai stock market course page on equityfinacademy.com and would like to book a free demo class."
+);
 
 const pageDescription =
-  "Stock trading classes and a stock market course in Dubai, UAE, for shares, indices, and gold. Private or group, in the city or online. Free demo. From AED 1,500.";
+  "Stock market course in Dubai for shares, indices, and gold. Private 1:1 or a group, in Dubai or online. Book a free demo class. Training from AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai, UAE | Classes",
+  title: "Stock Market Course in Dubai | Free Demo, 1:1 or Group",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -90,12 +92,12 @@ export default function StockMarketCourseDubaiPage() {
               <span className="topic-chip">Open 24/7</span>
             </div>
             <div className="cta-row" style={{ marginTop: 22 }}>
-              <Link href="/free-demo" className="btn btn-primary">
+              <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                Book your free demo on WhatsApp
+              </a>
+              <Link href="/free-demo" className="btn btn-outline">
                 Free demo class
               </Link>
-              <a href={whatsapp} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                WhatsApp +971 55 904 7030
-              </a>
               <a href="tel:+971559047030" className="btn btn-outline">
                 Call
               </a>
