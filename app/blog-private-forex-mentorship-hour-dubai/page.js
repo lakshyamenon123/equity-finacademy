@@ -16,7 +16,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-private-forex-mentorship-hour-dubai";
 const headline = "What a Private One-to-One Forex Mentorship Hour in Dubai Contains";
 const description =
-  "What one private forex mentorship hour in Dubai contains: the question you send, the chart on the screen, and the note you leave with.";
+  "What one private forex mentorship hour in Dubai contains with Gopi Chandran at Equity Fin Academy: your question, one MetaTrader 5 chart, and the note you leave with. Free demo. From AED 1,500.";
 
 const hourFaq = [
   {
@@ -47,7 +47,7 @@ const whatsapp = whatsappHref(
 );
 
 export const metadata = pageMetadata({
-  title: "Private Forex Mentorship Hour in Dubai | Equity Fin Academy",
+  title: "Private Forex Mentorship Hour in Dubai | Free Demo, from AED 1,500",
   description,
   keywords:
     "private forex mentorship Dubai, one to one forex mentorship Dubai, VIP forex mentorship Dubai, executive forex coaching Dubai, forex trading course Dubai",
@@ -60,7 +60,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-18",
   type: "BlogPosting",
 });
 
@@ -221,6 +221,9 @@ export default function PrivateMentorshipHourPost() {
                 Questions to ask one mentor before you book several sittings are in{" "}
                 <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
                 The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
+                How an executive tests the mentor before that hour is <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
+                How an investor compares this sitting with a group is <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
+                Currency an Abu Dhabi professional may already live with is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>.
                 An owner whose company sits in Business Bay or Downtown Dubai can read{" "}
                 <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">executive forex coaching for those two districts</Link>.
               </p>

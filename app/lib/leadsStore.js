@@ -149,6 +149,14 @@ async function postgresSql() {
         )
       `;
       await sql`ALTER TABLE leads ADD COLUMN IF NOT EXISTS preferred_time text`;
+      await sql`
+        CREATE TABLE IF NOT EXISTS whatsapp_clicks (
+          id text PRIMARY KEY,
+          path text NOT NULL,
+          label text,
+          created_at timestamptz NOT NULL
+        )
+      `;
     })().catch((error) => {
       postgresReady = null;
       throw error;
@@ -298,6 +306,114 @@ export async function listLeads(sinceMs) {
     );
   }
   return null;
+}
+
+const CLICK_KEY = "efa:whatsapp-clicks";
+
+function cleanClickPath(value) {
+  const path = clip(value, 200).split("#")[0].split("?")[0];
+  if (!path.startsWith("/") || path.startsWith("//")) return "/";
+  return path;
+}
+
+function cleanClickLabel(value) {
+  return clip(value, 120);
+}
+
+export function clickStorageKind() {
+  const kind = storageKind();
+  return kind === "redis" || kind === "postgres" ? kind : "";
+}
+
+export function prepareWhatsAppClick(input) {
+  const label = cleanClickLabel(input?.label);
+  return {
+    id: crypto.randomUUID(),
+    path: cleanClickPath(input?.path),
+    ...(label ? { label } : {}),
+    createdAt: dubaiTimestamp(),
+  };
+}
+
+function publicClick(click) {
+  return {
+    path: click.path || "/",
+    label: click.label || "",
+    createdAt: click.createdAt,
+  };
+}
+
+export async function saveWhatsAppClick(input) {
+  const click = prepareWhatsAppClick(input);
+  const kind = clickStorageKind();
+  if (!kind) return { ok: true, stored: false, status: 200 };
+  try {
+    if (kind === "redis") {
+      await redisCommand(["ZADD", CLICK_KEY, String(Date.parse(click.createdAt)), JSON.stringify(click)]);
+      return { ok: true, stored: true, status: 201 };
+    }
+    const sql = await postgresSql();
+    await sql`
+      INSERT INTO whatsapp_clicks (id, path, label, created_at)
+      VALUES (${click.id}, ${click.path}, ${click.label || ""}, ${click.createdAt})
+    `;
+    return { ok: true, stored: true, status: 201 };
+  } catch {
+    return { ok: true, stored: false, status: 200 };
+  }
+}
+
+export function clicksSinceMillis(value) {
+  if (!value) return Date.now() - 24 * 60 * 60 * 1000;
+  const ms = Date.parse(value);
+  if (!Number.isFinite(ms)) return null;
+  return ms;
+}
+
+export async function listWhatsAppClicks(sinceMs) {
+  const kind = clickStorageKind();
+  if (!kind) return [];
+  if (kind === "redis") {
+    const rows = await redisCommand(["ZRANGEBYSCORE", CLICK_KEY, String(sinceMs), "+inf"]);
+    if (!Array.isArray(rows)) return [];
+    return rows
+      .map((raw) => {
+        try {
+          return JSON.parse(raw);
+        } catch {
+          return null;
+        }
+      })
+      .filter((click) => click && Date.parse(click.createdAt) >= sinceMs)
+      .sort((a, b) => Date.parse(a.createdAt) - Date.parse(b.createdAt))
+      .slice(0, 1000)
+      .map(publicClick);
+  }
+  const sql = await postgresSql();
+  const since = new Date(sinceMs).toISOString();
+  const result = await sql`
+    SELECT path, label, created_at
+    FROM whatsapp_clicks
+    WHERE created_at >= ${since}
+    ORDER BY created_at ASC
+    LIMIT 1000
+  `;
+  return result.map((row) =>
+    publicClick({
+      path: row.path,
+      label: row.label || "",
+      createdAt: dubaiTimestamp(new Date(row.created_at)),
+    })
+  );
+}
+
+export function summarizeWhatsAppClicks(clicks) {
+  const byPath = {};
+  for (const click of clicks) {
+    const path = click.path || "/";
+    byPath[path] = (byPath[path] || 0) + 1;
+  }
+  return { ok: true, count: clicks.length, clicks, byPath };
 }
 
 function publicLead(lead) {

@@ -9,14 +9,15 @@ import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-forex-course-dubai-beginners";
 const headline = "Forex Course in Dubai for Beginners: What to Expect";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Dubai for Beginners | Equity Fin Academy",
+  title: "Forex Course in Dubai for Beginners | Free Demo, from AED 1,500",
   description:
-    "What a beginner forex course in Dubai includes: the Basic to Intermediate group class, the topics in order, and what is not promised.",
+    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 1,500.",
   keywords:
     "forex course Dubai for beginners, forex classes for beginners Dubai, what to expect forex course, group forex training classes Dubai, forex classes near me Dubai",
   path,
@@ -26,9 +27,10 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "What a beginner forex course in Dubai includes: the Basic to Intermediate group class, the topics in order, and what is not promised.",
+    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 1,500.",
   path,
   datePublished: "2026-10-23",
+  dateModified: "2026-12-18",
   type: "BlogPosting",
 });
 
@@ -59,7 +61,8 @@ export default function BeginnersCoursePost() {
             <div className="blog-article">
               <span className="eyebrow">BEGINNERS</span>
               <h1>Forex Course in Dubai for Beginners: What to Expect</h1>
-              <AuthorByline detail="23 Oct 2026 · 8 min read" />
+              <AuthorByline detail="23 Oct 2026 · updated 18 Dec 2026 · 8 min read" />
+              <BookDemoWhatsApp message="Hi, I read your Dubai beginner forex course guide on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A beginner forex course should feel slower than the ads. The class follows a specific list of topics. This is that list for Equity Fin Academy in Dubai, UAE — what happens before you enrol, what the Basic to Intermediate class covers, and what we will

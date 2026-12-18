@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-private-or-group-when-the-numbers-are-private-dubai";
 const headline = "Private 1:1 or a Group: When the Numbers Should Stay Out of the Room";
 const description =
-  "Choose a private forex hour in Dubai when account size or employer information cannot be said in a group. The shared class still has a job.";
+  "Private 1:1 or a group forex class in Dubai with Gopi Chandran at Equity Fin Academy: when a figure stays private, and when a shared chart can stay in the group. Free demo. From AED 1,500.";
 
 const roomFaq = [
   {
@@ -38,7 +38,7 @@ const roomFaq = [
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Private 1:1 or a Group in Dubai | When Numbers Stay Private",
+  title: "Private 1:1 or a Group Forex Class in Dubai | Free Demo",
   description,
   keywords:
     "private 1:1 forex training Dubai, group forex classes Dubai, executive forex mentorship Dubai, confidential forex coaching UAE, VIP forex class Dubai",
@@ -51,7 +51,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-18",
   type: "BlogPosting",
 });
 
@@ -177,6 +177,9 @@ export default function PrivateOrGroupPrivacyPost() {
                 <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>.
                 The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>.
                 The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
+                The longer comparison for investors is <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
+                How an executive tests the mentor is <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
+                Currency you may already hold, before either room, is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
               </p>
 
               <h2>The risk does not change with the room</h2>

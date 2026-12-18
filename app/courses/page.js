@@ -135,6 +135,16 @@ export default function CoursesPage() {
               <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. What the fee includes is on{" "}
               <Link href="/pricing">pricing</Link>. The city page is{" "}
               <Link href="/forex-academy-in-dubai">forex courses in Dubai</Link>.
+              Executives choosing a teacher can read{" "}
+              <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
+              Investors comparing private and group study can read{" "}
+              <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
+              The agenda of one private sitting is{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+              When a balance cannot be said in a group, read{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+              Currency an Abu Dhabi professional may already live with is{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
               <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live online course</Link> are three different jobs. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a visa question and a bank question off the chart. Two notes help before you choose the hour. <Link href="/blog-forex-chart-timeframes-dubai">Which chart timeframe to open</Link> is the button to have ready. <Link href="/blog-mt5-order-ticket-dubai">The MT5 order ticket</Link> names the fields a live hour will point at. After a few demo fills, <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link> is how a busy week looks at those rows. Choose the first hour before you ask for a price. A shared evening after a UAE workday is{" "}

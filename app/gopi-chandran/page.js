@@ -18,7 +18,11 @@ const description =
 const mentorPageFaq = [
   {
     q: "Who is Gopi Chandran?",
-    text: "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.",
+    text: "Gopi Chandran is the Dubai-based, UAE-licensed forex mentor and the founder of Equity Fin Academy in Dubai, UAE. He is a full-time trader with experience in financial institutions. He hosts the YouTube channel Equity Global. More than 2,000 students have trained at the academy, which is rated 5.0 on Google from 30+ reviews. He teaches private one-to-one and small-group forex mentorship on MetaTrader 5. A demo class is free. Training starts from AED 1,500.",
+  },
+  {
+    q: "Is Gopi Chandran the same person as other profiles named Gopi Chand?",
+    text: "No. Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He is a UAE-licensed forex mentor and a full-time trader with experience in financial institutions, and he hosts the YouTube channel Equity Global. Search results for Gopi Chandran forex sometimes show other people, including profiles under the similar name Gopi Chand. Those profiles are not this mentor and are not Equity Fin Academy.",
   },
   {
     q: "Who is the best forex mentor in Dubai?",
@@ -90,6 +94,14 @@ export default function GopiChandranPage() {
               He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including
               algorithmic trading.
             </p>
+            <p className="hero-sub" style={{ marginTop: 14, maxWidth: "68ch" }}>
+              This page is that person. Gopi Chandran is the Dubai-based forex mentor, a full-time trader with
+              experience in financial institutions, and the founder of Equity Fin Academy in Dubai, UAE. More than
+              2,000 students have trained at the academy. It is rated 5.0 on Google from 30+ reviews. He hosts the
+              YouTube channel Equity Global. A search for Gopi Chandran forex can also show other people, including
+              profiles under the similar name Gopi Chand. Those results are not this mentor and are not Equity Fin
+              Academy.
+            </p>
           </div>
         </section>
 
@@ -140,6 +152,10 @@ export default function GopiChandranPage() {
                 <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
                 An owner whose company sits in Business Bay or Downtown Dubai can read{" "}
                 <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">executive forex coaching for those two districts</Link>.
+                A longer guide for executives is{" "}
+                <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
+                Investors comparing the academy can read{" "}
+                <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to forex training in the UAE</Link>.
               </p>
               <ul className="credential-list">
                 <li>
@@ -257,6 +273,18 @@ export default function GopiChandranPage() {
               , and{" "}
               <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">
                 Instagram @equity_global
+              </a>
+              . The academy is also listed on{" "}
+              <a href="https://www.crunchbase.com/organization/equity-fin-academy" target="_blank" rel="noopener noreferrer">
+                Crunchbase
+              </a>
+              ,{" "}
+              <a href="https://www.getlisteduae.com/listings/equity-fin-academy" target="_blank" rel="noopener noreferrer">
+                Get Listed UAE
+              </a>
+              , and{" "}
+              <a href="https://uaeclick.com/equity-fin-academy" target="_blank" rel="noopener noreferrer">
+                UAE Click
               </a>
               . To book, WhatsApp{" "}
               <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">

@@ -15,7 +15,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-trading-journal-system-dubai";
 const headline = "A Trading Journal System for Busy Professionals in Dubai";
 const description =
-  "How busy professionals in Dubai keep one trading journal: where the file lives, the columns a short evening can finish, and what a private hour should see.";
+  "A trading journal system for busy professionals in Dubai: one file, five columns, a twelve-minute evening, and a check against MetaTrader 5. Private mentorship from AED 1,500.";
 
 const journalFaq = [
   {
@@ -50,6 +50,10 @@ const journalFaq = [
     q: "Do I need a finished journal before a free demo class?",
     text: "No. If a few rows already exist, copy the symbol and one sentence into the booking so the hour opens the chart you mean. If the file is empty, say so. The free demo shows how a class is taught. It does not grade a journal, and it is not the paid course. Training starts from AED 1,500 when you enrol.",
   },
+  {
+    q: "What is the evening journal framework on this page?",
+    text: "Four parts a busy evening in Dubai can finish. One file with five columns. Demo and live kept in separate sections. A weekly check of live rows against the MetaTrader 5 account history. Three lines copied into a message before a private hour with Gopi Chandran at Equity Fin Academy. The framework is the container around a row. It is not a new method, and it is not a broker statement.",
+  },
 ];
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
@@ -71,7 +75,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-28",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-18",
   type: "BlogPosting",
 });
 
@@ -103,7 +107,7 @@ export default function TradingJournalSystemPost() {
             <div className="blog-article">
               <span className="eyebrow">JOURNAL</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="28 Nov 2026 · updated 17 Dec 2026 · 24 min read" />
+              <AuthorByline detail="28 Nov 2026 · updated 18 Dec 2026 · 28 min read" />
 
               <p>
                 A busy professional in Dubai does not fail at a journal because the columns were too few. The file was in three places, the row was promised for Sunday, and Sunday already belonged to the company. This page is the system that can survive that week. It is one file, five columns, and a rule for when the line is written. It is not a new strategy.
@@ -113,6 +117,93 @@ export default function TradingJournalSystemPost() {
                 <Link href="/blog-forex-trading-plan-uae">how to write a forex trading plan and journal</Link>. The meeting you hold with those rows, once, is{" "}
                 <Link href="/blog-forex-performance-review-dubai">a weekly forex performance review</Link>. Stay here for the container: where it lives, what a short evening is allowed to finish, and what you carry into a private hour with{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link> at Equity Fin Academy. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Training starts from AED 1,500. A demo class is free.
+              </p>
+
+              <h2 id="evening-framework">The evening journal framework</h2>
+              <p>
+                Google and a tired reader need the same thing from this URL: one document that can be used tonight, without opening three other notes first. The framework has four parts. Finish them in order. If the evening is shorter than twelve minutes, stop after part one and write the word missing for the rest.
+              </p>
+              <ol>
+                <li>
+                  <strong>One file.</strong> Five columns: when, book, symbol, followed, and one sentence. The location of the file is the first line of the note.
+                </li>
+                <li>
+                  <strong>Two sections.</strong> Demo rows and live rows use the same columns and do not share a heading.
+                </li>
+                <li>
+                  <strong>One history check.</strong> Once a week, match live rows to the MetaTrader 5 account history. You are counting gaps. You are not totalling money.
+                </li>
+                <li>
+                  <strong>Three lines for the hour.</strong> Symbol, demo or live, and the sentence you want read. That is what a private sitting at Equity Fin Academy can use.
+                </li>
+              </ol>
+              <p>
+                The agenda of that sitting is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour in Dubai contains</Link>.
+                If the sentence would name a balance, an employer, or family capital, the room is{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private rather than a group</Link>.
+                If you live in Abu Dhabi and the file is really a list of currencies you already hold, write that list on{" "}
+                <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>{" "}
+                before you call the list a journal.
+              </p>
+
+              <h2>Where each fact belongs</h2>
+              <p>
+                A soft, unfinished note usually fails because three different jobs were forced into one file. Use this placement before you add a column.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Fact</th>
+                      <th>Where it lives</th>
+                      <th>What you do with it</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Date and time in Gulf Standard Time, demo or live, one symbol, followed yes or no, one sentence</td>
+                      <td>This journal</td>
+                      <td>Write it the same evening, or mark the date missing the next time you open the file</td>
+                    </tr>
+                    <tr>
+                      <td>The plan line you meant to follow before the click</td>
+                      <td>
+                        <Link href="/blog-forex-trading-plan-uae">The trading plan page</Link>
+                      </td>
+                      <td>One line, written before the session. The journal only records whether you followed it</td>
+                    </tr>
+                    <tr>
+                      <td>A count of missing rows across seven days</td>
+                      <td>
+                        <Link href="/blog-forex-performance-review-dubai">The weekly review</Link>
+                      </td>
+                      <td>About twenty-five minutes, once. It does not retype the rows into a second document</td>
+                    </tr>
+                    <tr>
+                      <td>Broker statements, logins, and account numbers</td>
+                      <td>
+                        <Link href="/blog-forex-tax-record-keeping-uae">The statement folder</Link>
+                      </td>
+                      <td>Kept for an adviser. That page is not tax advice, and those papers do not go in the journal</td>
+                    </tr>
+                    <tr>
+                      <td>A balance, an employer, or capital an adviser already runs</td>
+                      <td>A private hour, or nowhere</td>
+                      <td>Say so when you book. A group class is the wrong room for that sentence</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                A worked row, written as a blank and not as a client: &quot;Thu 8 Jan 2027, 21:20 GST. Live. EURUSD. Followed: no. I widened the stop after the click.&quot; The time is Gulf Standard Time. The book is live, so it will not sit under the demo heading. The symbol is one pair. Followed is no, because the plan line was broken after the click. The sentence can be read next week with the chart closed. There is no dirham total, because a total is not one of the five columns.
+              </p>
+              <p>
+                How to judge the person who might read that sentence is in{" "}
+                <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai for executives</Link>.
+                How a self-directed investor compares a private hour with a small group, including the fee, is in{" "}
+                <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
+                The classroom for both is Dubai, UAE. Training starts from AED 1,500. A demo class is free.
               </p>
 
               <h2>A worked week you can copy</h2>

@@ -5,9 +5,15 @@ import { SITE, absoluteUrl } from "./site";
 export const PERSON_ID = `${SITE.url}/gopi-chandran#person`;
 const ORG_ID = `${SITE.url}/#organization`;
 const CRUNCHBASE_URL = "https://www.crunchbase.com/organization/equity-fin-academy";
+const DIRECTORY_URLS = [
+  "https://www.getlisteduae.com/listings/equity-fin-academy",
+  "https://uaeclick.com/equity-fin-academy",
+];
 
-// Organization profiles only. Person.sameAs stays the mentor's own channels.
-const organizationSameAs = [...SITE.sameAs, CRUNCHBASE_URL];
+// Organization profiles only. Person.sameAs stays the mentor's own channels:
+// Equity Global, Equity Global English, and Instagram. Crunchbase and the
+// UAE directory listings describe the academy, so they sit on Organization.
+const organizationSameAs = [...SITE.sameAs, CRUNCHBASE_URL, ...DIRECTORY_URLS];
 
 const KNOWS_ABOUT = [
   "forex trading",
