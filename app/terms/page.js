@@ -89,7 +89,7 @@ export default function TermsPage() {
               Practical sessions use StarTrader on MetaTrader 5. StarTrader is regulated by the UAE Securities and Commodities Authority. The link on this site is the academy&apos;s affiliate link. You open the account yourself. The academy does not open it for you, does not hold the funds, and does not ask for the broker password.
             </p>
             <p>
-              Separately, some pages link to an Equiti introducing-broker application. That link opens an account with Equiti Brokerage (Seychelles) Ltd. Equity Fin Academy is independent of Equiti. The link does not replace StarTrader for practical class sessions. Disclosure: I&apos;m an independent introducing broker for Equiti and may earn a commission. You open any broker account yourself. The academy does not hold those funds and does not ask for the password.
+              Separately, some pages link to an Equiti introducing-broker application. That link opens an account with Equiti Brokerage (Seychelles) Ltd. Equity Fin Academy is independent of Equiti. The link does not replace StarTrader for practical class sessions. You open any broker account yourself. The academy does not hold those funds and does not ask for the password.
             </p>
             <p>
               The course fee and the broker balance are separate. A demo account is for practice. Funding a live account is your decision. The academy does not set your deposit.

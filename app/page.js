@@ -493,7 +493,7 @@ export default function HomePage() {
             </div>
             <div className="reveal" style={{ maxWidth: "72ch" }}>
               <p>
-                Practical class sessions still run on Star Trader, an SCA-regulated broker. Separately, Gopi Chandran is an independent introducing broker for Equiti. Equity Fin Academy is independent of Equiti and does not hold client money. The button opens a Standard account application with Equiti Brokerage (Seychelles) Ltd.
+                Practical class sessions still run on Star Trader, an SCA-regulated broker. Equity Fin Academy is independent of Equiti and does not hold client money. The button opens a Standard account application with Equiti Brokerage (Seychelles) Ltd.
               </p>
               <EquitiCta />
               <p>

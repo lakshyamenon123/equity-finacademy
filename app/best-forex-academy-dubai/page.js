@@ -502,8 +502,7 @@ export default function BestForexAcademyDubaiPage() {
               You pay the academy for teaching. You open any broker account
               yourself. Equity Fin Academy does not hold client money and does
               not ask for a broker password. Practical sessions can use
-              StarTrader. Separately, Gopi Chandran is an independent
-              introducing broker for Equiti, and the academy is independent of
+              StarTrader. The academy is independent of
               Equiti. That link is a broker application. It is not the course,
               and it does not replace the broker used in class. The review is
               the{" "}

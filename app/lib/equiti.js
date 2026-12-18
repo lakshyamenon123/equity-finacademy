@@ -1,8 +1,5 @@
 export const EQUITI_REFERRAL_URL = "https://referrals.equitiglobalmarkets.com/r/GoQrstx";
 
-export const EQUITI_DISCLOSURE =
-  "Disclosure: I'm an independent introducing broker for Equiti and may earn a commission.";
-
 export const EQUITI_INDEPENDENCE =
   "Equity Fin Academy is independent of Equiti. This link opens an account with Equiti Brokerage (Seychelles) Ltd.";
 

@@ -4,7 +4,6 @@ import EquitiArticle from "../components/EquitiArticle";
 import { EquitiLink } from "../components/EquitiCta";
 import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema, howToSchema } from "../lib/schema";
-import { EQUITI_DISCLOSURE } from "../lib/equiti";
 
 const path = "/how-to-open-equiti-mt5-account";
 const headline = "How to Open an Equiti MT5 Account";
@@ -91,9 +90,8 @@ export default function EquitiHowToPage() {
         ]),
       ]}
     >
-      <h2>Disclosure</h2>
       <p>
-        {EQUITI_DISCLOSURE} Equity Fin Academy teaches forex in Dubai. It is not Equiti, it does not hold your money, and it will not ask for your trading password. The button on this page is the only starting URL I recommend for this introduction.
+        Equity Fin Academy teaches forex in Dubai. It is not Equiti, it does not hold your money, and it will not ask for your trading password. The button on this page is the only starting URL I recommend for this introduction.
       </p>
 
       <h2>What you will open</h2>
@@ -119,7 +117,7 @@ export default function EquitiHowToPage() {
 
       <h2 id="step-1">Step 1 — Use the introducing-broker link</h2>
       <p>
-        Open the <EquitiLink>introducing-broker link</EquitiLink> from the button on this page. That is how the application is tied to this introduction. {EQUITI_DISCLOSURE}
+        Open the <EquitiLink>introducing-broker link</EquitiLink> from the button on this page. That is how the application is tied to this introduction.
       </p>
       <p>
         People also search for an Equiti login. This page is not a login, and it does not imitate one. After Equiti approves the account, sign in only at the client portal address Equiti emails you. The Seychelles portal host named in the redirect on 4 December 2026 was portal.equiticlients.com. A login link in a chat, or a page that asks for your password before you have an account, is a reason to stop.

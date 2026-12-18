@@ -4,7 +4,6 @@ import EquitiArticle from "../components/EquitiArticle";
 import { EquitiLink } from "../components/EquitiCta";
 import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
-import { EQUITI_DISCLOSURE } from "../lib/equiti";
 
 const path = "/equiti-uae-sca-vs-seychelles-account";
 const headline = "Equiti in the UAE: Which Entity Are You Opening?";
@@ -62,9 +61,8 @@ export default function EquitiEntityPage() {
         ]),
       ]}
     >
-      <h2>Disclosure</h2>
       <p>
-        {EQUITI_DISCLOSURE} Equity Fin Academy is a forex training academy in Dubai. It is independent of Equiti. This page is here so the legal name is clear before anyone uses the link. It is not investment advice, and Equiti’s Seychelles firm states that it is execution-only.
+        Equity Fin Academy is a forex training academy in Dubai. It is independent of Equiti. This page is here so the legal name is clear before anyone uses the link. It is not investment advice, and Equiti’s Seychelles firm states that it is execution-only.
       </p>
 
       <h2>Equiti is a group, not one licence</h2>
@@ -102,7 +100,7 @@ export default function EquitiEntityPage() {
         On 4 December 2026 a request to the introducing-broker link redirected to Equiti’s Seychelles client portal: portal.equiticlients.com/sc/register/. The path is the Seychelles portal, not the UAE site. The form was pre-set to a Standard account. The affiliate id visible on that URL is not something you need to type. Using the button is what ties the application to this introduction.
       </p>
       <p>
-        <EquitiLink>Open an Equiti account</EquitiLink> only after you have read the name of the firm. {EQUITI_DISCLOSURE} The step-by-step, including what I will not ask you for, is{" "}
+        <EquitiLink>Open an Equiti account</EquitiLink> only after you have read the name of the firm. The step-by-step, including what I will not ask you for, is{" "}
         <Link href="/how-to-open-equiti-mt5-account">how to open an Equiti MT5 account</Link>.
       </p>
 

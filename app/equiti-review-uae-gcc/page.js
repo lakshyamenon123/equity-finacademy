@@ -4,7 +4,6 @@ import EquitiArticle from "../components/EquitiArticle";
 import { EquitiLink } from "../components/EquitiCta";
 import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
-import { EQUITI_DISCLOSURE } from "../lib/equiti";
 
 const path = "/equiti-review-uae-gcc";
 const headline = "Equiti Review 2026 for UAE and GCC Traders";
@@ -14,7 +13,7 @@ const description =
 const faqs = [
   {
     q: "Is this a review or a sales page?",
-    text: "Both, and that should be explicit. I can earn a commission if you open and trade through my link. You should still verify the firm yourself.",
+    text: "Both. You should still verify the firm yourself.",
   },
   {
     q: "Is Equiti regulated in the UAE?",
@@ -62,12 +61,11 @@ export default function EquitiReviewPage() {
         ]),
       ]}
     >
-      <p>{EQUITI_DISCLOSURE}</p>
       <p>
         This review is for people in the UAE, Kuwait, Qatar, Oman and Bahrain — and for readers elsewhere Equiti may accept — who want a clear picture before they open an account. It is written by Gopi Chandran of Equity Fin Academy in Dubai. The academy teaches forex. It is not the broker, it does not hold your money, and it will not ask for your trading password.
       </p>
       <p>
-        If you decide to apply, use my introducing-broker link: <EquitiLink>Open an Equiti account</EquitiLink>. Use it only after you have read the disclosure and the entity section below.
+        If you decide to apply, use my introducing-broker link: <EquitiLink>Open an Equiti account</EquitiLink>. Use it only after you have read the entity section below.
       </p>
 
       <h2 id="entity">Which Equiti entity this link opens</h2>
@@ -134,7 +132,7 @@ export default function EquitiReviewPage() {
       <h2 id="open">How to open an account</h2>
       <ol className="guide-list">
         <li>
-          Open the <EquitiLink>introducing-broker link</EquitiLink> so the application is tied to this introduction. {EQUITI_DISCLOSURE}
+          Open the <EquitiLink>introducing-broker link</EquitiLink> so the application is tied to this introduction.
         </li>
         <li>Complete the Equiti Portal form, verify your email, and submit the documents the portal requests. Follow the form in front of you if it differs from this page.</li>
         <li>

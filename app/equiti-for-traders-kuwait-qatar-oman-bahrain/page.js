@@ -3,7 +3,6 @@ import FaqList from "../components/FaqList";
 import EquitiArticle from "../components/EquitiArticle";
 import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
-import { EQUITI_DISCLOSURE } from "../lib/equiti";
 
 const path = "/equiti-for-traders-kuwait-qatar-oman-bahrain";
 const headline = "Equiti for Traders in Kuwait, Qatar, Oman and Bahrain";
@@ -61,9 +60,8 @@ export default function EquitiCountriesPage() {
         ]),
       ]}
     >
-      <h2>Disclosure</h2>
       <p>
-        {EQUITI_DISCLOSURE} Equity Fin Academy is in Dubai and is independent of Equiti. I am not writing this as “the best forex broker” in Kuwait, Qatar, Oman or Bahrain. Those result pages are full of lists. This page says which firm the link opens, what was published about the platform, and what I will not invent.
+        Equity Fin Academy is in Dubai and is independent of Equiti. I am not writing this as “the best forex broker” in Kuwait, Qatar, Oman or Bahrain. Those result pages are full of lists. This page says which firm the link opens, what was published about the platform, and what I will not invent.
       </p>
 
       <h2>Who this page is for</h2>
