@@ -11,9 +11,9 @@ import { whatsappHref } from "../lib/whatsapp";
 
 const path = "/executive-market-briefing";
 const title = "Executive Market Briefing in Dubai";
-const nextBriefing = "The 3 December 2026 briefing has been held. The next date is confirmed on WhatsApp.";
+const nextBriefing = "The next date is confirmed on WhatsApp.";
 const description =
-  "A small market briefing in Dubai, UAE, with Gopi Chandran, plus an online seat. The 3 December 2026 evening has been held. The next date is on WhatsApp.";
+  "A small market briefing in Dubai, UAE, with Gopi Chandran, plus an online seat. The next date is confirmed on WhatsApp.";
 
 export const metadata = pageMetadata({
   title: "Executive Market Briefing in Dubai | Equity Fin Academy",
@@ -26,7 +26,7 @@ export const metadata = pageMetadata({
 const faq = [
   {
     q: "When is the next briefing?",
-    text: "The briefing on Thursday 3 December 2026 has been held. The following date is confirmed on WhatsApp +971 55 904 7030. It is not printed on this page until it is set. The room is in Dubai, UAE, with an online seat as well.",
+    text: "The next date is confirmed on WhatsApp +971 55 904 7030. It is not printed on this page until it is set. The room is in Dubai, UAE, with an online seat as well.",
   },
   {
     q: "Who is it for?",
@@ -77,7 +77,7 @@ export default function ExecutiveMarketBriefingPage() {
               </p>
               <ul className="guide-list">
                 <li>10 to 12 seats in the room, plus an online seat.</li>
-                <li>The 3 December 2026 evening has been held. Ask on WhatsApp for the next date.</li>
+                <li>Ask on WhatsApp for the next date.</li>
                 <li>Live charts and open questions, not a sales presentation.</li>
                 <li>Your seat is confirmed on WhatsApp +971 55 904 7030.</li>
               </ul>
@@ -85,7 +85,7 @@ export default function ExecutiveMarketBriefingPage() {
             <div className="info-card offer-card">
               <h2 style={{ fontSize: "1.3rem", marginTop: 0 }}>Register your seat</h2>
               <p style={{ marginTop: 0 }}>
-                The 3 December 2026 briefing has been held. Register your interest and the academy will confirm the next date on WhatsApp +971 55 904 7030.
+                Register your interest and the academy will confirm the next date on WhatsApp +971 55 904 7030.
               </p>
               <ShortLeadForm
                 id="briefing-form"

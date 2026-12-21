@@ -2,7 +2,11 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import JsonLd from "./components/JsonLd";
 import YouTubeSection from "./components/YouTubeSection";
-import DemoEnquiry from "./components/DemoEnquiry";
+import BookingSwitch from "./components/BookingSwitch";
+import MentorTrust from "./components/MentorTrust";
+import TradingPathGuide from "./components/TradingPathGuide";
+import SyllabusRequest from "./components/SyllabusRequest";
+import ClosingCtaFaq from "./components/ClosingCtaFaq";
 import Link from "next/link";
 import OpenChatLink from "./components/OpenChatLink";
 import { pageMetadata } from "./lib/seo";
@@ -43,23 +47,26 @@ export default function HomePage() {
               <span className="eyebrow">Private mentorship · Dubai, UAE</span>
               <h1 className="hero-display">Forex Training Academy in Dubai</h1>
               <p className="hero-sub">
-                Book a free demo class with mentor Gopi Chandran. Private one-to-one or small group classes, in Dubai or
-                online. Courses from AED 2,000.
+                Book a free demo class or a free 1-on-1 Google Meet with mentor Gopi Chandran. Private one-to-one or
+                small group classes, in Dubai or online. Courses from AED 2,000.
               </p>
               <p className="hero-sub">
-                The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
-                <Link href="/executive-market-briefing">See the briefing</Link>.{" "}
-                <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>.
+                <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. WhatsApp or call{" "}
+                <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
-              <p className="hero-sub">
-                WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.
-              </p>
+              <div className="cta-row">
+                <Link href="/book-meeting" className="btn btn-light">
+                  Book Google Meet
+                </Link>
+                <Link href="/free-demo" className="btn btn-ghost">
+                  Free demo class
+                </Link>
+              </div>
+              <MentorTrust />
             </div>
 
-            <aside className="hero-enquiry" aria-label="Book a free demo class">
-              <h2>Book a free demo class</h2>
-              <p>Name, mobile, and a time. A private or group preference is optional.</p>
-              <DemoEnquiry id="home-demo" />
+            <aside className="hero-enquiry" aria-label="Book a Google Meet or a free demo class">
+              <BookingSwitch id="home-booking" defaultOffer="meet" />
             </aside>
           </div>
         </section>
@@ -361,7 +368,7 @@ export default function HomePage() {
                   </svg>
                 </div>
                 <h3>Executive Market Briefing</h3>
-                <p>The 3 December 2026 briefing has been held. The next date is confirmed on WhatsApp. A small room in Dubai, plus an online seat.</p>
+                <p>A small room in Dubai, plus an online seat. The next date is confirmed on WhatsApp.</p>
               </Link>
               <Link href="/blog" className="card reveal">
                 <div className="icon-badge">
@@ -483,6 +490,9 @@ export default function HomePage() {
           </div>
         </section>
 
+        <TradingPathGuide />
+        <SyllabusRequest id="home-syllabus" />
+
         <YouTubeSection videos={[VIDEOS.howToStart, VIDEOS.whatIsForex, VIDEOS.metatrader]} />
 
         <section className="tight soft">
@@ -596,31 +606,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="tight">
-          <div className="container">
-            <div className="cta-banner reveal">
-              <div>
-                <h2>Ask about the next class.</h2>
-                <p>
-                  The academy is open 24/7 in Dubai, UAE. Call, WhatsApp, or send an enquiry. The fee for a group class
-                  or a private lesson is quoted when you ask.
-                </p>
-              </div>
-              <div className="cta-row">
-                <Link href="/free-demo" className="btn btn-light">
-                  Free demo class
-                </Link>
-                <a href="https://wa.me/971559047030" className="btn btn-light" target="_blank" rel="noopener noreferrer">
-                  WhatsApp
-                </a>
-                <a href="tel:+971559047030" className="btn btn-ghost">
-                  Call
-                </a>
-                <OpenChatLink className="btn btn-ghost">Enquire</OpenChatLink>
-              </div>
-            </div>
-          </div>
-        </section>
+        <ClosingCtaFaq />
       </main>
 
       <Footer />

@@ -254,6 +254,16 @@
       "source": "/forex-training/",
       "destination": "https://www.equityfinacademy.com/forex-training-academy-dubai",
       "statusCode": 301
+    },
+    {
+      "source": "/book-mentor",
+      "destination": "https://www.equityfinacademy.com/book-meeting",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-mentor/",
+      "destination": "https://www.equityfinacademy.com/book-meeting",
+      "statusCode": 301
     }
   ],
   "headers": [

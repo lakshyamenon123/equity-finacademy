@@ -3,7 +3,11 @@ import Footer from "../components/Footer";
 import JsonLd from "../components/JsonLd";
 import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
-import DemoEnquiry from "../components/DemoEnquiry";
+import BookingSwitch from "../components/BookingSwitch";
+import MentorTrust from "../components/MentorTrust";
+import TradingPathGuide from "../components/TradingPathGuide";
+import SyllabusRequest from "../components/SyllabusRequest";
+import ClosingCtaFaq from "../components/ClosingCtaFaq";
 import OpenChatLink from "../components/OpenChatLink";
 import { advancedTopics, basicTopics } from "../lib/curriculum";
 import { pageMetadata } from "../lib/seo";
@@ -105,15 +109,13 @@ export default function CoursesPage() {
               </p>
               <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
               <p style={{ maxWidth: "46ch" }}>
-                The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
-                <Link href="/executive-market-briefing">See the briefing</Link>. WhatsApp or call{" "}
-                <a href="tel:+971559047030">+971 55 904 7030</a>.
+                WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.{" "}
+                <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>.
               </p>
+              <MentorTrust />
             </div>
             <div className="info-card offer-card">
-              <h2 style={{ fontSize: "1.35rem", marginTop: 0 }}>Book a free demo class</h2>
-              <p style={{ marginTop: 0 }}>Name, mobile, and a time. A private or group preference is optional.</p>
-              <DemoEnquiry id="courses-demo" />
+              <BookingSwitch id="courses-booking" defaultOffer="meet" />
             </div>
           </div>
         </section>
@@ -160,7 +162,10 @@ export default function CoursesPage() {
               <Link href="/blog-smart-money-concepts">smart money concepts</Link>. Professionals in Abu Dhabi who want a private mentor, rather than a note about the drive, can read <Link href="/blog-private-forex-mentorship-abu-dhabi">private forex mentorship in Abu Dhabi</Link>. The exposure they may already have, before a trading account, is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. Doctors, engineers, and bankers with a rota can read <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for those careers</Link>. A private hour once a fortnight is <Link href="/blog-private-one-to-one-forex-training-dubai">private one-to-one forex training in Dubai</Link>. The agenda of one sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what a private mentorship hour contains</Link>. Questions for one private mentor are in <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>. The sheet for two calls is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare mentors on a first call</Link>. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. An executive who already holds capital should read <Link href="/blog-premium-executive-forex-mentorship-dubai">the mentorship brief</Link> before the first paid hour. Google reviews stay on Google. The <Link href="/success-stories">reviews page</Link> explains the 5.0 listing. The message itself is <Link href="/contact">contact</Link>. The booking rules are on the <Link href="/terms">terms page</Link>.
             </p>
             <div className="cta-row">
-              <Link href="/free-demo" className="btn btn-primary">
+              <Link href="/book-meeting" className="btn btn-primary">
+                Book Google Meet
+              </Link>
+              <Link href="/free-demo" className="btn btn-outline">
                 Free demo class
               </Link>
               <a href={whatsappHref("Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class.")} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
@@ -403,6 +408,9 @@ export default function CoursesPage() {
           </div>
         </section>
 
+        <TradingPathGuide />
+        <SyllabusRequest id="courses-syllabus" />
+
         <YouTubeSection videos={[VIDEOS.howToStart, VIDEOS.whatIsForex, VIDEOS.metatrader]} />
 
         <section>
@@ -512,6 +520,8 @@ export default function CoursesPage() {
             </p>
           </div>
         </section>
+
+        <ClosingCtaFaq heading="Ask about the next course hour." />
 
         <section className="tight">
           <div className="container">

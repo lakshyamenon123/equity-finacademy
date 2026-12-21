@@ -12,6 +12,9 @@ export default function Footer() {
             <p className="footer-cta-title">Talk to the academy about a group cohort or a private lesson.</p>
           </div>
           <div className="cta-row">
+            <Link href="/book-meeting" className="btn btn-light">
+              Book Google Meet
+            </Link>
             <Link href="/free-demo" className="btn btn-light">
               Free demo class
             </Link>
@@ -82,6 +85,7 @@ export default function Footer() {
               <h3>Explore</h3>
               <Link href="/">Home</Link>
               <Link href="/free-demo">Free Demo Class</Link>
+              <Link href="/book-meeting">Book Google Meet</Link>
               <Link href="/free-trading-plan">Free Trading Plan</Link>
               <Link href="/executive-market-briefing">Executive Market Briefing</Link>
               <Link href="/about">About Us</Link>

@@ -3,7 +3,8 @@ import Footer from "../components/Footer";
 import RelatedTraining from "../components/RelatedTraining";
 import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
-import DemoEnquiry from "../components/DemoEnquiry";
+import BookingSwitch from "../components/BookingSwitch";
+import MentorTrust from "../components/MentorTrust";
 import OpenChatLink from "../components/OpenChatLink";
 import JsonLd from "../components/JsonLd";
 import { pageMetadata } from "../lib/seo";
@@ -143,15 +144,13 @@ export default function ForexAcademyDubaiPage() {
                 </p>
                 <BookDemoWhatsApp message="Hi, I was on the Dubai academy page (/forex-academy-in-dubai) at Equity Fin Academy and would like to book a free demo class." />
                 <p className="hero-sub" style={{ marginTop: 14 }}>
-                  The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
-                  <Link href="/executive-market-briefing">See the briefing</Link>. WhatsApp or call{" "}
+                  <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>. WhatsApp or call{" "}
                   <a href="tel:+971559047030">+971 55 904 7030</a>.
                 </p>
+                <MentorTrust />
               </div>
               <div className="info-card offer-card">
-                <h2 style={{ fontSize: "1.35rem", marginTop: 0 }}>Book a free demo class</h2>
-                <p style={{ marginTop: 0 }}>Name, mobile, and a time. A private or group preference is optional.</p>
-                <DemoEnquiry id="dubai-demo" />
+                <BookingSwitch id="dubai-booking" defaultOffer="meet" />
               </div>
             </div>
           </div>
@@ -438,9 +437,12 @@ export default function ForexAcademyDubaiPage() {
                 <p>Call, WhatsApp, or send an enquiry — we typically respond the same day.</p>
               </div>
               <div className="cta-row">
+                <Link href="/book-meeting" className="btn btn-primary">
+                  Book Google Meet
+                </Link>
                 <a
                   href="https://wa.me/971559047030?text=Hi%2C%20I%20was%20on%20the%20Dubai%20academy%20page%20(%2Fforex-academy-in-dubai)%20at%20Equity%20Fin%20Academy%20and%20would%20like%20to%20book%20a%20free%20demo%20class."
-                  className="btn btn-primary"
+                  className="btn btn-outline"
                   target="_blank"
                   rel="noopener noreferrer"
                   data-wa-label="Book your free demo on WhatsApp"

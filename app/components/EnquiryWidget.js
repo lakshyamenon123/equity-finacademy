@@ -160,24 +160,6 @@ export default function EnquiryWidget() {
   }, []);
 
   useEffect(() => {
-    let dismissed = false;
-    try {
-      dismissed = sessionStorage.getItem(DISMISS_KEY) === "1";
-    } catch {
-      dismissed = false;
-    }
-    if (dismissed) return undefined;
-    const timer = window.setTimeout(() => {
-      if (engaged.current) return;
-      const mobile = window.matchMedia(MOBILE_QUERY).matches;
-      setNudged(true);
-      if (mobile) setGreet(true);
-      else setOpen(true);
-    }, 4000);
-    return () => window.clearTimeout(timer);
-  }, []);
-
-  useEffect(() => {
     const mobile = window.matchMedia(MOBILE_QUERY).matches;
     if (open && mobile) document.body.classList.add("assist-chat-open");
     else document.body.classList.remove("assist-chat-open");

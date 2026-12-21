@@ -105,10 +105,9 @@ a.topic-chip:hover{background:var(--bg);border-color:var(--green)}
   .hero-with-form .hero-top{grid-template-columns:1fr}
 }
 @media (max-width:860px){
-  .mobile-cta{display:flex;position:fixed;left:max(12px, env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));z-index:190;width:auto;padding:0;background:transparent;border:0;box-shadow:none}
-  .mobile-cta .btn{width:auto;min-height:48px;padding:12px 16px;font-size:.78rem;box-shadow:var(--shadow)}
+  .mobile-cta{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:190;width:100%;padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;background:#07291a;border-top:1px solid rgba(212,175,55,.38);box-shadow:0 -10px 28px -18px rgba(7,41,26,.7)}
   .assist-wa{display:none}
-  body{padding-bottom:72px}
+  body{padding-bottom:84px}
   body.assist-chat-open .mobile-cta{visibility:hidden;pointer-events:none}
   .nav-mobile{padding-bottom:24px}
 }
@@ -182,7 +181,7 @@ a.topic-chip:hover{background:var(--bg);border-color:var(--green)}
 .lead-form-compact{margin-top:0}
 body.assist-chat-open{overflow:hidden}
 @media (max-width:860px){
-  .assist-dock{bottom:calc(12px + env(safe-area-inset-bottom));right:max(12px, env(safe-area-inset-right));max-width:calc(100vw - 16px)}
+  .assist-dock{bottom:calc(76px + env(safe-area-inset-bottom));right:max(12px, env(safe-area-inset-right));max-width:calc(100vw - 16px)}
   .assist-dock.is-open .assist-actions{visibility:hidden;pointer-events:none}
   .assist-panel{position:fixed;left:0;right:0;width:100%;max-width:100%;border:0;border-radius:0;z-index:400;padding-top:env(safe-area-inset-top);box-shadow:none}
   .assist-compose{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
@@ -238,3 +237,52 @@ body.assist-chat-open{overflow:hidden}
 .equiti-page-foot{background:var(--green-deep);color:var(--footer-text);padding:22px 0 8px}
 .equiti-page-foot p{margin:0 0 8px;font-size:.95rem;max-width:78ch}
 .equiti-cluster{margin-top:1.5rem}
+
+/* Lead-capture: Google Meet booking, trust, path guide, mobile bar */
+.mentor-trust{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:14px 16px;border:1px solid var(--border);border-radius:18px;background:#fff}
+.mentor-trust-photo{flex:none;width:72px;height:72px;border-radius:16px;overflow:hidden;background:var(--green-tint)}
+.mentor-trust-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.mentor-trust-copy p{margin:0 0 4px;font-size:.9rem;color:var(--text-muted)}
+.mentor-trust-name{font-family:var(--font-serif);font-size:1.15rem;color:var(--ink)!important}
+.mentor-trust-name a{color:var(--ink);text-decoration:none}
+.mentor-trust.is-compact{margin-top:16px;padding:12px}
+.hero-premium .mentor-trust{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
+.hero-premium .mentor-trust-copy p,.hero-premium .mentor-trust-name,.hero-premium .mentor-trust-name a{color:#F4FBF7!important}
+.booking-switch h2{font-size:1.35rem;margin:0 0 6px;color:var(--ink)}
+.booking-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.booking-tabs button{min-height:44px;padding:10px 12px;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--text-muted);font:inherit;font-size:.82rem;line-height:1.3;text-align:left;cursor:pointer}
+.booking-tabs button.is-active{border-color:var(--green);background:var(--green-tint);color:var(--green-dark);font-weight:600}
+.meet-note{margin:0 0 10px;font-size:.92rem;color:var(--green-dark)}
+.meet-choice{border:0;padding:0;margin:0}
+.meet-choice legend{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);margin-bottom:8px;padding:0}
+.meet-chip-row{display:flex;flex-wrap:wrap;gap:8px}
+.meet-chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--border);border-radius:999px;background:#fff;color:var(--ink);font-family:var(--font-sans);font-size:.86rem;letter-spacing:0;text-transform:none;cursor:pointer}
+.meet-chip input{position:absolute;opacity:0;pointer-events:none}
+.meet-chip.is-selected{border-color:var(--green);background:var(--green-tint);color:var(--green-dark)}
+.meet-confirm .cta-row{margin-top:12px}
+.meet-confirm .btn{width:100%}
+.path-guide,.syllabus-card{background:#fff;border:1px solid var(--border);border-radius:28px;padding:32px 28px;box-shadow:var(--shadow-sm)}
+.path-guide h2,.syllabus-card h2{font-size:clamp(1.5rem,3vw,2rem)}
+.path-step{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
+.path-options{display:grid;gap:10px}
+.path-option{min-height:52px;padding:14px 16px;border:1px solid var(--border);border-radius:16px;background:var(--bg-soft);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.path-option:hover{border-color:var(--green);background:var(--green-tint)}
+.path-answers{font-family:var(--font-mono);font-size:.82rem;color:var(--text-muted)}
+.path-reset{margin-top:14px;border:0;background:transparent;color:var(--text-faint);text-decoration:underline;font:inherit}
+.syllabus-card{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+.closing-cta-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
+.closing-faq h2{font-size:1.4rem}
+.hero-enquiry .booking-switch .btn,.offer-card .booking-switch .btn{width:100%}
+@media (max-width:860px){
+  .mobile-cta{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:190;width:100%;padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;background:#07291a;border-top:1px solid rgba(212,175,55,.38);box-shadow:0 -10px 28px -18px rgba(7,41,26,.7)}
+  .mobile-cta-btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 6px;border-radius:12px;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;text-align:center;text-decoration:none}
+  .mobile-cta-btn.is-whatsapp{background:#25D366;color:#08331c}
+  .mobile-cta-btn.is-meet{background:#d4af37;color:#1a1404}
+  .mobile-cta-btn.is-call{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff}
+  body{padding-bottom:84px}
+  .assist-dock{bottom:calc(76px + env(safe-area-inset-bottom))}
+  .booking-tabs,.syllabus-card,.closing-cta-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .path-guide,.syllabus-card{padding:22px 18px}
+}
