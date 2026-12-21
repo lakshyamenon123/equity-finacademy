@@ -2,7 +2,8 @@ import Header from "../components/Header";
 import Footer from "../components/Footer";
 import JsonLd from "../components/JsonLd";
 import FaqList from "../components/FaqList";
-import DemoEnquiry from "../components/DemoEnquiry";
+import BookingSwitch from "../components/BookingSwitch";
+import MentorTrust from "../components/MentorTrust";
 import Link from "next/link";
 import { pageMetadata } from "../lib/seo";
 import {
@@ -130,6 +131,10 @@ export default function BestForexAcademyDubaiPage() {
               conversation. Use it on any academy, including Equity Fin Academy.{" "}
             </p>{" "}
             <BookDemoWhatsApp message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />{" "}
+            <p>
+              <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>
+            </p>
+            <MentorTrust />
           </div>{" "}
         </section>{" "}
         <section className="tight">
@@ -694,11 +699,9 @@ export default function BestForexAcademyDubaiPage() {
                 you would rather send it from there.{" "}
               </p>{" "}
             </div>{" "}
-            <aside className="hero-enquiry" aria-label="Book a free demo class">
+            <aside className="hero-enquiry" aria-label="Book a Google Meet or a free demo class">
               {" "}
-              <h2>Free demo</h2>{" "}
-              <p>Name, mobile, and a time. Private or group is optional.</p>{" "}
-              <DemoEnquiry id="academy-demo" />{" "}
+              <BookingSwitch id="academy-booking" defaultOffer="meet" />{" "}
             </aside>{" "}
           </div>{" "}
         </section>{" "}

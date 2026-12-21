@@ -72,6 +72,7 @@ const PAGE_LABELS = {
   "/about": "the about page",
   "/faq": "the FAQ",
   "/gopi-chandran": "the mentor page",
+  "/book-meeting": "the Google Meet booking page",
   "/executive-market-briefing": "the Executive Market Briefing page",
   "/private-group-forex-training-dubai": "the private and group classes page",
   "/weekend-forex-classes-dubai": "the weekend classes page",

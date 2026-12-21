@@ -76,6 +76,7 @@ const nextConfig = {
       ["/blog/forex", `${CANONICAL_ORIGIN}/blog`],
       ["/forex-course", `${CANONICAL_ORIGIN}/courses`],
       ["/forex-training", `${CANONICAL_ORIGIN}/forex-training-academy-dubai`],
+      ["/book-mentor", `${CANONICAL_ORIGIN}/book-meeting`],
     ];
     return pairs.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },

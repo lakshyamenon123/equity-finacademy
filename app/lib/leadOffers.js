@@ -19,6 +19,8 @@ export const INTEREST_TRADING_PLAN = "Free trading plan";
 export const INTEREST_BRIEFING = "Executive Market Briefing";
 export const INTEREST_FEES = "Fee enquiry";
 export const INTEREST_STRATEGY_CALL = "Free strategy call";
+export const INTEREST_MEET = "Google Meet with Mentor";
+export const INTEREST_SYLLABUS = "Syllabus Request";
 
 export function slotLabel(slot) {
   return `${slot.dayLabel} ${slot.hour} (Dubai time)`;

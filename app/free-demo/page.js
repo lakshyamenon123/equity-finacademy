@@ -114,7 +114,8 @@ export default function FreeDemoPage() {
               Compare the formats on <Link href="/private-group-forex-training-dubai">private versus group classes</Link>, read the
               tracks on <Link href="/courses">forex courses in Dubai</Link>, or take the free{" "}
               <Link href="/free-trading-plan">executive&apos;s one-page trading plan</Link> first. The next{" "}
-              <Link href="/executive-market-briefing">Executive Market Briefing</Link> on 3 December 2026 has been held. The next date is confirmed on WhatsApp.
+              <Link href="/executive-market-briefing">Executive Market Briefing</Link>. The next date is confirmed on WhatsApp. You can also{" "}
+              <Link href="/book-meeting">book a Google Meet with mentor Gopi Chandran</Link>.
             </p>
           </div>
         </section>

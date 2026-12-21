@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import OpenChatLink from "./OpenChatLink";
 
 function current(active, key) {
   return active === key ? "page" : undefined;
@@ -114,6 +113,9 @@ export default function Header({ active }) {
           <Link href="/free-demo" className="nav-extra" aria-current={current(active, "free-demo")}>
             Free Demo
           </Link>
+          <Link href="/book-meeting" className="nav-extra" aria-current={current(active, "book-meeting")}>
+            Google Meet
+          </Link>
           <Link href="/contact" aria-current={current(active, "contact")}>
             Contact
           </Link>
@@ -123,7 +125,9 @@ export default function Header({ active }) {
           <a href="tel:+971559047030" className="btn btn-outline">
             Call
           </a>
-          <OpenChatLink className="btn btn-primary">Book a Seat</OpenChatLink>
+          <Link href="/book-meeting" className="btn btn-primary">
+            Book Google Meet
+          </Link>
           <button
             className="nav-toggle"
             aria-label="Toggle menu"
@@ -212,6 +216,9 @@ export default function Header({ active }) {
           <Link href="/free-demo" aria-current={current(active, "free-demo")}>
             Free Demo Class
           </Link>
+          <Link href="/book-meeting" aria-current={current(active, "book-meeting")}>
+            Book Google Meet
+          </Link>
           <Link href="/free-trading-plan" aria-current={current(active, "free-trading-plan")}>
             Free Trading Plan
           </Link>
@@ -225,7 +232,9 @@ export default function Header({ active }) {
             <a href="tel:+971559047030" className="btn btn-outline">
               Call +971 55 904 7030
             </a>
-            <OpenChatLink className="btn btn-primary">Book a Seat</OpenChatLink>
+            <Link href="/book-meeting" className="btn btn-primary">
+              Book Google Meet
+            </Link>
           </div>
         </nav>
       </div>

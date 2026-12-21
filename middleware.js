@@ -115,6 +115,7 @@ const LEGACY = {
   "/blog/forex": "/blog",
   "/forex-course": "/courses",
   "/forex-training": "/forex-training-academy-dubai",
+  "/book-mentor": "/book-meeting",
 };
 
 // Live paths, including public files. A different case, a .html copy, or a
@@ -245,6 +246,7 @@ const PAGES = new Set([
   "/forex-mentorship-dubai",
   "/forex-training-academy-dubai",
   "/forex-training-academy-uae",
+  "/book-meeting",
   "/free-demo",
   "/free-trading-plan",
   "/free-trading-plan/print",

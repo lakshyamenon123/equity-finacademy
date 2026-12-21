@@ -3,6 +3,8 @@ import Footer from "../components/Footer";
 import JsonLd from "../components/JsonLd";
 import DubaiMap from "../components/DubaiMap";
 import ContactCourseForm from "../components/ContactCourseForm";
+import BookingSwitch from "../components/BookingSwitch";
+import MentorTrust from "../components/MentorTrust";
 import RelatedTraining from "../components/RelatedTraining";
 import Link from "next/link";
 import { pageMetadata } from "../lib/seo";
@@ -92,16 +94,21 @@ export default function ContactPage() {
                 day. Classes run in person in Dubai, UAE, and online across the UAE.
               </p>
               <div className="cta-row">
-                <Link href="/free-demo" className="btn btn-primary">
+                <Link href="/book-meeting" className="btn btn-primary">
+                  Book Google Meet
+                </Link>
+                <Link href="/free-demo" className="btn btn-outline">
                   Book a free demo class
                 </Link>
                 <a href={whatsappHref("Hi, I would like to enquire about forex classes in Dubai")} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
                   WhatsApp +971 55 904 7030
                 </a>
               </div>
+              <MentorTrust />
             </div>
             <div className="info-card offer-card contact-quick" id="enquiry">
-              <h2 style={{ fontSize: "1.3rem", marginTop: 0 }}>Ask for fees or a seat</h2>
+              <BookingSwitch id="contact-booking" defaultOffer="meet" />
+              <h2 style={{ fontSize: "1.3rem", marginTop: 28 }}>Ask for fees or a seat</h2>
               <p style={{ marginTop: 0 }}>
                 Private and group forex training at Equity Fin Academy starts from AED 2,000, with the programme tailored to your experience, schedule and goals.
               </p>
