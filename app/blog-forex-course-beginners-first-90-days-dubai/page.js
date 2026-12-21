@@ -15,7 +15,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-forex-course-beginners-first-90-days-dubai";
 const headline = "A Forex Course for Beginners in Dubai: What the First 90 Days Look Like";
 const description =
-  "The first 90 days of a beginner forex course in Dubai: one pair, a demo, then a decision. Group or private, in the room or online. From AED 1,500.";
+  "The first 90 days of a beginner forex course in Dubai: one pair, a demo, then a decision. Group or private, in the room or online. From AED 2,000.";
 
 const ninetyFaq = [
   {
@@ -95,7 +95,7 @@ export default function ForexBeginnersFirst90DaysPost() {
                 <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. Stay here for the shape of the ninety days after you have named the beginner track.
               </p>
               <p>
-                The teacher is <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE. Basic to Intermediate is the beginner track on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The fee for a group seat or a private hour is quoted when you enquire. A <Link href="/free-demo">free demo</Link> is how you see one hour before that quote becomes a booking.
+                The teacher is <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and live online across the UAE. Basic to Intermediate is the beginner track on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. The fee for a group seat or a private hour is quoted when you enquire. A <Link href="/free-demo">free demo</Link> is how you see one hour before that quote becomes a booking.
               </p>
 
               <h2>Days 1 to 30: one pair, and a sentence</h2>

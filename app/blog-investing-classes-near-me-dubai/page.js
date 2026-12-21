@@ -15,12 +15,12 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai and the UAE";
 const description =
-  "Investing classes near you in Dubai: private 1:1 or a small group on forex, a share, or gold. Book a free demo class. Training from AED 1,500.";
+  "Investing classes near you in Dubai: private 1:1 or a small group on forex, a share, or gold. Book a free demo class. Training from AED 2,000.";
 
 const investingFaq = [
   {
     q: "Do you teach investing classes in Dubai?",
-    text: "Yes. The published course is forex. The same MetaTrader 5 work can open a share, an index, or gold when you name that symbol. Private or small group, in person in Dubai, UAE, or online across the UAE. Book a free demo class to see the hour. Training starts from AED 1,500. The fee for your format is quoted when you enquire.",
+    text: "Yes. The published course is forex. The same MetaTrader 5 work can open a share, an index, or gold when you name that symbol. Private or small group, in person in Dubai, UAE, or online across the UAE. Book a free demo class to see the hour. Training starts from AED 2,000. The fee for your format is quoted when you enquire.",
   },
   {
     q: "Is the free demo class the paid course?",
@@ -35,7 +35,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Free Demo, from AED 1,500",
+  title: "Investing Classes Near Me in Dubai | Free Demo, from AED 2,000",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -85,7 +85,7 @@ export default function InvestingClassesNearMePost() {
               <BookDemoWhatsApp message="Hi, I read your Dubai investing classes guide on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
-                Investing classes near me, for someone in Dubai, means a live hour you can attend in the city or join online from Abu Dhabi, Sharjah, or another emirate. You name one market. Equity Fin Academy teaches forex, and the same MetaTrader 5 hour can open a share, an index, or gold. Private or small group, with <Link href="/gopi-chandran">Gopi Chandran</Link>. A <Link href="/free-demo">free demo</Link> is how you see the hour before you travel. Training starts from AED 1,500.
+                Investing classes near me, for someone in Dubai, means a live hour you can attend in the city or join online from Abu Dhabi, Sharjah, or another emirate. You name one market. Equity Fin Academy teaches forex, and the same MetaTrader 5 hour can open a share, an index, or gold. Private or small group, with <Link href="/gopi-chandran">Gopi Chandran</Link>. A <Link href="/free-demo">free demo</Link> is how you see the hour before you travel. Training starts from AED 2,000.
               </p>
               <p>
                 This note is how to sort that search before you travel. The forex visit checklist, once you already know you want currencies, is <Link href="/blog-forex-classes-near-me-dubai">forex classes near me in Dubai</Link>. The seat, once you want currencies, is the <Link href="/courses">forex trading course in Dubai</Link>. A budget or a bill is a different room, on <Link href="/blog-personal-finance-classes-near-me-dubai">personal finance and budgeting classes near me</Link>.
@@ -183,7 +183,7 @@ export default function InvestingClassesNearMePost() {
                 <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>.
               </p>
               <p>
-                The instructor is <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and online across the UAE. Training starts from AED 1,500. Ask for the quote that matches the format you named. Send the symbol from the{" "}
+                The instructor is <Link href="/gopi-chandran">Gopi Chandran</Link>. Classes are in person in Dubai, UAE, and online across the UAE. Training starts from AED 2,000. Ask for the quote that matches the format you named. Send the symbol from the{" "}
                 <Link href="/contact">contact page</Link>.
               </p>
 

@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-q1-2027-forex-learning-roadmap-dubai-executives";
 const headline = "A Q1 2027 Forex Learning Roadmap for Dubai Executives";
 const description =
-  "A January to March 2027 forex learning plan for Dubai executives: one symbol, a private hour or a group, and a review in March. Free demo. From AED 1,500.";
+  "A January to March 2027 forex learning plan for Dubai executives: one symbol, a private hour or a group, and a review in March. Free demo. From AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
@@ -39,7 +39,7 @@ const postSchema = articleSchema({
 const roadmapFaq = [
   {
     q: "Is this roadmap a second course at Equity Fin Academy?",
-    text: "No. Q1 2027 is a calendar for a working week. The published courses stay Basic to Intermediate and Advanced Institutional Strategies, taught by Gopi Chandran at Equity Fin Academy in Dubai, UAE. Private one-to-one or a small group, in the classroom or online. Training starts from AED 1,500. The demo class is free.",
+    text: "No. Q1 2027 is a calendar for a working week. The published courses stay Basic to Intermediate and Advanced Institutional Strategies, taught by Gopi Chandran at Equity Fin Academy in Dubai, UAE. Private one-to-one or a small group, in the classroom or online. Training starts from AED 2,000. The demo class is free.",
   },
   {
     q: "I can keep only one private hour in a month. Does the quarter still work?",
@@ -100,7 +100,7 @@ export default function Q1RoadmapPost() {
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. He holds a UAE trading licence. He worked in financial
                 institutions, and now trades full time and teaches students. Classes are private one-to-one or a small
                 group, in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Training starts
-                from AED 1,500. The demo class is free. The school checklist, if you are still comparing academies, is{" "}
+                from AED 2,000. The demo class is free. The school checklist, if you are still comparing academies, is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>. The person
                 in the hour is described on <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
@@ -196,7 +196,7 @@ export default function Q1RoadmapPost() {
               <p>
                 It does not move company cash. It does not replace an adviser who already runs capital. It does not
                 pick a broker for you. Practical sessions use MetaTrader 5. You open any trading account yourself. The
-                course fee, from AED 1,500, is paid for teaching and stays separate from a broker balance. The English
+                course fee, from AED 2,000, is paid for teaching and stays separate from a broker balance. The English
                 recording below is a preview of the platform. It is not the January hour.
               </p>
               <p>

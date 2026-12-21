@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-compare-one-to-one-forex-mentors-dubai";
 const headline = "How to Compare One-to-One Forex Mentors in Dubai on a First Call";
 const description =
-  "A first-call sheet for two one-to-one forex mentors in Dubai, with a filled sample so a blank cell is obvious. Fill it twice before a demo. From AED 1,500.";
+  "A first-call sheet for two one-to-one forex mentors in Dubai, with a filled sample so a blank cell is obvious. Fill it twice before a demo. From AED 2,000.";
 
 const callFaq = [
   {
@@ -281,7 +281,7 @@ export default function CompareMentorsFirstCallPost() {
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link>.
               </p>
               <p>
-                Training starts from AED 1,500. The quote for the private hour or the group seat is given in AED when you ask, and it names the format. The course fee and any broker balance are separate. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself if you choose to. The academy does not take the password.
+                Training starts from AED 2,000. The quote for the private hour or the group seat is given in AED when you ask, and it names the format. The course fee and any broker balance are separate. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself if you choose to. The academy does not take the password.
               </p>
 
               <h2>What to send when you want the call</h2>

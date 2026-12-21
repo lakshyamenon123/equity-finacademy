@@ -15,7 +15,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-prepare-executive-market-briefing-dubai";
 const headline = "How to Prepare for an Executive Market Briefing in Dubai";
 const description =
-  "How to prepare for an Executive Market Briefing in Dubai: one chart, two questions, and what to ask before a private forex mentor. From AED 1,500.";
+  "How to prepare for an Executive Market Briefing in Dubai: one chart, two questions, and what to ask before a private forex mentor. From AED 2,000.";
 
 const briefingFaq = [
   {
@@ -94,7 +94,7 @@ export default function PrepareExecutiveBriefingPost() {
                 <Link href="/executive-market-briefing">Executive Market Briefing</Link> page. This note is what to do before you walk in, and how that evening differs from booking a private mentor.
               </p>
               <p>
-                It is a small room, not a large seminar, and not a course. You will not leave with a finished method or a trade to copy. You can leave with two levels you can see on your own chart, and a clearer idea of whether a private hour is the next step. Training, when you enrol in a class, starts from AED 1,500. The briefing fee, if there is one for the evening you attend, is confirmed on WhatsApp. Registering does not commit you to a course.
+                It is a small room, not a large seminar, and not a course. You will not leave with a finished method or a trade to copy. You can leave with two levels you can see on your own chart, and a clearer idea of whether a private hour is the next step. Training, when you enrol in a class, starts from AED 2,000. The briefing fee, if there is one for the evening you attend, is confirmed on WhatsApp. Registering does not commit you to a course.
               </p>
 
               <h2>The week before: one symbol and two questions</h2>
@@ -186,7 +186,7 @@ export default function PrepareExecutiveBriefingPost() {
                     </tr>
                     <tr>
                       <td>What does it cost?</td>
-                      <td>A fee in AED for that format. Training starts from AED 1,500. The broker balance is separate. A number copied from an old screenshot is not a quote.</td>
+                      <td>A fee in AED for that format. Training starts from AED 2,000. The broker balance is separate. A number copied from an old screenshot is not a quote.</td>
                     </tr>
                   </tbody>
                 </table>

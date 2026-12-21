@@ -15,7 +15,7 @@ const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 const pageTitle = "Best Forex Trading Course in Abu Dhabi";
 const pageDescription =
-  "Best forex trading course in Abu Dhabi for professionals: online, private 1:1, or a group with Gopi Chandran. Classroom in Dubai, UAE. Free demo. From AED 1,500.";
+  "Best forex trading course in Abu Dhabi for professionals: online, private 1:1, or a group with Gopi Chandran. Classroom in Dubai, UAE. Free demo. From AED 2,000.";
 
 export const metadata = pageMetadata({
   title: "Best Forex Trading Course in Abu Dhabi | Online or Private",
@@ -48,11 +48,11 @@ const pageFaq = [
   },
   {
     q: "What should an Abu Dhabi professional compare in a forex trading course?",
-    text: "Compare mentor access, whether private one-to-one, online, and group are all the same syllabus, whether live sessions run on MetaTrader 5, and whether a free demo exists before a fee. Equity Fin Academy does not run a classroom in Abu Dhabi. Gopi Chandran teaches the same two tracks in person in Dubai, UAE, or live online on Gulf Standard Time. Training starts from AED 1,500. The demo class is free.",
+    text: "Compare mentor access, whether private one-to-one, online, and group are all the same syllabus, whether live sessions run on MetaTrader 5, and whether a free demo exists before a fee. Equity Fin Academy does not run a classroom in Abu Dhabi. Gopi Chandran teaches the same two tracks in person in Dubai, UAE, or live online on Gulf Standard Time. Training starts from AED 2,000. The demo class is free.",
   },
   {
     q: "Is a currency trading course in Abu Dhabi taught in the capital?",
-    text: "In-person classes are in Dubai, UAE. From Abu Dhabi you take the same private or group forex course live online on Gulf Standard Time, or you visit the Dubai classroom. Evening classes are often after 7pm, which is 7pm in both cities. A free demo is available before you choose a track. Training starts from AED 1,500. WhatsApp is +971 55 904 7030.",
+    text: "In-person classes are in Dubai, UAE. From Abu Dhabi you take the same private or group forex course live online on Gulf Standard Time, or you visit the Dubai classroom. Evening classes are often after 7pm, which is 7pm in both cities. A free demo is available before you choose a track. Training starts from AED 2,000. WhatsApp is +971 55 904 7030.",
   },
 ];
 
@@ -107,7 +107,7 @@ export default function ForexCourseAbuDhabiPage() {
             <span className="eyebrow">LOCATION, STATED PLAINLY</span>
             <h2>What people mean by the best forex trading course in Abu Dhabi</h2>
             <p>
-              A search for the best forex trading course in Abu Dhabi is a comparison, not a campus. Equity Fin Academy does not run a classroom in the capital, and this page does not call the academy the single choice in the UAE. Four checks are enough before you enquire. The teacher is named. Here that is Gopi Chandran. The syllabus is written, and it is the same two tracks as in Dubai. The place is honest: in person in Dubai, UAE, or live online on Gulf Standard Time. The fee is quoted in AED as the course, with any broker balance left out. Training starts from AED 1,500. A <Link href="/free-demo">free demo</Link> is the way to see the hour before you compare a quote. How to judge a course with the same checks, written from Dubai, is <Link href="/best-forex-course-dubai">how to judge a forex course in Dubai</Link>. The topic lists are on <Link href="/courses">forex trading courses in Dubai</Link>.
+              A search for the best forex trading course in Abu Dhabi is a comparison, not a campus. Equity Fin Academy does not run a classroom in the capital, and this page does not call the academy the single choice in the UAE. Four checks are enough before you enquire. The teacher is named. Here that is Gopi Chandran. The syllabus is written, and it is the same two tracks as in Dubai. The place is honest: in person in Dubai, UAE, or live online on Gulf Standard Time. The fee is quoted in AED as the course, with any broker balance left out. Training starts from AED 2,000. A <Link href="/free-demo">free demo</Link> is the way to see the hour before you compare a quote. How to judge a course with the same checks, written from Dubai, is <Link href="/best-forex-course-dubai">how to judge a forex course in Dubai</Link>. The topic lists are on <Link href="/courses">forex trading courses in Dubai</Link>.
             </p>
             <p>
               If the chart you care about is a share, an index, or gold, say so. That work is the <Link href="/stock-market-course-dubai">stock market course in Dubai</Link>, on the same platform, not a second school in Abu Dhabi. If the numbers you would discuss cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">when a private hour is the right room</Link>. If you need to separate living costs from a learning sleeve before you book, read <Link href="/blog-personal-capital-map-before-forex-dubai">the personal capital map</Link>.
@@ -159,7 +159,7 @@ export default function ForexCourseAbuDhabiPage() {
 
             <h2>What to send if you are writing from Abu Dhabi</h2>
             <p>
-              Private mentorship for a professional week in the capital, as distinct from this drive-or-online choice, is <Link href="/blog-private-forex-mentorship-abu-dhabi">private forex mentorship in Abu Dhabi</Link>. Family offices and investors who need a learning balance kept apart from capital that already has a job should read <Link href="/blog-forex-training-family-office-abu-dhabi">forex training for family offices and investors in Abu Dhabi</Link>. Tell the academy you are in Abu Dhabi, whether you want to drive to Dubai or study online, and whether you want a group seat or a private lesson. Name the track: Basic to Intermediate, or Advanced Institutional Strategies if you already read structure. Private and group training starts from AED 1,500. A <Link href="/free-demo">free demo class</Link> shows the teaching before you choose. Ask for the next time that fits on Gulf Standard Time. Evening classes are often after 7pm, which is 7pm in Abu Dhabi as well as Dubai. WhatsApp is{" "}
+              Private mentorship for a professional week in the capital, as distinct from this drive-or-online choice, is <Link href="/blog-private-forex-mentorship-abu-dhabi">private forex mentorship in Abu Dhabi</Link>. Family offices and investors who need a learning balance kept apart from capital that already has a job should read <Link href="/blog-forex-training-family-office-abu-dhabi">forex training for family offices and investors in Abu Dhabi</Link>. Tell the academy you are in Abu Dhabi, whether you want to drive to Dubai or study online, and whether you want a group seat or a private lesson. Name the track: Basic to Intermediate, or Advanced Institutional Strategies if you already read structure. Private and group training starts from AED 2,000. A <Link href="/free-demo">free demo class</Link> shows the teaching before you choose. Ask for the next time that fits on Gulf Standard Time. Evening classes are often after 7pm, which is 7pm in Abu Dhabi as well as Dubai. WhatsApp is{" "}
               <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">+971 55 904 7030</a>. The form is on the <Link href="/contact">contact page</Link>.
             </p>
             <p>

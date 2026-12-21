@@ -16,7 +16,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-private-forex-mentorship-hour-dubai";
 const headline = "What a Private One-to-One Forex Mentorship Hour in Dubai Contains";
 const description =
-  "What one private forex mentorship hour in Dubai contains with Gopi Chandran at Equity Fin Academy: your question, one MetaTrader 5 chart, and the note you leave with. Free demo. From AED 1,500.";
+  "What one private forex mentorship hour in Dubai contains with Gopi Chandran at Equity Fin Academy: your question, one MetaTrader 5 chart, and the note you leave with. Free demo. From AED 2,000.";
 
 const hourFaq = [
   {
@@ -47,7 +47,7 @@ const whatsapp = whatsappHref(
 );
 
 export const metadata = pageMetadata({
-  title: "Private Forex Mentorship Hour in Dubai | Free Demo, from AED 1,500",
+  title: "Private Forex Mentorship Hour in Dubai | Free Demo, from AED 2,000",
   description,
   keywords:
     "private forex mentorship Dubai, one to one forex mentorship Dubai, VIP forex mentorship Dubai, executive forex coaching Dubai, forex trading course Dubai",

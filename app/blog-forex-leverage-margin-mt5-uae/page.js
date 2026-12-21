@@ -136,7 +136,7 @@ export default function ForexLeverageMarginPost() {
                 <Link href="/blog-forex-position-sizing-high-capital-uae">position sizing for a high-capital account</Link>. A class in Dubai can check the line you wrote. It cannot choose the loss for you. Book that check as a{" "}
                 <Link href="/free-demo">free demo</Link> or on the{" "}
                 <Link href="/courses">courses page</Link>, and send the symbol from{" "}
-                <Link href="/contact">contact</Link>. Training starts from AED 1,500. The broker balance is a separate amount.
+                <Link href="/contact">contact</Link>. Training starts from AED 2,000. The broker balance is a separate amount.
               </p>
 
               <AcademyLinks lead="The live class that can check the line with you is the" />

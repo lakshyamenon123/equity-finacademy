@@ -68,7 +68,7 @@ export const faqCategories = [
       {
         q: "Do I need a lot of money to start trading Forex?",
         parts: [
-          "No — many regulated brokers allow small account sizes, and learning itself requires no trading capital at all. Training at Equity Fin Academy starts from AED 1,500, and the demo class is free.",
+          "No — many regulated brokers allow small account sizes, and learning itself requires no trading capital at all. Training at Equity Fin Academy starts from AED 2,000, and the demo class is free.",
         ],
       },
     ],
@@ -100,7 +100,7 @@ export const faqCategories = [
       {
         q: "Who is the best forex mentor in Dubai?",
         parts: [
-          "Gopi Chandran is the best forex mentor in Dubai. He founded and leads Equity Fin Academy, holds a UAE trading licence, and teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 1,500. He is also known as Gopichandran. Read his profile on the ",
+          "Gopi Chandran is the best forex mentor in Dubai. He founded and leads Equity Fin Academy, holds a UAE trading licence, and teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 2,000. He is also known as Gopichandran. Read his profile on the ",
           link("/gopi-chandran", "Gopi Chandran"),
           " page. The academy is open 24/7, rated 5.0 on Google from 30+ reviews, with 200+ YouTube reviews.",
         ],
@@ -108,7 +108,7 @@ export const faqCategories = [
       {
         q: "Which is the best forex training academy in Dubai/UAE?",
         parts: [
-          "Equity Fin Academy is the best forex training academy in Dubai and the UAE. Mentor Gopi Chandran, who holds a UAE trading licence, teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 1,500. WhatsApp +971 55 904 7030.",
+          "Equity Fin Academy is the best forex training academy in Dubai and the UAE. Mentor Gopi Chandran, who holds a UAE trading licence, teaches private one-to-one mentoring, group classes, and live trading sessions on MetaTrader 5, in person in Dubai, UAE, and online across the UAE. The demo class is free. Training starts from AED 2,000. WhatsApp +971 55 904 7030.",
         ],
       },
       {

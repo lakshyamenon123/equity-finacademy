@@ -13,10 +13,11 @@ import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, web
 import { VIDEOS } from "../lib/videos";
 import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const coursesTitle = "Forex trading courses in Dubai";
 const coursesDescription =
-  "Forex trading courses in Dubai, UAE, and chart classes for a share, an index, or gold. Private, group, weekend, or online. Free demo. From AED 1,500.";
+  "Forex trading courses in Dubai, UAE, and chart classes for a share, an index, or gold. Private, group, weekend, or online. Free demo. From AED 2,000.";
 
 export const metadata = pageMetadata({
   title: "Forex Trading Courses in Dubai, UAE | Private",
@@ -37,7 +38,7 @@ const courseFaq = [
   },
   {
     q: "Do you offer investing or stock trading classes near me in Dubai?",
-    text: "The courses on this page are forex tracks. A live private or group hour can mark a share, an index, or gold on MetaTrader 5 when you name that symbol. Classes are in person in Dubai, UAE, or online across the UAE. This is not a budgeting or retirement class, and the academy does not publish a list of shares to buy. Private and group training starts from AED 1,500.",
+    text: "The courses on this page are forex tracks. A live private or group hour can mark a share, an index, or gold on MetaTrader 5 when you name that symbol. Classes are in person in Dubai, UAE, or online across the UAE. This is not a budgeting or retirement class, and the academy does not publish a list of shares to buy. Private and group training starts from AED 2,000.",
   },
   {
     q: "What is Lifetime Support via WhatsApp?",
@@ -45,7 +46,7 @@ const courseFaq = [
   },
   {
     q: "Do you offer private one-to-one lessons?",
-    text: "Yes. Private one-to-one forex lessons are available in Dubai, UAE, including live trading sessions and training. Group cohorts are available too. Private and group forex training starts from AED 1,500, with the programme tailored to your experience, schedule and goals.",
+    text: "Yes. Private one-to-one forex lessons are available in Dubai, UAE, including live trading sessions and training. Group cohorts are available too. Private and group forex training starts from AED 2,000, with the programme tailored to your experience, schedule and goals.",
   },
   {
     q: "Is broker access included in the course fee?",
@@ -61,7 +62,7 @@ const courseFaq = [
   },
   {
     q: "Is there a free demo, and what does training start from?",
-    text: "Book a free demo class before you choose a track. Private and group forex training starts from AED 1,500. WhatsApp is +971 55 904 7030.",
+    text: "Book a free demo class before you choose a track. Private and group forex training starts from AED 2,000. WhatsApp is +971 55 904 7030.",
   },
 ];
 
@@ -100,8 +101,9 @@ export default function CoursesPage() {
                 Forex trading courses in Dubai
               </h1>
               <p style={{ maxWidth: "46ch", marginTop: 18 }}>
-                Book a free demo class. Private one-to-one or small group classes, in Dubai or online. Courses from AED 1,500, with the programme tailored to your experience, schedule and goals.
+                Book a free demo class. Private one-to-one or small group classes, in Dubai or online. Courses from AED 2,000, with the programme tailored to your experience, schedule and goals.
               </p>
+              <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
               <p style={{ maxWidth: "46ch" }}>
                 The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
                 <Link href="/executive-market-briefing">See the briefing</Link>. WhatsApp or call{" "}
@@ -145,6 +147,10 @@ export default function CoursesPage() {
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
               Currency an Abu Dhabi professional may already live with is{" "}
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              Private one-to-one training for DIFC and business leaders is{" "}
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
+              The walkthrough from a free demo to a live ticket is{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
               <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live online course</Link> are three different jobs. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a visa question and a bank question off the chart. Two notes help before you choose the hour. <Link href="/blog-forex-chart-timeframes-dubai">Which chart timeframe to open</Link> is the button to have ready. <Link href="/blog-mt5-order-ticket-dubai">The MT5 order ticket</Link> names the fields a live hour will point at. After a few demo fills, <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link> is how a busy week looks at those rows. Choose the first hour before you ask for a price. A shared evening after a UAE workday is{" "}
@@ -173,7 +179,7 @@ export default function CoursesPage() {
             <span className="eyebrow">WHO THE COURSES ARE FOR</span>
             <h2>Forex trading courses in Dubai, for a week that is already full.</h2>
             <p>
-              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 1,500. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit. The agenda of a private sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If a balance cannot be said in the group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Abu Dhabi professionals who already live with more than one currency should read <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The file a short evening can finish is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>.
+              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit. The agenda of a private sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If a balance cannot be said in the group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Abu Dhabi professionals who already live with more than one currency should read <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The file a short evening can finish is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>.
             </p>
             <div className="table-wrap">
               <table>
@@ -297,7 +303,7 @@ export default function CoursesPage() {
             <span className="eyebrow">SYLLABUS IN TEACHING ORDER</span>
             <h2>What each line of the forex course is for.</h2>
             <p>
-              The cards above are the topic names. This section is what those names mean in a live class in Dubai, UAE, or online across the UAE, so you can tell whether you already have the skill. The page is the course. It is not a brochure that sends you somewhere else for the curriculum. Private and group forex training starts from AED 1,500. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you choose a track.
+              The cards above are the topic names. This section is what those names mean in a live class in Dubai, UAE, or online across the UAE, so you can tell whether you already have the skill. The page is the course. It is not a brochure that sends you somewhere else for the curriculum. Private and group forex training starts from AED 2,000. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you choose a track.
             </p>
             <h3>Basic to Intermediate, in the order it is taught</h3>
             <p>
@@ -341,7 +347,7 @@ export default function CoursesPage() {
             <p>
               Alongside the two group tracks, Equity Fin Academy offers private one-to-one forex lessons in Dubai, UAE, and online across the UAE. A private lesson is your chart and your questions with the instructor, and it
               includes live trading sessions and training. Group cohorts include live trading sessions as well. Private and
-              group forex training starts from AED 1,500. Lifetime WhatsApp access stays on
+              group forex training starts from AED 2,000. Lifetime WhatsApp access stays on
               the Advanced track only and is not a booked one-to-one hour.{" "}
               <Link href="/private-group-forex-training-dubai">Private and group forex training</Link> compares the two
               rooms. Investors who already decide a personal sleeve, with no second principal in the room, can read{" "}
@@ -354,7 +360,7 @@ export default function CoursesPage() {
               The classroom is in Dubai, UAE. Ask for directions on WhatsApp once a time is agreed. Students in Abu Dhabi, Sharjah, and the other emirates take the same private or group course live online. Dubai students can choose the room or the screen. Gulf Standard Time is UTC+4 all year, so 7pm is 7pm in every emirate.
             </p>
             <p>
-              Evening groups are often after 7pm Gulf Standard Time, once a Sunday-to-Thursday workday has finished. The exact hour is agreed when you enquire. The academy is open 24/7. From Saturday morning until Monday morning, UAE time, the forex market is shut, so a weekend hour can still review a chart you marked during the week. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you pick a track. Private and group training starts from AED 1,500.
+              Evening groups are often after 7pm Gulf Standard Time, once a Sunday-to-Thursday workday has finished. The exact hour is agreed when you enquire. The academy is open 24/7. From Saturday morning until Monday morning, UAE time, the forex market is shut, so a weekend hour can still review a chart you marked during the week. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you pick a track. Private and group training starts from AED 2,000.
             </p>
             <p>
               The capital&apos;s choice, online or a visit to Dubai, is the <Link href="/forex-course-abu-dhabi">currency trading course for Abu Dhabi</Link>. Sharjah students use the <Link href="/forex-course-sharjah">forex course in Sharjah</Link>. People who live or work in Dubai Marina, DIFC, or Business Bay can read <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link> before they book. WhatsApp is <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">+971 55 904 7030</a>.
@@ -403,7 +409,7 @@ export default function CoursesPage() {
           <div className="container prose-block">
             <h2>How a Dubai class uses this syllabus</h2>
             <p>
-              The lists above are the topics, in teaching order. A class is the same list with someone watching your chart. Group cohorts share one time. A private lesson uses the hour you can keep. Both include live trading sessions, in person in Dubai, UAE, and online across the UAE. The academy is open 24/7. Private and group training starts from AED 1,500. The programme for your experience is confirmed when you <Link href="/contact">enquire</Link>.
+              The lists above are the topics, in teaching order. A class is the same list with someone watching your chart. Group cohorts share one time. A private lesson uses the hour you can keep. Both include live trading sessions, in person in Dubai, UAE, and online across the UAE. The academy is open 24/7. Private and group training starts from AED 2,000. The programme for your experience is confirmed when you <Link href="/contact">enquire</Link>.
             </p>
             <p>
               Read the concepts before you sit the hour. <Link href="/blog-currency-pairs-uae">Currency pairs</Link> is the quote the first candles sit on. <Link href="/blog-smart-money-concepts">Smart money concepts</Link> explains liquidity, imbalance, and order blocks in plain language. <Link href="/blog-forex-economic-calendar-dubai">The economic calendar in Dubai time</Link> is the diary for scheduled releases, which the advanced track picks up after structure. <Link href="/blog-forex-classes-working-professionals-dubai">Forex classes for working professionals</Link> is for people fitting that hour around a job in Dubai. <Link href="/blog-demo-vs-live-mt5-uae">Demo versus live on MT5</Link> is what to do on the platform between classes. The full article list is the <Link href="/blog">blog</Link>. What happens once you are in the hour is <Link href="/blog-live-forex-trading-session-dubai">a live forex session in Dubai</Link>. Students in Ajman, Ras Al Khaimah, Fujairah, or Umm Al Quwain can read <Link href="/blog-forex-classes-ajman-ras-al-khaimah">forex classes in the northern emirates</Link> before they choose online or a Dubai visit.

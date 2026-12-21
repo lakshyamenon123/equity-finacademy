@@ -214,7 +214,7 @@ export default function PrivateForexRoutineTravelWeekPost() {
                 &quot;I will be in London from Monday to Friday. EUR/USD, demo. Thursday 7pm Gulf Standard Time, online, in a room with the door shut. I have checked that hour against the clock in London. The question is the last swing I marked before I flew. Same learning amount. Please quote the fee in AED if this sitting is not already arranged. I am not changing the symbol.&quot; Change the city, the symbol, and the time so the lines are true. Do not write the local hour from memory if you have not checked a clock.
               </p>
               <p>
-                Private and group training starts from AED 1,500. The figure for the hour you named is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate.
+                Private and group training starts from AED 2,000. The figure for the hour you named is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

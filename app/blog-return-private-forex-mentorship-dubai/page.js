@@ -274,7 +274,7 @@ export default function ReturnPrivateMentorshipPost() {
                 <a href={whatsapp} target="_blank" rel="noopener noreferrer">
                   WhatsApp +971 55 904 7030
                 </a>
-                . The academy is open 24/7. Private and group training starts from AED 1,500. The figure for the format you named is quoted when you ask. A <Link href="/free-demo">free demo</Link> is a look at the teaching if you would rather see the hour before you restart a longer seat. The school, as mentorship rather than as a return, is{" "}
+                . The academy is open 24/7. Private and group training starts from AED 2,000. The figure for the format you named is quoted when you ask. A <Link href="/free-demo">free demo</Link> is a look at the teaching if you would rather see the hour before you restart a longer seat. The school, as mentorship rather than as a return, is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>

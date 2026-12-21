@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-choose-forex-mentor-gold-xauusd-dubai";
 const headline = "How to Choose the Best Forex Mentor in Dubai for Gold (XAUUSD) Trading";
 const description =
-  "How to choose a forex mentor in Dubai when the chart is gold (XAUUSD): six questions, a private hour, and what Equity Fin Academy actually teaches. Free demo. From AED 1,500.";
+  "How to choose a forex mentor in Dubai when the chart is gold (XAUUSD): six questions, a private hour, and what Equity Fin Academy actually teaches. Free demo. From AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
@@ -39,7 +39,7 @@ const postSchema = articleSchema({
 const goldMentorFaq = [
   {
     q: "Who teaches gold at Equity Fin Academy?",
-    text: "Gopi Chandran teaches gold (XAUUSD) and forex at Equity Fin Academy in Dubai, UAE. He is the founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Gold is taught inside the two forex tracks on MetaTrader 5, in a private one-to-one hour or a small group, in Dubai or online across the UAE. There is no separate gold diploma. A demo class is free. Training starts from AED 1,500.",
+    text: "Gopi Chandran teaches gold (XAUUSD) and forex at Equity Fin Academy in Dubai, UAE. He is the founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Gold is taught inside the two forex tracks on MetaTrader 5, in a private one-to-one hour or a small group, in Dubai or online across the UAE. There is no separate gold diploma. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "Is a gold mentor in Dubai a different course from a forex mentor?",
@@ -92,7 +92,7 @@ export default function ChooseForexMentorGoldPost() {
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. He holds a UAE trading licence. He worked in financial
                 institutions, and now trades full time and teaches students. He trades gold and forex on MetaTrader 5
                 and hosts the Equity Global YouTube channel. Private one-to-one lessons and group classes run in person
-                in Dubai, UAE, and live online across the UAE. Training starts from AED 1,500. The demo class is free.
+                in Dubai, UAE, and live online across the UAE. Training starts from AED 2,000. The demo class is free.
                 What the class marks on gold, as a course rather than as a hiring test, is{" "}
                 <Link href="/blog-gold-xauusd-course-dubai">the XAUUSD class note</Link>. The general questions about
                 any mentor, before the symbol is gold, are in{" "}
@@ -154,7 +154,7 @@ export default function ChooseForexMentorGoldPost() {
                 </li>
                 <li>
                   <strong>Is there a free demo before the fee?</strong> The{" "}
-                  <Link href="/free-demo">demo class is free</Link>. Training, if you continue, starts from AED 1,500.
+                  <Link href="/free-demo">demo class is free</Link>. Training, if you continue, starts from AED 2,000.
                   Ask for the quote in AED for a private hour or a group seat. The course fee and any broker balance
                   are separate. You open the account yourself.
                 </li>

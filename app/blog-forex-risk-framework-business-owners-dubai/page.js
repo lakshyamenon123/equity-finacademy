@@ -140,7 +140,7 @@ export default function ForexRiskFrameworkBusinessOwnersPost() {
                 </table>
               </div>
               <p>
-                The course fee is a separate payment. It is quoted in AED when you ask. Private and group forex training starts from AED 1,500, and the programme for your schedule is confirmed when you enquire. The fee is not part of the learning balance, and it is not a deposit at a broker. What a quote includes is on <Link href="/pricing">pricing</Link>.
+                The course fee is a separate payment. It is quoted in AED when you ask. Private and group forex training starts from AED 2,000, and the programme for your schedule is confirmed when you enquire. The fee is not part of the learning balance, and it is not a deposit at a broker. What a quote includes is on <Link href="/pricing">pricing</Link>.
               </p>
               <p>
                 The framework decides, before the ticket opens, which dirhams are allowed to be there and when the week is already finished. If the learning balance is still a feeling rather than a number, stay on a demo. What a demo will not show you is in <Link href="/blog-demo-vs-live-mt5-uae">demo versus live on MT5</Link>.

@@ -36,7 +36,7 @@ const afterFaq = [
   },
   {
     q: "Can I book the next hour in these fifteen minutes?",
-    text: "You can send the time you can keep, and ask for the fee in AED. Do not invent a weekly seat you will miss. Name a private or group preference, Dubai or online, and one symbol. Training starts from AED 1,500. The figure for your format is quoted when you enquire.",
+    text: "You can send the time you can keep, and ask for the fee in AED. Do not invent a weekly seat you will miss. Name a private or group preference, Dubai or online, and one symbol. Training starts from AED 2,000. The figure for your format is quoted when you enquire.",
   },
 ];
 

@@ -17,10 +17,10 @@ const whatsapp = whatsappHref(
 );
 
 const pageDescription =
-  "Stock market course in Dubai for shares, indices, and gold. Private 1:1 or a group, in Dubai or online. Book a free demo class. Training from AED 1,500.";
+  "Stock market course in Dubai, UAE: shares, indices, and gold. Private 1:1 or a group. Book a free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai | Free Demo, 1:1 or Group",
+  title: "Stock Market Course Dubai | Free Demo from AED 2,000",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -50,7 +50,7 @@ const pageFaq = [
   },
   {
     q: "Are these stock market and investing classes in Dubai?",
-    text: "Yes. This page is that class. Private or group, in person in Dubai, UAE, or live online across the UAE on Gulf Standard Time. Shares, indices, and gold are marked on MetaTrader 5 alongside forex. A free demo is available before you choose a track. Training starts from AED 1,500. WhatsApp is +971 55 904 7030.",
+    text: "Yes. This page is that class. Private or group, in person in Dubai, UAE, or live online across the UAE on Gulf Standard Time. Shares, indices, and gold are marked on MetaTrader 5 alongside forex. A free demo is available before you choose a track. Training starts from AED 2,000. WhatsApp is +971 55 904 7030.",
   },
 ];
 
@@ -79,7 +79,7 @@ export default function StockMarketCourseDubaiPage() {
               Stock market course in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
-              A stock market course in Dubai should name the chart you will mark and the person who will correct it. Searches for stock market courses in Dubai, and for investing classes in the city, reach this page. There is one course to book. Equity Fin Academy teaches that chart work in person in Dubai, UAE, and online across the UAE on Gulf Standard Time. Private and group classes start from AED 1,500. Stocks, indices, and gold are marked on MetaTrader 5, alongside forex, in a live group class or a private lesson. If the search was stock trading classes nearby, the longer note is{" "}
+              A stock market course in Dubai should name the chart you will mark and the person who will correct it. Searches for stock market courses in Dubai, and for investing classes in the city, reach this page. There is one course to book. Equity Fin Academy teaches that chart work in person in Dubai, UAE, and online across the UAE on Gulf Standard Time. Private and group classes start from AED 2,000. Stocks, indices, and gold are marked on MetaTrader 5, alongside forex, in a live group class or a private lesson. If the search was stock trading classes nearby, the longer note is{" "}
               <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link>. The first weeks of study, before you enquire, are in{" "}
               <Link href="/blog-stock-market-course-dubai-first-weeks">what a stock market course in Dubai should cover first</Link>. How a private hour, a group, a weekend, and an online seat compare, including the fee quote, is{" "}
               <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>.
@@ -186,7 +186,7 @@ export default function StockMarketCourseDubaiPage() {
 
             <h2>What to send when you ask for a seat</h2>
             <p>
-              WhatsApp {SITE.telephoneDisplay} or open the chat. Say whether the first chart should be a stock, an index, gold, or a forex pair. Say private or group. Say whether you have used a chart before. Private and group classes start from AED 1,500. The programme for your experience is confirmed in the reply. A <Link href="/free-demo">free demo class</Link> is available before you choose a track. What changes a quote is written out on the{" "}
+              WhatsApp {SITE.telephoneDisplay} or open the chat. Say whether the first chart should be a stock, an index, gold, or a forex pair. Say private or group. Say whether you have used a chart before. Private and group classes start from AED 2,000. The programme for your experience is confirmed in the reply. A <Link href="/free-demo">free demo class</Link> is available before you choose a track. What changes a quote is written out on the{" "}
               <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link> page, and what each track includes is on <Link href="/pricing">pricing</Link>.
             </p>
             <p>

@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-evaluate-private-forex-mentor-dubai";
 const headline = "How to Evaluate a Private Forex Mentor in Dubai: Questions and the First Session";
 const description =
-  "Questions to ask a private forex mentor in Dubai, and what the first session should include, before you book a longer seat. From AED 1,500.";
+  "Questions to ask a private forex mentor in Dubai, and what the first session should include, before you book a longer seat. From AED 2,000.";
 
 const mentorEvalFaq = [
   {
@@ -35,7 +35,7 @@ const mentorEvalFaq = [
   },
   {
     q: "How much does a private hour cost, and is the demo free?",
-    text: "Training at Equity Fin Academy starts from AED 1,500. The fee for a private hour or a group seat is quoted in AED when you enquire. A demo class with Gopi Chandran is free. WhatsApp +971 55 904 7030.",
+    text: "Training at Equity Fin Academy starts from AED 2,000. The fee for a private hour or a group seat is quoted in AED when you enquire. A demo class with Gopi Chandran is free. WhatsApp +971 55 904 7030.",
   },
 ];
 
@@ -194,7 +194,7 @@ export default function EvaluatePrivateForexMentorPost() {
                 The topic order is on the <Link href="/courses">courses page</Link>: Basic to Intermediate, then Advanced Institutional Strategies. A private hour stays on the chart you brought. A group hour follows that list with other students. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Students join from Downtown Dubai, Business Bay, DIFC, Dubai Marina, Palm Jumeirah, and Abu Dhabi. There is no separate campus in each district and no fee that changes with the neighbourhood. Ask for directions after a time is agreed.
               </p>
               <p>
-                Training starts from AED 1,500. The quote for the private hour or the group seat is given in AED when you ask, and it names the format. A demo class is free. The course fee and any broker balance are separate. You open any trading account yourself. The academy does not take the password. Practical sessions use StarTrader on MetaTrader 5.
+                Training starts from AED 2,000. The quote for the private hour or the group seat is given in AED when you ask, and it names the format. A demo class is free. The course fee and any broker balance are separate. You open any trading account yourself. The academy does not take the password. Practical sessions use StarTrader on MetaTrader 5.
               </p>
               <p>
                 Currency you may already live with, before a trading account is discussed, is{" "}

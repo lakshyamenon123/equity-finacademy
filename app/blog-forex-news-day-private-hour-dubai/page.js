@@ -187,7 +187,7 @@ export default function ForexNewsDayPrivateHourPost() {
                 <a href={whatsapp} target="_blank" rel="noopener noreferrer">
                   WhatsApp +971 55 904 7030
                 </a>
-                . The academy is open 24/7. Private and group training starts from AED 1,500. The figure for the format you named is quoted when you ask. A <Link href="/free-demo">free demo</Link> is a look at the teaching if you have not sat the hour before. The school, as mentorship, is{" "}
+                . The academy is open 24/7. Private and group training starts from AED 2,000. The figure for the format you named is quoted when you ask. A <Link href="/free-demo">free demo</Link> is a look at the teaching if you have not sat the hour before. The school, as mentorship, is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
 

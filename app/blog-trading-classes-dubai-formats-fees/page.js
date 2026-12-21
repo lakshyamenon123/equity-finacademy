@@ -14,12 +14,12 @@ import PostCta from "../components/PostCta";
 const path = "/blog-trading-classes-dubai-formats-fees";
 const headline = "Trading Classes in Dubai: How to Compare Formats and Fees Honestly";
 const description =
-  "Trading classes in Dubai, UAE: private, group, weekend, or online, for forex, a share, or gold. What a fee quote in AED should list. From AED 1,500.";
+  "Trading classes in Dubai, UAE: private, group, weekend, or online, for forex, a share, or gold. What a fee quote in AED should list. From AED 2,000.";
 
 const formatFaq = [
   {
     q: "What do trading classes in Dubai cost at Equity Fin Academy?",
-    text: "Training starts from AED 1,500. The figure that applies to you is quoted in AED when you enquire, after you name the format: private, group, weekend, or online. This page does not print a menu of prices. A broker balance is not part of the course fee.",
+    text: "Training starts from AED 2,000. The figure that applies to you is quoted in AED when you enquire, after you name the format: private, group, weekend, or online. This page does not print a menu of prices. A broker balance is not part of the course fee.",
   },
   {
     q: "Is a weekend class the same syllabus as a weekday evening?",
@@ -91,7 +91,7 @@ export default function TradingClassesDubaiFormatsFeesPost() {
               <p>
                 Equity Fin Academy teaches in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. The teacher is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. The topic order is on the{" "}
-                <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The amount for the seat you want is quoted when you enquire. If you want to see the teaching before that quote becomes a booking, use the{" "}
+                <Link href="/courses">courses page</Link>. Training starts from AED 2,000. The amount for the seat you want is quoted when you enquire. If you want to see the teaching before that quote becomes a booking, use the{" "}
                 <Link href="/free-demo">free demo class</Link>.
               </p>
 
@@ -152,7 +152,7 @@ export default function TradingClassesDubaiFormatsFeesPost() {
                 <li>The amount in AED, and that it is the course fee. A broker balance is a separate transfer you make yourself.</li>
               </ol>
               <p>
-                Training starts from AED 1,500. That sentence is a floor, not a quote for every format. A private hour and a group seat are different amounts of the teacher&apos;s time. The page that explains how fees are discussed is{" "}
+                Training starts from AED 2,000. That sentence is a floor, not a quote for every format. A private hour and a group seat are different amounts of the teacher&apos;s time. The page that explains how fees are discussed is{" "}
                 <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link>, and the short version is{" "}
                 <Link href="/pricing">pricing</Link>. Neither page is a checkout. You still ask.
               </p>

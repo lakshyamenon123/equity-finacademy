@@ -16,7 +16,7 @@ import EquitiCta from "./components/EquitiCta";
 export const metadata = pageMetadata({
   title: "Forex & Trading Classes in Dubai, UAE",
   description:
-    "Forex, investing, and stock trading classes in Dubai, UAE. Private or group, in the room or online. Book a free demo. Training from AED 1,500.",
+    "Forex, investing, and stock trading classes in Dubai, UAE. Private or group, in the room or online. Book a free demo. Training from AED 2,000.",
   keywords:
     "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
   path: "/",
@@ -44,7 +44,7 @@ export default function HomePage() {
               <h1 className="hero-display">Forex Training Academy in Dubai</h1>
               <p className="hero-sub">
                 Book a free demo class with mentor Gopi Chandran. Private one-to-one or small group classes, in Dubai or
-                online. Courses from AED 1,500.
+                online. Courses from AED 2,000.
               </p>
               <p className="hero-sub">
                 The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
@@ -170,7 +170,7 @@ export default function HomePage() {
               <Link href="/blog-one-symbol-private-forex-hour-dubai">one symbol for the private hour</Link> is how the chart is chosen.
             </p>
             <p>
-              The topic order is on <Link href="/courses">the courses page</Link>. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you choose a track. Private and group training starts from AED 1,500. The fee for your format is quoted when you ask, on <Link href="/contact">the contact page</Link>.
+              The topic order is on <Link href="/courses">the courses page</Link>. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you choose a track. Private and group training starts from AED 2,000. The fee for your format is quoted when you ask, on <Link href="/contact">the contact page</Link>.
             </p>
             <p>
               If you are still choosing the teacher,{" "}
@@ -190,6 +190,21 @@ export default function HomePage() {
               If the words you used were wealth growth, write{" "}
               <Link href="/blog-risk-budget-forex-wealth-growth-dubai">a risk budget before forex sits beside wealth</Link>{" "}
               before the chart is discussed.
+              Private one-to-one training for DIFC and business leaders is{" "}
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
+              The walkthrough from a free demo to a live ticket is{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+            </p>
+            <p>
+              Before a private booking, three notes answer the questions that usually come first.{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link>{" "}
+              is the list of currencies you may already live with, before a trading account.{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link>{" "}
+              is the agenda after you sit down.{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">
+                Private or group, when the numbers stay private
+              </Link>{" "}
+              is the room when a balance cannot be said aloud.
             </p>
           </div>
         </section>

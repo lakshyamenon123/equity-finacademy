@@ -20,7 +20,7 @@ const description =
 const vipFaq = [
   {
     q: "Is a VIP programme a different syllabus, or a fee printed on this site?",
-    text: "No. VIP here means a private one-to-one hour with Gopi Chandran, on the same two forex tracks as every other student, booked around a month that cannot hold a weekly class. It is not a second curriculum, and it is not a price published by title. Training starts from AED 1,500. The fee for the hour you name is quoted in AED when you enquire.",
+    text: "No. VIP here means a private one-to-one hour with Gopi Chandran, on the same two forex tracks as every other student, booked around a month that cannot hold a weekly class. It is not a second curriculum, and it is not a price published by title. Training starts from AED 2,000. The fee for the hour you name is quoted in AED when you enquire.",
   },
   {
     q: "I can keep a private hour every two weeks. Is this the same note?",
@@ -185,7 +185,7 @@ export default function VipMonthlyForexProgrammePost() {
                 &quot;I can keep one private hour this month, Thursday 8pm Gulf Standard Time, online from Abu Dhabi, EUR/USD, demo. The other weeks I will review the same chart or leave them blank. I have not chosen a second date.&quot; That message can be answered with a yes or with another time. &quot;VIP package&quot; cannot, because there is no second product to quote. The fee is for the hour, or for the track, that you named.
               </p>
               <p>
-                Private and group training starts from AED 1,500. The figure for a single private hour is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. The comparison of the two rooms is{" "}
+                Private and group training starts from AED 2,000. The figure for a single private hour is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. The comparison of the two rooms is{" "}
                 <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The month decides when you will look, and when you will not.
               </p>
 

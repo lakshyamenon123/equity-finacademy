@@ -362,7 +362,7 @@ function courseEntry({ id, name, description, url, topics, instanceName }) {
     teaches: topics,
     offers: {
       "@type": "Offer",
-      price: "1500",
+      price: "2000",
       priceCurrency: "AED",
       description: "Starting price",
     },
@@ -382,7 +382,7 @@ function privateCourse() {
     id: `${url}#private-course`,
     name: "Private One-to-One Forex Lessons",
     description:
-      "Private one-to-one forex lessons in Dubai, UAE, and online across the UAE, with live trading sessions and training. Private and group forex training starts from AED 1,500.",
+      "Private one-to-one forex lessons in Dubai, UAE, and online across the UAE, with live trading sessions and training. Private and group forex training starts from AED 2,000.",
     url,
     topics: ["Private one-to-one forex lessons", "Live trading sessions", "Forex training"],
     instanceName: "Private one-to-one lesson",

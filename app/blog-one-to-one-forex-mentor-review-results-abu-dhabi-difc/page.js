@@ -175,7 +175,7 @@ export default function ReviewResultsMentorPost() {
                 If the file says &quot;no plan&quot;, the useful work may be to point at one swing and to name where a written line would have sat. That is a lesson. It is not a verdict on your job in DIFC or in Abu Dhabi. If the counts are mostly stops moved after entry, the hour stays on those tickets. It does not open a second symbol to change the subject.
               </p>
               <p>
-                Training starts from AED 1,500. The quote for this private hour is given in AED when you ask, and it names the format. The course fee and any broker balance are separate. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. What you should be able to see in the teaching, once a demo is the next step, stays in the teaching-process note. What to carry into a first sitting, if this is that sitting, is{" "}
+                Training starts from AED 2,000. The quote for this private hour is given in AED when you ask, and it names the format. The course fee and any broker balance are separate. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. What you should be able to see in the teaching, once a demo is the next step, stays in the teaching-process note. What to carry into a first sitting, if this is that sitting, is{" "}
                 <Link href="/blog-one-to-one-forex-classes-dubai">how to prepare for one-to-one forex classes</Link>.
               </p>
 

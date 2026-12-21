@@ -15,7 +15,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-trading-journal-system-dubai";
 const headline = "A Trading Journal System for Busy Professionals in Dubai";
 const description =
-  "A trading journal system for busy professionals in Dubai: one file, five columns, a twelve-minute evening, and a check against MetaTrader 5. Private mentorship from AED 1,500.";
+  "A trading journal system for busy professionals in Dubai: one file, five columns, a twelve-minute evening, and a check against MetaTrader 5. Private mentorship from AED 2,000.";
 
 const journalFaq = [
   {
@@ -48,7 +48,7 @@ const journalFaq = [
   },
   {
     q: "Do I need a finished journal before a free demo class?",
-    text: "No. If a few rows already exist, copy the symbol and one sentence into the booking so the hour opens the chart you mean. If the file is empty, say so. The free demo shows how a class is taught. It does not grade a journal, and it is not the paid course. Training starts from AED 1,500 when you enrol.",
+    text: "No. If a few rows already exist, copy the symbol and one sentence into the booking so the hour opens the chart you mean. If the file is empty, say so. The free demo shows how a class is taught. It does not grade a journal, and it is not the paid course. Training starts from AED 2,000 when you enrol.",
   },
   {
     q: "What is the evening journal framework on this page?",
@@ -116,7 +116,7 @@ export default function TradingJournalSystemPost() {
                 The words inside a single row are already on{" "}
                 <Link href="/blog-forex-trading-plan-uae">how to write a forex trading plan and journal</Link>. The meeting you hold with those rows, once, is{" "}
                 <Link href="/blog-forex-performance-review-dubai">a weekly forex performance review</Link>. Stay here for the container: where it lives, what a short evening is allowed to finish, and what you carry into a private hour with{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link> at Equity Fin Academy. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Training starts from AED 1,500. A demo class is free.
+                <Link href="/gopi-chandran">Gopi Chandran</Link> at Equity Fin Academy. Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Training starts from AED 2,000. A demo class is free.
               </p>
 
               <h2 id="evening-framework">The evening journal framework</h2>
@@ -203,7 +203,7 @@ export default function TradingJournalSystemPost() {
                 <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai for executives</Link>.
                 How a self-directed investor compares a private hour with a small group, including the fee, is in{" "}
                 <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
-                The classroom for both is Dubai, UAE. Training starts from AED 1,500. A demo class is free.
+                The classroom for both is Dubai, UAE. Training starts from AED 2,000. A demo class is free.
               </p>
 
               <h2>A worked week you can copy</h2>
@@ -455,7 +455,7 @@ export default function TradingJournalSystemPost() {
                 After the demo, the same twelve minutes still apply. The four lines immediately after a paid private sitting are{" "}
                 <Link href="/blog-after-private-forex-lesson-dubai">the fifteen minutes after a private forex lesson</Link>. The words inside a single row, when you have more time than twelve minutes, are{" "}
                 <Link href="/blog-forex-trading-plan-uae">a forex trading plan and journal</Link>. The weekly meeting with the rows is{" "}
-                <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link>. The shared syllabus, if you want a group seat rather than a file read, is on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. Ask for the fee in AED for the format you named.
+                <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link>. The shared syllabus, if you want a group seat rather than a file read, is on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. Ask for the fee in AED for the format you named.
               </p>
 
               <h2>Ask for the file to be read with you</h2>

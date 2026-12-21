@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-best-forex-trading-course-abu-dhabi";
 const headline = "How to Judge the Best Forex Trading Course in Abu Dhabi";
 const description =
-  "How Abu Dhabi executives and investors can judge a forex trading course: private 1:1, online, or a group. Classroom in Dubai, UAE. Free demo. From AED 1,500.";
+  "How Abu Dhabi executives and investors can judge a forex trading course: private 1:1, online, or a group. Classroom in Dubai, UAE. Free demo. From AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
@@ -39,7 +39,7 @@ const postSchema = articleSchema({
 const abuDhabiCourseFaq = [
   {
     q: "Is the best forex trading course in Abu Dhabi taught in the capital?",
-    text: "Equity Fin Academy does not run a classroom in Abu Dhabi. In-person classes are in Dubai, UAE. Abu Dhabi executives and investors take the same course live online on Gulf Standard Time, or they visit the Dubai classroom. The mentor is Gopi Chandran. A demo class is free. Training starts from AED 1,500.",
+    text: "Equity Fin Academy does not run a classroom in Abu Dhabi. In-person classes are in Dubai, UAE. Abu Dhabi executives and investors take the same course live online on Gulf Standard Time, or they visit the Dubai classroom. The mentor is Gopi Chandran. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "Should an Abu Dhabi professional choose private 1:1, online, or a group?",
@@ -93,7 +93,7 @@ export default function BestForexTradingCourseAbuDhabiPost() {
                 rank. <Link href="/gopi-chandran">Gopi Chandran</Link> is the founder and lead mentor. He holds a UAE
                 trading licence. He worked in financial institutions, and now trades full time and teaches students.
                 Private one-to-one lessons and group classes are taught in person in Dubai, UAE, and live online across
-                the UAE, including Abu Dhabi, on Gulf Standard Time. Training starts from AED 1,500. The demo class is
+                the UAE, including Abu Dhabi, on Gulf Standard Time. Training starts from AED 2,000. The demo class is
                 free. The city page for the same decision, written as the drive or the screen, is{" "}
                 <Link href="/forex-course-abu-dhabi">a forex trading course for Abu Dhabi</Link>. The school checklist,
                 written from Dubai, is{" "}
@@ -155,7 +155,7 @@ export default function BestForexTradingCourseAbuDhabiPost() {
                   replace the study, the online seat is the honest choice.
                 </li>
                 <li>
-                  <strong>A free demo exists before a longer fee.</strong> Training starts from AED 1,500. The figure
+                  <strong>A free demo exists before a longer fee.</strong> Training starts from AED 2,000. The figure
                   for a private hour or a group seat is quoted when you name the format. The{" "}
                   <Link href="/free-demo">demo class is free</Link>. Use it to hear the teaching before you compare a
                   quote.
@@ -283,7 +283,7 @@ export default function BestForexTradingCourseAbuDhabiPost() {
                 The published offer is short, and it is the same offer a reader in Dubai Marina, DIFC, or Business Bay
                 would read. Gopi Chandran teaches. The two tracks are public. In-person classes are in Dubai, UAE.
                 Online classes use the same instructor on Gulf Standard Time. Private one-to-one and group are both
-                real bookings. Training starts from AED 1,500. The demo class is free. The academy is open 24/7.
+                real bookings. Training starts from AED 2,000. The demo class is free. The academy is open 24/7.
                 WhatsApp is +971 55 904 7030. Directions, if you visit, are sent after a time is agreed. The public
                 location on this site is Dubai, UAE.
               </p>

@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-risk-budget-forex-wealth-growth-dubai";
 const headline = "A Risk Budget Before Forex Is Added to Wealth You Want to Grow";
 const description =
-  "Five lines before forex sits beside wealth you already manage in Dubai or the UAE. A course does not grow a portfolio. From AED 1,500.";
+  "Five lines before forex sits beside wealth you already manage in Dubai or the UAE. A course does not grow a portfolio. From AED 2,000.";
 
 const budgetFaq = [
   {
@@ -163,7 +163,7 @@ export default function RiskBudgetWealthPost() {
                 <Link href="/blog-forex-course-stocks-property-investors-dubai">a forex course when you already hold stocks and property</Link>.
               </p>
               <p>
-                Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Students join from Downtown Dubai, Business Bay, DIFC, Dubai Marina, Palm Jumeirah, and Abu Dhabi. There is no campus in each district. Training starts from AED 1,500. The quote for a private hour or a group seat is given in AED when you ask. The course fee and the sleeve are different transfers. You open any broker account yourself.
+                Classes are in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. Students join from Downtown Dubai, Business Bay, DIFC, Dubai Marina, Palm Jumeirah, and Abu Dhabi. There is no campus in each district. Training starts from AED 2,000. The quote for a private hour or a group seat is given in AED when you ask. The course fee and the sleeve are different transfers. You open any broker account yourself.
               </p>
 
               <h2>What to send</h2>

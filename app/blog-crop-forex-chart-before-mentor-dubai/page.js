@@ -214,7 +214,7 @@ export default function CropForexChartBeforeMentor() {
                 <Link href="/blog-primary-and-fallback-forex-hour-dubai">a primary hour and a fallback</Link>. Do not use the screenshot to move the time. Do not send a second symbol because the first crop took effort. The topic order, whenever you sit, is on the <Link href="/courses">courses page</Link>. A private hour stays on your chart. A group hour follows that list with other students, and a group does not need this image at all.
               </p>
               <p>
-                Training starts from AED 1,500. The figure for a private hour is quoted when you ask. How that quote is discussed is on{" "}
+                Training starts from AED 2,000. The figure for a private hour is quoted when you ask. How that quote is discussed is on{" "}
                 <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link>. What the form stores is on the <Link href="/privacy">privacy page</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>. A <Link href="/free-demo">free demo class</Link> can happen before any chart is sent. The wider relationship is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. The catalogue of the other notes is the <Link href="/blog">blog</Link>.
               </p>

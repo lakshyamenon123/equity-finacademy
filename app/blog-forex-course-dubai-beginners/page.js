@@ -15,9 +15,9 @@ const path = "/blog-forex-course-dubai-beginners";
 const headline = "Forex Course in Dubai for Beginners: What to Expect";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Dubai for Beginners | Free Demo, from AED 1,500",
+  title: "Forex Course in Dubai for Beginners | Free Demo, from AED 2,000",
   description:
-    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 1,500.",
+    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 2,000.",
   keywords:
     "forex course Dubai for beginners, forex classes for beginners Dubai, what to expect forex course, group forex training classes Dubai, forex classes near me Dubai",
   path,
@@ -27,7 +27,7 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 1,500.",
+    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 2,000.",
   path,
   datePublished: "2026-10-23",
   dateModified: "2026-12-18",
@@ -178,7 +178,7 @@ export default function BeginnersCoursePost() {
                 <Link href="/blog-first-private-forex-lesson-dubai">your first private lesson in Dubai</Link>.
               </p>
               <p>
-                Courses start from AED 1,500. Ask for the fee in AED for the track and the format you named. The
+                Courses start from AED 2,000. Ask for the fee in AED for the track and the format you named. The
                 inclusions are on <Link href="/pricing">pricing</Link>. The course fee and any money at a broker are
                 separate payments. A beginner cohort does
                 not remove that loss. It decides the order in which you meet the subject.
