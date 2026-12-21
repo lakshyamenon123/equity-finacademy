@@ -1,6 +1,8 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/blog-private-one-to-one-forex-training-difc-dubai", label: "Private 1:1 forex training for DIFC leaders" },
+  { href: "/blog-forex-course-dubai-free-demo-to-live-trading", label: "Forex course Dubai: free demo to live trading" },
   { href: "/blog-choose-forex-mentor-gold-xauusd-dubai", label: "Choose a forex mentor for gold (XAUUSD)" },
   { href: "/blog-q1-2027-forex-learning-roadmap-dubai-executives", label: "Q1 2027 forex roadmap for Dubai executives" },
   { href: "/blog-trading-journal-system-dubai", label: "Trading journal system for a busy week" },

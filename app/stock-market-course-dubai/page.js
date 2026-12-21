@@ -17,10 +17,10 @@ const whatsapp = whatsappHref(
 );
 
 const pageDescription =
-  "Stock market course in Dubai for shares, indices, and gold. Private 1:1 or a group, in Dubai or online. Book a free demo class. Training from AED 1,500.";
+  "Stock market course in Dubai, UAE: shares, indices, and gold. Private 1:1 or a group. Book a free demo on WhatsApp. Training from AED 1,500.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai | Free Demo, 1:1 or Group",
+  title: "Stock Market Course Dubai | Free Demo from AED 1,500",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",

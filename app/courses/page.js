@@ -13,6 +13,7 @@ import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, web
 import { VIDEOS } from "../lib/videos";
 import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const coursesTitle = "Forex trading courses in Dubai";
 const coursesDescription =
@@ -102,6 +103,7 @@ export default function CoursesPage() {
               <p style={{ maxWidth: "46ch", marginTop: 18 }}>
                 Book a free demo class. Private one-to-one or small group classes, in Dubai or online. Courses from AED 1,500, with the programme tailored to your experience, schedule and goals.
               </p>
+              <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
               <p style={{ maxWidth: "46ch" }}>
                 The 3 December 2026 Executive Market Briefing has been held. The next date is confirmed on WhatsApp.{" "}
                 <Link href="/executive-market-briefing">See the briefing</Link>. WhatsApp or call{" "}
@@ -145,6 +147,10 @@ export default function CoursesPage() {
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
               Currency an Abu Dhabi professional may already live with is{" "}
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              Private one-to-one training for DIFC and business leaders is{" "}
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
+              The walkthrough from a free demo to a live ticket is{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
               <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live online course</Link> are three different jobs. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a visa question and a bank question off the chart. Two notes help before you choose the hour. <Link href="/blog-forex-chart-timeframes-dubai">Which chart timeframe to open</Link> is the button to have ready. <Link href="/blog-mt5-order-ticket-dubai">The MT5 order ticket</Link> names the fields a live hour will point at. After a few demo fills, <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link> is how a busy week looks at those rows. Choose the first hour before you ask for a price. A shared evening after a UAE workday is{" "}

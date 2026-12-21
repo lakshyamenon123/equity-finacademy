@@ -190,6 +190,21 @@ export default function HomePage() {
               If the words you used were wealth growth, write{" "}
               <Link href="/blog-risk-budget-forex-wealth-growth-dubai">a risk budget before forex sits beside wealth</Link>{" "}
               before the chart is discussed.
+              Private one-to-one training for DIFC and business leaders is{" "}
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
+              The walkthrough from a free demo to a live ticket is{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+            </p>
+            <p>
+              Before a private booking, three notes answer the questions that usually come first.{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link>{" "}
+              is the list of currencies you may already live with, before a trading account.{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link>{" "}
+              is the agenda after you sit down.{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">
+                Private or group, when the numbers stay private
+              </Link>{" "}
+              is the room when a balance cannot be said aloud.
             </p>
           </div>
         </section>

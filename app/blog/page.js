@@ -20,6 +20,33 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-private-one-to-one-forex-training-difc-dubai",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+        <path d="M15 8h5M17.5 5.5v5" />
+      </>
+    ),
+    cat: "Private",
+    title: "Private One-to-One Forex Training in Dubai for DIFC & Business Leaders",
+    desc: "How executives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, and Abu Dhabi book a private hour. Free demo. From AED 1,500.",
+    time: "12 min read",
+  },
+  {
+    href: "/blog-forex-course-dubai-free-demo-to-live-trading",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "Course",
+    title: "Forex Course in Dubai: From Your Free Demo Class to Confident Live Trading",
+    desc: "What happens in a free demo, how private and group seats differ, how scheduling works, and training from AED 1,500.",
+    time: "12 min read",
+  },
+  {
     href: "/blog-best-forex-mentor-dubai-executives",
     icon: (
       <>
@@ -1509,7 +1536,7 @@ export default function BlogIndexPage() {
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
             <p>
-              <Link href="/blog-best-forex-mentor-dubai-executives">How to choose a forex mentor in Dubai for executives</Link> is the test of a live teacher, a free demo, and a week you can keep. <Link href="/blog-best-forex-training-academy-uae-investors">A practical guide to a forex training academy in the UAE</Link> compares a private hour with a small group for investors who already manage their own capital. <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">How to choose a forex mentor in Dubai for gold (XAUUSD)</Link> is the test when the chart is already gold. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 forex learning roadmap for Dubai executives</Link> is January to March, not a weekly diary. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is the file those hours write into: one place, five columns, and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account.
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">Private one-to-one forex training in Dubai for DIFC and business leaders</Link> is the booking when the week already lives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, or Abu Dhabi. <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">From your free demo class to confident live trading</Link> is the walkthrough of the demo, the two seats, the timetable, and the fee from AED 1,500. <Link href="/blog-best-forex-mentor-dubai-executives">How to choose a forex mentor in Dubai for executives</Link> is the test of a live teacher, a free demo, and a week you can keep. <Link href="/blog-best-forex-training-academy-uae-investors">A practical guide to a forex training academy in the UAE</Link> compares a private hour with a small group for investors who already manage their own capital. <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">How to choose a forex mentor in Dubai for gold (XAUUSD)</Link> is the test when the chart is already gold. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 forex learning roadmap for Dubai executives</Link> is January to March, not a weekly diary. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is the file those hours write into: one place, five columns, and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account.
             </p>
             <p>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai">How to compare one-to-one forex mentors on a first call</Link> is the sheet you fill twice before a demo. <Link href="/blog-evaluate-private-forex-mentor-dubai">How to evaluate a private forex mentor in Dubai</Link> is the questions for one person, and what the first session should include. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account. <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">Executive forex coaching for business owners in Business Bay and Downtown Dubai</Link> is the hour when the company already sits in one of those two districts. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
@@ -1521,7 +1548,7 @@ export default function BlogIndexPage() {
               <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> separates a residency question, a bank transfer, and a learning account. It is education. It is not legal or tax advice. <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and online courses in Dubai</Link> gives each format one job before you pay. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals in Dubai</Link> is one file a short evening can finish. <Link href="/blog-forex-tax-record-keeping-uae">Forex record-keeping habits for UAE traders</Link> is a different folder: broker statements you could hand an adviser. That page is education. It is not tax advice. <Link href="/blog-forex-risk-framework-business-owners-dubai">A forex risk framework for business owners in Dubai</Link> is the weekly loss line a company week is not allowed to rewrite.               <Link href="/blog-executive-forex-study-schedule-dubai">How to fit forex learning around a busy executive schedule</Link> is the choice between a weekend one-to-one review and a weekday evening hour. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> keeps a learning amount apart from capital that already has a job.
             </p>
             <p>
-              <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list of currencies you may already live with, before a trading account. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-mt5-order-ticket-dubai">The MetaTrader 5 order ticket</Link> is the window that hour will point at. If the constraint is a rota, read <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link> before you promise a weekly seat.
+              Before a private booking, three notes answer the questions that usually come first. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list of currencies you may already live with, before a trading account. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-mt5-order-ticket-dubai">The MetaTrader 5 order ticket</Link> is the window that hour will point at. If the constraint is a rota, read <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for doctors, engineers and bankers</Link> before you promise a weekly seat.
             </p>
             <p>
               <Link href="/blog-forex-position-sizing-high-capital-uae">Position sizing for a high-capital account</Link> is the volume you type after a learning slice is written in dirhams. <Link href="/blog-forex-broker-due-diligence-uae">A forex broker checklist for UAE residents</Link> is what to read before that slice is deposited.

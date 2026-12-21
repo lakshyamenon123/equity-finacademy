@@ -14,6 +14,7 @@ import {
   webPageSchema,
 } from "../lib/schema";
 import { SITE } from "../lib/site";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/best-forex-academy-dubai";
 const title =
   "How to Choose the Best Forex Academy in Dubai | Equity Fin Academy";
@@ -66,6 +67,14 @@ const guideFaq = [
   {
     q: "Who teaches if I book Equity Fin Academy?",
     text: "Gopi Chandran teaches. He is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. Private one-to-one mentoring and group classes are both with him, in person in Dubai or online on Gulf Standard Time. A demo class is free. Training starts from AED 1,500.",
+  },
+  {
+    q: "Who is the best forex mentor in Dubai if I book this academy?",
+    text: "Gopi Chandran is the mentor. He founded Equity Fin Academy and leads the lessons in Dubai, UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. He hosts the YouTube channel Equity Global. Private one-to-one mentoring and small-group classes are both with him. A demo class is free. Training starts from AED 1,500. WhatsApp is +971 55 904 7030. This is a factual description of who teaches here, not a ranking of other schools.",
+  },
+  {
+    q: "Is Equity Fin Academy the best forex academy in Dubai?",
+    text: "This page does not publish a ranking. It publishes the checks a professional week can use: a named mentor, a readable syllabus, private one-to-one and a group as real bookings, live MetaTrader 5 sessions, a timetable that can move, and a free demo before a fee. Equity Fin Academy, led by Gopi Chandran in Dubai, UAE, publishes those facts. Training starts from AED 1,500. The demo class is free.",
   },
 ];
 export default function BestForexAcademyDubaiPage() {
@@ -120,6 +129,7 @@ export default function BestForexAcademyDubaiPage() {
               finance colleague. This page is the checklist for that
               conversation. Use it on any academy, including Equity Fin Academy.{" "}
             </p>{" "}
+            <BookDemoWhatsApp message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />{" "}
           </div>{" "}
         </section>{" "}
         <section className="tight">
@@ -414,7 +424,11 @@ export default function BestForexAcademyDubaiPage() {
               Executives comparing a private mentor can read{" "}
               <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
               Self-directed investors comparing the school can read{" "}
-              <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.{" "}
+              <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
+              Private one-to-one training for DIFC and business leaders is{" "}
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
+              The walkthrough from a free demo to a live ticket is{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.{" "}
             </p>{" "}
             <h3>A syllabus you can read</h3>{" "}
             <p>
