@@ -110,7 +110,7 @@ export default function PalmEmiratesHillsBusinessBayPost() {
                 <Link href="/private-group-forex-training-dubai">private and group training in Dubai</Link>. The topic lists are the <Link href="/courses">course tracks</Link>.
               </p>
               <p>
-                Private and group training starts from AED 1,500. The programme is confirmed when you ask. It is not printed by district. What a quote includes is on <Link href="/pricing">pricing</Link>. A busy professional week, written without these three places, is{" "}
+                Private and group training starts from AED 2,000. The programme is confirmed when you ask. It is not printed by district. What a quote includes is on <Link href="/pricing">pricing</Link>. A busy professional week, written without these three places, is{" "}
                 <Link href="/blog-forex-classes-working-professionals-dubai">forex classes for working professionals in Dubai</Link>.
               </p>
 

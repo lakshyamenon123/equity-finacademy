@@ -24,7 +24,7 @@ const marinaFaq = [
   },
   {
     q: "Do Marina and JLT have a different fee?",
-    text: "No. Private and group training starts from AED 1,500. The fee for the hour you name is quoted in AED when you enquire. The district does not print a second price.",
+    text: "No. Private and group training starts from AED 2,000. The fee for the hour you name is quoted in AED when you enquire. The district does not print a second price.",
   },
   {
     q: "I work in DIFC and live in the Marina. Which note is this?",
@@ -201,7 +201,7 @@ export default function PrivateForexTrainingDubaiMarinaJltPost() {
                 Ask for a <Link href="/free-demo">free demo class</Link>, or a one-to-one meeting with Gopi, when you want to see the teaching before you reserve the hour. Name Marina or JLT, Dubai or online, and the time you can keep. Ask for the fee in AED. A demo is a look at the teaching. It is not a drive across the city disguised as a trial.
               </p>
               <p>
-                Private and group training starts from AED 1,500. The figure for the hour you named is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate.
+                Private and group training starts from AED 2,000. The figure for the hour you named is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate.
               </p>
               <p>
                 Use the chat on this site, the <Link href="/contact">contact form</Link>, or{" "}

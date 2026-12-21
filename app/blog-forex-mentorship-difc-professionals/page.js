@@ -96,7 +96,7 @@ export default function DifcForexMentorshipPost() {
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. The classroom is in Dubai, UAE. The same hour is taught live online on Gulf Standard Time.
               </p>
               <p>
-                Premium, on this site, means a private one-to-one hour that can sit around a full professional week. It is not a second syllabus, and it is not a price printed by district. Private and group training starts from AED 1,500. The programme is confirmed when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. The geography of Downtown Dubai, Business Bay, DIFC, Dubai Marina, and Palm Jumeirah, including the drive, is a different note:{" "}
+                Premium, on this site, means a private one-to-one hour that can sit around a full professional week. It is not a second syllabus, and it is not a price printed by district. Private and group training starts from AED 2,000. The programme is confirmed when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>. The geography of Downtown Dubai, Business Bay, DIFC, Dubai Marina, and Palm Jumeirah, including the drive, is a different note:{" "}
                 <Link href="/blog-executive-forex-study-schedule-dubai">how a full week places the private hour</Link>. Stay here for the work itself.
               </p>
 

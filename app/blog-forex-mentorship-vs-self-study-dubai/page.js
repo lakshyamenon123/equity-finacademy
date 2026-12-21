@@ -28,7 +28,7 @@ const formatFaq = [
   },
   {
     q: "When is a private mentor worth booking instead of the group?",
-    text: "Book the group when you are new and you want candles, structure, and risk in a shared order. Book a private hour when you already have rows to read, or when you know you will not speak in a group. Many people do the group first and add a private hour later. The fee for either seat is quoted in AED when you enquire. Courses start from AED 1,500.",
+    text: "Book the group when you are new and you want candles, structure, and risk in a shared order. Book a private hour when you already have rows to read, or when you know you will not speak in a group. Many people do the group first and add a private hour later. The fee for either seat is quoted in AED when you enquire. Courses start from AED 2,000.",
   },
   {
     q: "Can I mix the three paths in the same month?",
@@ -98,7 +98,7 @@ export default function MentorshipVsSelfStudyPost() {
               <p>
                 At Equity Fin Academy the live teaching is two tracks, in person in Dubai, UAE, and online across the UAE. The teacher is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. The sequence is on the <Link href="/courses">courses page</Link>. A{" "}
-                <Link href="/free-demo">free demo class</Link> is the way to see the hour before you choose a longer seat. Courses start from AED 1,500. The fee for the seat you want is quoted in AED when you enquire.
+                <Link href="/free-demo">free demo class</Link> is the way to see the hour before you choose a longer seat. Courses start from AED 2,000. The fee for the seat you want is quoted in AED when you enquire.
               </p>
 
               <h2>Give each path one job</h2>
@@ -228,7 +228,7 @@ export default function MentorshipVsSelfStudyPost() {
 
               <h2>Money, stated plainly</h2>
               <p>
-                Self-study on this website is free: the articles and the public videos. A live course and a private hour are paid. Courses start from AED 1,500. What changes the quote is the track and the format, written on{" "}
+                Self-study on this website is free: the articles and the public videos. A live course and a private hour are paid. Courses start from AED 2,000. What changes the quote is the track and the format, written on{" "}
                 <Link href="/pricing">pricing</Link> and on{" "}
                 <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link>. Ask for the number in AED when you enquire. Do not treat a higher fee as proof of a better result, and do not treat a free video as proof that you do not need correction.
               </p>

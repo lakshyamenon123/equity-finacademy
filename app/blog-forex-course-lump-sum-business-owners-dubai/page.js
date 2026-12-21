@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-forex-course-lump-sum-business-owners-dubai";
 const headline = "A Forex Course for Dubai Business Owners with a Lump Sum to Allocate";
 const description =
-  "A one-page split before a forex course in Dubai: commitments, the course fee, and a learning balance from one sum. From AED 1,500.";
+  "A one-page split before a forex course in Dubai: commitments, the course fee, and a learning balance from one sum. From AED 2,000.";
 
 const lumpFaq = [
   {
@@ -27,7 +27,7 @@ const lumpFaq = [
   },
   {
     q: "Does the course require me to deposit the rest of the sum with a broker?",
-    text: "No. The course fee and any broker balance are separate. Training starts from AED 1,500, and the figure for a private hour or a group seat is quoted in AED when you ask. The learning balance on this page can be zero. You can study on a demo.",
+    text: "No. The course fee and any broker balance are separate. Training starts from AED 2,000, and the figure for a private hour or a group seat is quoted in AED when you ask. The learning balance on this page can be zero. You can study on a demo.",
   },
   {
     q: "The money has not arrived yet. Can I still book?",
@@ -124,7 +124,7 @@ export default function LumpSumForexCoursePost() {
                     <tr>
                       <td>Course fee</td>
                       <td>Leave this blank until the academy quotes the format you asked for, in AED.</td>
-                      <td>A broker deposit. Training starts from AED 1,500. That is a starting point, not the quote for your hour.</td>
+                      <td>A broker deposit. Training starts from AED 2,000. That is a starting point, not the quote for your hour.</td>
                     </tr>
                     <tr>
                       <td>Learning balance</td>
@@ -161,7 +161,7 @@ export default function LumpSumForexCoursePost() {
                     </tr>
                     <tr>
                       <td>Course fee</td>
-                      <td>Blank. You will ask for a private hour or a group seat. The published starting point is AED 1,500. The quote names the format.</td>
+                      <td>Blank. You will ask for a private hour or a group seat. The published starting point is AED 2,000. The quote names the format.</td>
                     </tr>
                     <tr>
                       <td>Learning balance</td>

@@ -188,7 +188,7 @@ export default function OneSymbolPrivateHourPost() {
                 <a href={whatsapp} target="_blank" rel="noopener noreferrer">
                   WhatsApp +971 55 904 7030
                 </a>
-                . The academy is open 24/7. The classroom is in Dubai, UAE. The marketing pages do not print a floor or a building name. Ask for directions on WhatsApp after a time is agreed. Private and group training starts from AED 1,500. The figure for your format is quoted when you ask. The offer, as mentorship, is{" "}
+                . The academy is open 24/7. The classroom is in Dubai, UAE. The marketing pages do not print a floor or a building name. Ask for directions on WhatsApp after a time is agreed. Private and group training starts from AED 2,000. The figure for your format is quoted when you ask. The offer, as mentorship, is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>

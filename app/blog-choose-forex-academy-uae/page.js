@@ -132,7 +132,7 @@ export default function ChooseAcademyPost() {
 
               <h2>6. The fee is explainable</h2>
               <p>
-                Courses start from AED 1,500. The fee for a particular seat is quoted in AED when you enquire, because
+                Courses start from AED 2,000. The fee for a particular seat is quoted in AED when you enquire, because
                 the track and the format change the number. You should still be able to see what the fee buys.{" "}
                 <Link href="/pricing">Pricing</Link> lists the inclusions: live instruction in Dubai, the syllabus,
                 practical sessions on StarTrader, and lifetime WhatsApp access for questions on the advanced track after

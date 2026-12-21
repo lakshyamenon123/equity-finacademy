@@ -118,7 +118,7 @@ export default function GroupOrPrivateQuestionPost() {
               </p>
               <p>
                 How fees differ between a private hour and a group seat is{" "}
-                <Link href="/blog-trading-classes-dubai-formats-fees">how to compare formats and fees</Link>. This page does not print a price. Training starts from AED 1,500. The figure for the room you named is quoted when you ask. The offer, as two formats rather than as a sentence, is{" "}
+                <Link href="/blog-trading-classes-dubai-formats-fees">how to compare formats and fees</Link>. This page does not print a price. Training starts from AED 2,000. The figure for the room you named is quoted when you ask. The offer, as two formats rather than as a sentence, is{" "}
                 <Link href="/private-group-forex-training-dubai">private and group forex training in Dubai</Link>.
               </p>
 

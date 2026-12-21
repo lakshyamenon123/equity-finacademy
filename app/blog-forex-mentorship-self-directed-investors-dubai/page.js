@@ -179,7 +179,7 @@ export default function SelfDirectedInvestorMentorshipPost() {
               <p>
                 The mentorship offer, written as a course rather than as this decision, is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. Private and group rooms are compared on{" "}
-                <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Training starts from AED 1,500. The figure for the format you name is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>.
+                <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Training starts from AED 2,000. The figure for the format you name is quoted when you ask. What a quote includes is on <Link href="/pricing">pricing</Link>.
               </p>
 
               <h2>A message that can be answered</h2>

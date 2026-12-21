@@ -19,7 +19,7 @@ const description =
 const premiumFaq = [
   {
     q: "Does premium mean a higher price?",
-    text: "On this page, premium means the programme is specific: a named teacher, a written order of topics, and a live hour on your chart. It does not mean a luxury label. Training starts from AED 1,500. The quote for the format you want is given in AED when you enquire.",
+    text: "On this page, premium means the programme is specific: a named teacher, a written order of topics, and a live hour on your chart. It does not mean a luxury label. Training starts from AED 2,000. The quote for the format you want is given in AED when you enquire.",
   },
   {
     q: "Should a premium programme manage my portfolio?",
@@ -95,7 +95,7 @@ export default function PremiumForexProgrammeDubaiPost() {
               <p>
                 Equity Fin Academy teaches in person in Dubai, UAE, and live online across the UAE. The teacher is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. Forex trading courses here are two tracks, written on the{" "}
-                <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The quote for a private hour or a group seat is given when you enquire. A{" "}
+                <Link href="/courses">courses page</Link>. Training starts from AED 2,000. The quote for a private hour or a group seat is given when you enquire. A{" "}
                 <Link href="/free-demo">free demo class</Link> is the way to watch the teaching before that quote becomes a month.
               </p>
 

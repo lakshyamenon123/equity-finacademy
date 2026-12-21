@@ -15,7 +15,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-forex-classes-near-me-dubai";
 const headline = "Forex Classes Near Me in Dubai: What to Check Before You Visit";
 const description =
-  "Forex classes near you in Dubai, UAE. Private or group, in the room or online. Book a free demo before you travel. Training from AED 1,500.";
+  "Forex classes near you in Dubai, UAE. Private or group, in the room or online. Book a free demo before you travel. Training from AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 

@@ -48,7 +48,7 @@ const recordsFaq = [
   },
   {
     q: "Should I bring the statement folder to a free demo class?",
-    text: "No. A free demo is a look at how a live hour is taught, on a practice chart. Name the symbol you want opened, and say whether you are starting or already marking swings. Leave the statements, the password, and any filing question at home. The folder is for an adviser who already knows the entity. The demo is not that meeting, and it is not the paid course. Training starts from AED 1,500 when you enrol.",
+    text: "No. A free demo is a look at how a live hour is taught, on a practice chart. Name the symbol you want opened, and say whether you are starting or already marking swings. Leave the statements, the password, and any filing question at home. The folder is for an adviser who already knows the entity. The demo is not that meeting, and it is not the paid course. Training starts from AED 2,000 when you enrol.",
   },
 ];
 
@@ -313,7 +313,7 @@ export default function ForexTaxRecordKeepingPost() {
               <h2>A free demo looks at a chart, not at the folder</h2>
               <p>
                 Book a <Link href="/free-demo">free demo class</Link> when you want to see how a live hour is taught. Bring one symbol and one question about that chart. Do not attach March. A private hour after you enrol can still refuse the year of PDFs. The agenda of a paid sitting is{" "}
-                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. The two tracks are on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The figure for your format is quoted when you enquire. The broker balance is a separate amount, and this page does not tell you how to treat it.
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. The two tracks are on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. The figure for your format is quoted when you enquire. The broker balance is a separate amount, and this page does not tell you how to treat it.
               </p>
 
               <h2>Bring the chart, and leave the folder at home</h2>

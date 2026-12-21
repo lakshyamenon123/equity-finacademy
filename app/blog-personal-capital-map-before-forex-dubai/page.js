@@ -181,7 +181,7 @@ export default function PersonalCapitalMapPost() {
                 The course fee and the amount at a broker are different transfers. You write the learning amount before the platform opens.
               </p>
               <p>
-                The course fee and the sleeve are different transfers. Training starts from AED 1,500. The figure for a private hour or a group seat is quoted in AED when you enquire. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself if you choose to. The academy does not move the sleeve.
+                The course fee and the sleeve are different transfers. Training starts from AED 2,000. The figure for a private hour or a group seat is quoted in AED when you enquire. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself if you choose to. The academy does not move the sleeve.
               </p>
 
               <h2>What to send</h2>

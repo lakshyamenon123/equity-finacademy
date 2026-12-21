@@ -17,7 +17,7 @@ const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
 export const metadata = pageMetadata({
   title: "Best Forex Training Academy in the UAE: How to Judge",
   description:
-    "How to judge the best forex training academy in the UAE. Equity Fin Academy, led by Gopi Chandran, teaches private 1:1 and group classes in Dubai or online. Free demo. From AED 1,500.",
+    "How to judge the best forex training academy in the UAE. Equity Fin Academy, led by Gopi Chandran, teaches private 1:1 and group classes in Dubai or online. Free demo. From AED 2,000.",
   keywords:
     "forex training academy UAE, forex course UAE, forex academy UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah",
   path,
@@ -46,11 +46,11 @@ const pageFaq = [
   },
   {
     q: "Who is the mentor at Equity Fin Academy?",
-    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, in Dubai and online across the UAE. A demo class is free. Training starts from AED 1,500.",
+    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, in Dubai and online across the UAE. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "Can I book a private one-to-one forex mentor from outside Dubai?",
-    text: "Yes. A private hour with Gopi Chandran can be online on Gulf Standard Time from Abu Dhabi, Sharjah, or any other emirate, or in person in Dubai, UAE. It is one student and one chart. It is not a thinner class because you are outside Dubai. WhatsApp +971 55 904 7030. The demo class is free. Training starts from AED 1,500.",
+    text: "Yes. A private hour with Gopi Chandran can be online on Gulf Standard Time from Abu Dhabi, Sharjah, or any other emirate, or in person in Dubai, UAE. It is one student and one chart. It is not a thinner class because you are outside Dubai. WhatsApp +971 55 904 7030. The demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "How do I start?",
@@ -185,7 +185,7 @@ export default function ForexTrainingAcademyUaePage() {
                 <strong>The time can live in a professional week.</strong> Weekday evening, weekend review, or online. January to March 2027, written as a quarter rather than as one week, is <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">a Q1 2027 roadmap for Dubai executives</Link>.
               </li>
               <li>
-                <strong>A free demo comes before a longer fee.</strong> Training starts from AED 1,500. The <Link href="/free-demo">demo class is free</Link>. Ask for the quote in AED for the format you named. The course fee and any broker balance are separate.
+                <strong>A free demo comes before a longer fee.</strong> Training starts from AED 2,000. The <Link href="/free-demo">demo class is free</Link>. Ask for the quote in AED for the format you named. The course fee and any broker balance are separate.
               </li>
             </ol>
             <p>

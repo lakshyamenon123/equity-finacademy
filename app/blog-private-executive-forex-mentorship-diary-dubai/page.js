@@ -214,7 +214,7 @@ export default function PrivateExecutiveMentorshipDiaryPost() {
               <p>
                 The six checks for the academy are on <Link href="/why-choose-us">Why Choose Us</Link>. The biography is on the <Link href="/about">About page</Link>. Questions for any teacher are in{" "}
                 <Link href="/blog-choose-forex-mentor-dubai">how to choose a forex mentor in Dubai</Link>. The academy is rated 5.0 on Google from 30+ reviews, and more than 2,000 students have trained through Equity Global and live classes. Those figures describe the school. They do not describe the next hour on your chart. Read the listing from the{" "}
-                <Link href="/success-stories">reviews page</Link>. The fee is quoted in AED when you ask. Training starts from AED 1,500. What a quote includes is on <Link href="/pricing">pricing</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>.
+                <Link href="/success-stories">reviews page</Link>. The fee is quoted in AED when you ask. Training starts from AED 2,000. What a quote includes is on <Link href="/pricing">pricing</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>.
               </p>
               <p>
                 Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The calendar decides when you will look, and when you will not.

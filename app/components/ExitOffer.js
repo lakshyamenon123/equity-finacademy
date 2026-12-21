@@ -91,7 +91,7 @@ export default function ExitOffer() {
         <h2 id="exit-offer-title">A private hour, if you would like one</h2>
         <p>
           Book a free demo class with mentor Gopi Chandran. Private one-to-one or a small group, in Dubai or online.
-          Courses from AED 1,500.
+          Courses from AED 2,000.
         </p>
         <div className="cta-row">
           <Link href="/free-demo" className="btn btn-primary" onClick={() => setOpen(false)}>

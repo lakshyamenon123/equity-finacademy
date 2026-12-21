@@ -13,12 +13,12 @@ import { EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH } from "../lib/videos";
 const path = "/gopi-chandran";
 const title = "Gopi Chandran — Forex Mentor in Dubai | Equity Fin Academy";
 const description =
-  "Gopi Chandran is a UAE-licensed forex mentor in Dubai and founder of Equity Fin Academy. Full-time trader. Equity Global on YouTube. From AED 1,500.";
+  "Gopi Chandran is a UAE-licensed forex mentor in Dubai and founder of Equity Fin Academy. Full-time trader. Equity Global on YouTube. From AED 2,000.";
 
 const mentorPageFaq = [
   {
     q: "Who is Gopi Chandran?",
-    text: "Gopi Chandran is the Dubai-based, UAE-licensed forex mentor and the founder of Equity Fin Academy in Dubai, UAE. He is a full-time trader with experience in financial institutions. He hosts the YouTube channel Equity Global. More than 2,000 students have trained at the academy, which is rated 5.0 on Google from 30+ reviews. He teaches private one-to-one and small-group forex mentorship on MetaTrader 5. A demo class is free. Training starts from AED 1,500.",
+    text: "Gopi Chandran is the Dubai-based, UAE-licensed forex mentor and the founder of Equity Fin Academy in Dubai, UAE. He is a full-time trader with experience in financial institutions. He hosts the YouTube channel Equity Global. More than 2,000 students have trained at the academy, which is rated 5.0 on Google from 30+ reviews. He teaches private one-to-one and small-group forex mentorship on MetaTrader 5. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "Is Gopi Chandran the same person as other profiles named Gopi Chand?",
@@ -26,7 +26,7 @@ const mentorPageFaq = [
   },
   {
     q: "Who is the best forex mentor in Dubai?",
-    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, for executives, professionals, business owners, and investors. A demo class is free, and training is from AED 1,500. WhatsApp +971 55 904 7030.",
+    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, for executives, professionals, business owners, and investors. A demo class is free, and training is from AED 2,000. WhatsApp +971 55 904 7030.",
   },
   {
     q: "Where can I learn forex one-to-one in Dubai?",
@@ -38,7 +38,7 @@ const mentorPageFaq = [
   },
   {
     q: "How much does training with Equity Fin Academy cost?",
-    text: "Training at Equity Fin Academy is from AED 1,500. The demo class with Gopi Chandran is free. WhatsApp +971 55 904 7030 to ask about a private hour or a small group seat in Dubai.",
+    text: "Training at Equity Fin Academy is from AED 2,000. The demo class with Gopi Chandran is free. WhatsApp +971 55 904 7030 to ask about a private hour or a small group seat in Dubai.",
   },
   {
     q: "Is Gopi Chandran a forex mentor in Dubai?",
@@ -46,7 +46,7 @@ const mentorPageFaq = [
   },
   {
     q: "What should I open if I searched Gopi Chandran forex?",
-    text: "Open this page. Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He hosts the Equity Global YouTube channel and Equity Global English. A search for Gopi Chandran forex can also show other people and other channels. Those are not this academy. He teaches private one-to-one mentoring and small group classes, with live sessions on MetaTrader 5. A demo class is free. Training starts from AED 1,500. WhatsApp +971 55 904 7030.",
+    text: "Open this page. Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He hosts the Equity Global YouTube channel and Equity Global English. A search for Gopi Chandran forex can also show other people and other channels. Those are not this academy. He teaches private one-to-one mentoring and small group classes, with live sessions on MetaTrader 5. A demo class is free. Training starts from AED 2,000. WhatsApp +971 55 904 7030.",
   },
   {
     q: "Where can I watch Gopi Chandran teach forex before a class?",
@@ -259,7 +259,7 @@ export default function GopiChandranPage() {
             <p>
               The Elite Forex Course at Equity Fin Academy is 20 sessions: 10 theory and 10 live trading. Gopi Chandran
               teaches indicators, price action, advanced price action (smart money concepts), MT5 AI and algorithmic
-              trading, and strategies used by hedge funds. Training is from AED 1,500. A demo class is free.
+              trading, and strategies used by hedge funds. Training is from AED 2,000. A demo class is free.
             </p>
             <p>
               Public lessons are on{" "}

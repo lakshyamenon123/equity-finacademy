@@ -15,7 +15,7 @@ const path = "/blog-private-forex-hour-room-difc-marina-palm";
 const headline =
   "How to Set the Room for a Private Forex Hour When the Day Crosses DIFC, Downtown, Business Bay, the Marina, and Palm Jumeirah";
 const description =
-  "A private forex hour needs a closed door. What to shut in DIFC, Downtown Dubai, Business Bay, Dubai Marina, or on Palm Jumeirah before the chart opens. From AED 1,500.";
+  "A private forex hour needs a closed door. What to shut in DIFC, Downtown Dubai, Business Bay, Dubai Marina, or on Palm Jumeirah before the chart opens. From AED 2,000.";
 
 const roomFaq = [
   {
@@ -180,7 +180,7 @@ export default function PrivateForexHourRoomPost() {
 
               <h2>In person in Dubai, or online from the district</h2>
               <p>
-                Come in when you are already in Dubai for something else and the trip to the classroom is realistic that day. Take it online when the district you are in cannot offer a closed door at the start time. Both are the same teacher and the same two tracks on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The fee for a private hour is quoted in AED when you ask. It does not change because the day included DIFC, Downtown Dubai, Business Bay, Dubai Marina, or Palm Jumeirah.
+                Come in when you are already in Dubai for something else and the trip to the classroom is realistic that day. Take it online when the district you are in cannot offer a closed door at the start time. Both are the same teacher and the same two tracks on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. The fee for a private hour is quoted in AED when you ask. It does not change because the day included DIFC, Downtown Dubai, Business Bay, Dubai Marina, or Palm Jumeirah.
               </p>
               <p>
                 Practical work uses an account you open yourself, on MetaTrader 5. The course fee and any broker balance are separate. The academy does not take the login. Currency you may already live with, if that list is still mixed up with the lesson, is{" "}

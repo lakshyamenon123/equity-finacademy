@@ -16,7 +16,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-currency-exposure-abu-dhabi-professionals";
 const headline = "Currency Exposure Before a Forex Course: A Note for Abu Dhabi Professionals";
 const description =
-  "Currency exposure for Abu Dhabi professionals, before a forex course at Equity Fin Academy in Dubai. Separate money you already hold from a learning account. Free demo. From AED 1,500.";
+  "Currency exposure for Abu Dhabi professionals, before a forex course at Equity Fin Academy in Dubai. Separate money you already hold from a learning account. Free demo. From AED 2,000.";
 
 const exposureFaq = [
   {

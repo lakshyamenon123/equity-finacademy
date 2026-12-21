@@ -223,7 +223,7 @@ export default function ExecutiveForexStudySchedulePost() {
 
               <h2>The message that books the hour</h2>
               <p>
-                A usable message is short. "DIFC, online after 8pm on Tuesday, or Saturday morning if the evening is taken. Beginner. One symbol. Please quote a free demo class or the fee in AED." Change the place and the hour so they are true. "I am flexible" forces the reply to guess which meeting you will move. Private and group forex training starts from AED 1,500. The fee for the format you named is quoted when you ask.
+                A usable message is short. "DIFC, online after 8pm on Tuesday, or Saturday morning if the evening is taken. Beginner. One symbol. Please quote a free demo class or the fee in AED." Change the place and the hour so they are true. "I am flexible" forces the reply to guess which meeting you will move. Private and group forex training starts from AED 2,000. The fee for the format you named is quoted when you ask.
               </p>
               <p>
                 Ask for a <Link href="/free-demo">free demo class</Link> or a one-to-one meeting with Gopi before you choose a longer seat. Say whether you want a weekend review or a weekday evening, whether you will be in Dubai or online, and the two windows you can keep for the next fortnight. A demo is a look at the teaching. It is not a standing appointment, and it is not a review of your diary by someone else.

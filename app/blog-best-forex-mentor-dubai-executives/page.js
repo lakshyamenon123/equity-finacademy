@@ -14,12 +14,12 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 const path = "/blog-best-forex-mentor-dubai-executives";
 const headline = "How to Choose the Best Forex Mentor in Dubai for Executives and Business Owners";
 const description =
-  "How executives in DIFC, Business Bay, Downtown Dubai, and Abu Dhabi choose a private forex mentor: a live chart, a free demo, and a week you can keep. From AED 1,500.";
+  "How executives in DIFC, Business Bay, Downtown Dubai, and Abu Dhabi choose a private forex mentor: a live chart, a free demo, and a week you can keep. From AED 2,000.";
 
 const mentorFaq = [
   {
     q: "Who teaches private forex mentorship at Equity Fin Academy?",
-    text: "Gopi Chandran teaches. He is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He is a UAE-licensed, full-time trader with experience in financial institutions, and he hosts the YouTube channel Equity Global. Private one-to-one and small-group classes are in person in Dubai and live online across the UAE. A demo class is free. Training starts from AED 1,500.",
+    text: "Gopi Chandran teaches. He is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He is a UAE-licensed, full-time trader with experience in financial institutions, and he hosts the YouTube channel Equity Global. Private one-to-one and small-group classes are in person in Dubai and live online across the UAE. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "What should I test in a free demo with a forex mentor in Dubai?",
@@ -31,7 +31,7 @@ const mentorFaq = [
   },
   {
     q: "Is executive forex coaching a different course from the published tracks?",
-    text: "No. Private one-to-one, VIP, and executive are ways people ask for a private sitting with Gopi Chandran. The published tracks stay Basic to Intermediate and Advanced Institutional Strategies. There is no second syllabus and no fee printed by district. Training starts from AED 1,500. The figure for your format is quoted when you enquire.",
+    text: "No. Private one-to-one, VIP, and executive are ways people ask for a private sitting with Gopi Chandran. The published tracks stay Basic to Intermediate and Advanced Institutional Strategies. There is no second syllabus and no fee printed by district. Training starts from AED 2,000. The figure for your format is quoted when you enquire.",
   },
   {
     q: "I am in Abu Dhabi, Dubai Marina, or on Palm Jumeirah. Where is the class?",
@@ -39,7 +39,7 @@ const mentorFaq = [
   },
   {
     q: "What does one-to-one forex coaching in Dubai cost?",
-    text: "Training at Equity Fin Academy starts from AED 1,500. A demo class is free. WhatsApp +971 55 904 7030 and name private one-to-one or a small group, Dubai or online, and the hours you can keep. The fee for that format is quoted in AED.",
+    text: "Training at Equity Fin Academy starts from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030 and name private one-to-one or a small group, Dubai or online, and the hours you can keep. The fee for that format is quoted in AED.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function BestForexMentorExecutivesPost() {
               <p>
                 This note is that test. It is written for private one-to-one forex classes and for executive forex coaching in the UAE. It is not a ranking of schools. The checklist for the academy itself is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The mentor this site describes is{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>, founder of Equity Fin Academy. He teaches in Dubai, UAE, and live online across the UAE. Training starts from AED 1,500. A demo class is free.
+                <Link href="/gopi-chandran">Gopi Chandran</Link>, founder of Equity Fin Academy. He teaches in Dubai, UAE, and live online across the UAE. Training starts from AED 2,000. A demo class is free.
               </p>
 
               <h2>What to look for in a live-trading mentor</h2>
@@ -125,7 +125,7 @@ export default function BestForexMentorExecutivesPost() {
                   <strong>A time a full week can keep.</strong> Two times in Gulf Standard Time, and one time you cannot. Dubai or online. The academy is open 24/7. There is no printed weekly grid, because the hour follows the diary you named.
                 </li>
                 <li>
-                  <strong>A fee in AED, separate from a broker balance.</strong> Training starts from AED 1,500. The figure for private one-to-one or a small group is quoted when you name the format. The course fee is not a deposit at a broker.
+                  <strong>A fee in AED, separate from a broker balance.</strong> Training starts from AED 2,000. The figure for private one-to-one or a small group is quoted when you name the format. The course fee is not a deposit at a broker.
                 </li>
               </ol>
               <p>
@@ -214,7 +214,7 @@ export default function BestForexMentorExecutivesPost() {
               <p>
                 The longer comparison of the two rooms, written for investors who already manage their own capital, is{" "}
                 <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
-                The school page is the <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link> offer. Training starts from AED 1,500. Ask for the fee in AED for the format you named. WhatsApp is +971 55 904 7030.
+                The school page is the <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link> offer. Training starts from AED 2,000. Ask for the fee in AED for the format you named. WhatsApp is +971 55 904 7030.
               </p>
               <p>
                 Use the <Link href="/contact">contact page</Link> and say private or group, Dubai or online, the symbol, and two times you can keep. The public location is Dubai, UAE. Ask for directions after a time is agreed.

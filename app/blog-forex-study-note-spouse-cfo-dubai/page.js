@@ -28,7 +28,7 @@ const noteFaq = [
   },
   {
     q: "Can they see the fee before anyone enrols?",
-    text: "Training starts from AED 1,500. The quote for a private hour or a group seat is given in AED when you enquire. That quote is the course. It is not the money placed at a broker. Ask for the figure that matches the format, and forward that figure, not a guess.",
+    text: "Training starts from AED 2,000. The quote for a private hour or a group seat is given in AED when you enquire. That quote is the course. It is not the money placed at a broker. Ask for the figure that matches the format, and forward that figure, not a guess.",
   },
   {
     q: "Is this tax, legal, or investment advice for the household or the company?",
@@ -117,7 +117,7 @@ export default function ForexStudyNoteSpouseCfoPost() {
                     </tr>
                     <tr>
                       <td>What it costs</td>
-                      <td>Training starts from AED 1,500. The quote for the format is given in AED when you enquire. That number is the course.</td>
+                      <td>Training starts from AED 2,000. The quote for the format is given in AED when you enquire. That number is the course.</td>
                     </tr>
                     <tr>
                       <td>What it is not</td>
@@ -170,7 +170,7 @@ export default function ForexStudyNoteSpouseCfoPost() {
               <h2>A note you can forward</h2>
               <p>Copy this, then replace the brackets. Do not add a forecast, a password, or a screenshot of an account.</p>
               <p>
-                &quot;I am booking live forex teaching with Gopi Chandran at Equity Fin Academy. The class is in Dubai, or online on Gulf Standard Time. The course fee is quoted in AED and starts from AED 1,500. It is separate from any money at a broker. I open that account myself. The learning amount is [amount], and it is not payroll, not household spending, and not the portfolio [name] already looks after. The hour will not place trades for me and will not ask you for a login. The next sitting is [day, time]. A free demo is available before a longer seat.&quot;
+                &quot;I am booking live forex teaching with Gopi Chandran at Equity Fin Academy. The class is in Dubai, or online on Gulf Standard Time. The course fee is quoted in AED and starts from AED 2,000. It is separate from any money at a broker. I open that account myself. The learning amount is [amount], and it is not payroll, not household spending, and not the portfolio [name] already looks after. The hour will not place trades for me and will not ask you for a login. The next sitting is [day, time]. A free demo is available before a longer seat.&quot;
               </p>
               <p>
                 If the reader wants the school in its own words, send the <Link href="/about">about page</Link> and the <Link href="/gopi-chandran">mentor profile</Link>, not a thread of voice notes. The six checks before anyone pays are on <Link href="/why-choose-us">why choose this academy</Link>.

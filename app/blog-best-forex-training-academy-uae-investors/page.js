@@ -14,16 +14,16 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 const path = "/blog-best-forex-training-academy-uae-investors";
 const headline = "Best Forex Training Academy in the UAE: A Practical Guide for Self-Directed Investors";
 const description =
-  "How self-directed investors in Dubai and Abu Dhabi compare a forex training academy: private 1:1 or a small group, the two course tracks, and a free demo. From AED 1,500.";
+  "How self-directed investors in Dubai and Abu Dhabi compare a forex training academy: private 1:1 or a small group, the two course tracks, and a free demo. From AED 2,000.";
 
 const academyFaq = [
   {
     q: "What is Equity Fin Academy?",
-    text: "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. He is a UAE-licensed forex mentor and a full-time trader with experience in financial institutions. The academy teaches private one-to-one mentorship and small group classes, with live sessions on MetaTrader 5, in person in Dubai and online across the UAE. A demo class is free. Training starts from AED 1,500.",
+    text: "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. He is a UAE-licensed forex mentor and a full-time trader with experience in financial institutions. The academy teaches private one-to-one mentorship and small group classes, with live sessions on MetaTrader 5, in person in Dubai and online across the UAE. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "How do I compare a private hour with a group class?",
-    text: "Use a private hour with Gopi Chandran when the chart, the question, or a figure cannot be said in front of other students. Use a small group when you want Basic to Intermediate or Advanced Institutional Strategies in a shared order and the question is the chart. Both formats start from AED 1,500. The fee for the format you name is quoted in AED. A demo class can be either room. Say which one you are judging.",
+    text: "Use a private hour with Gopi Chandran when the chart, the question, or a figure cannot be said in front of other students. Use a small group when you want Basic to Intermediate or Advanced Institutional Strategies in a shared order and the question is the chart. Both formats start from AED 2,000. The fee for the format you name is quoted in AED. A demo class can be either room. Say which one you are judging.",
   },
   {
     q: "What should a forex course in Dubai contain before I pay?",
@@ -39,7 +39,7 @@ const academyFaq = [
   },
   {
     q: "How much does forex training cost, and is the demo free?",
-    text: "Training starts from AED 1,500. The demo class is free. Message WhatsApp +971 55 904 7030, or use the contact page, and name private one-to-one or a small group. The figure for that format is quoted when you enquire.",
+    text: "Training starts from AED 2,000. The demo class is free. Message WhatsApp +971 55 904 7030, or use the contact page, and name private one-to-one or a small group. The figure for that format is quoted when you enquire.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function BestForexTrainingAcademyInvestorsPost() {
               <p>
                 This page is the comparison you can finish in one evening. It is not a ranking. Use it on any school, including Equity Fin Academy. The longer school checklist is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>. The mentor is{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>. The topic lists are on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. A demo class is free.
+                <Link href="/gopi-chandran">Gopi Chandran</Link>. The topic lists are on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. A demo class is free.
               </p>
 
               <h2>Private 1:1 coaching or a small group</h2>
@@ -139,8 +139,8 @@ export default function BestForexTrainingAcademyInvestorsPost() {
                     </tr>
                     <tr>
                       <td>Fee</td>
-                      <td>Quoted in AED for a private hour. Training starts from AED 1,500</td>
-                      <td>Quoted in AED for a group seat. Training starts from AED 1,500</td>
+                      <td>Quoted in AED for a private hour. Training starts from AED 2,000</td>
+                      <td>Quoted in AED for a group seat. Training starts from AED 2,000</td>
                     </tr>
                   </tbody>
                 </table>
@@ -175,7 +175,7 @@ export default function BestForexTrainingAcademyInvestorsPost() {
                 Transparent, here, means three lines you can write down before you enquire, and a fourth line the academy fills in.
               </p>
               <ol>
-                <li>The course fee is quoted in AED. Training starts from AED 1,500. Private one-to-one and a group seat are quoted separately, because they are different bookings.</li>
+                <li>The course fee is quoted in AED. Training starts from AED 2,000. Private one-to-one and a group seat are quoted separately, because they are different bookings.</li>
                 <li>The demo class is free. It is a look at the teaching. It is not a credit against the fee unless that is said in the reply.</li>
                 <li>Any money at a broker is a balance you open yourself. It is not the course fee, and the academy does not choose the amount.</li>
                 <li>Ask which format the number covers, how many sittings it names, and whether the hour is in Dubai or online. A single number with none of those words is not yet a quote.</li>

@@ -37,7 +37,7 @@ const fallbackFaq = [
   },
   {
     q: "I already hold stocks and a property. Does this schedule move money between them?",
-    text: "No. This page places study time. Whether a currency chart belongs beside capital you already hold is a different note. The flat is not the learning amount, and the fallback does not rebalance anything. The course fee is quoted in AED when you ask. Training starts from AED 1,500.",
+    text: "No. This page places study time. Whether a currency chart belongs beside capital you already hold is a different note. The flat is not the learning amount, and the fallback does not rebalance anything. The course fee is quoted in AED when you ask. Training starts from AED 2,000.",
   },
 ];
 
@@ -211,7 +211,7 @@ export default function PrimaryAndFallbackForexHour() {
                 <Link href="/weekend-forex-classes-dubai">weekend forex classes in Dubai</Link>. Say whether the fallback is private or group, because they are different bookings.
               </p>
               <p>
-                The topic order is on the <Link href="/courses">courses page</Link>: Basic to Intermediate, then Advanced Institutional Strategies. A private hour stays on your chart. A group hour follows that list with other students. Training starts from AED 1,500. The figure for the format you named is quoted in AED when you ask. The course fee and any balance at a broker stay separate.
+                The topic order is on the <Link href="/courses">courses page</Link>: Basic to Intermediate, then Advanced Institutional Strategies. A private hour stays on your chart. A group hour follows that list with other students. Training starts from AED 2,000. The figure for the format you named is quoted in AED when you ask. The course fee and any balance at a broker stay separate.
               </p>
               <p>
                 A usable booking: &quot;Primary: Tuesday 8:00pm Gulf Standard Time, online from Dubai Marina, EURUSD. Fallback: Saturday 10:00am, same symbol, if I cancel before 6:00pm the day before. Please quote the private hour in AED.&quot; Change the day, the district, and the symbol so they are yours. Send it from the <Link href="/contact">contact page</Link> or{" "}

@@ -13,7 +13,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-stock-trading-classes-near-me-dubai";
 const headline = "Stock Trading Classes Near Me in Dubai";
 const description =
-  "Stock trading classes near me in Dubai: a live private 1:1 or small group on a share, an index, or gold, with Gopi Chandran. Free demo. From AED 1,500.";
+  "Stock trading classes near me in Dubai: a live private 1:1 or small group on a share, an index, or gold, with Gopi Chandran. Free demo. From AED 2,000.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
@@ -81,7 +81,7 @@ export default function StockTradingClassesNearMePost() {
               <AuthorByline detail="16 Nov 2026 · updated 10 Dec 2026 · 9 min read" />
 
               <p>
-                Stock trading classes near me, for a reader in the UAE, means a live chart on one share, an index, or gold: in Dubai, or online on Gulf Standard Time. Distance is the part a map can decide. It cannot tell you whether the hour will open your symbol, who will be in the room, or whether the syllabus is a share, a currency, or a household budget. Book a <Link href="/free-demo">free demo</Link> to see the chart hour. Training starts from AED 1,500.
+                Stock trading classes near me, for a reader in the UAE, means a live chart on one share, an index, or gold: in Dubai, or online on Gulf Standard Time. Distance is the part a map can decide. It cannot tell you whether the hour will open your symbol, who will be in the room, or whether the syllabus is a share, a currency, or a household budget. Book a <Link href="/free-demo">free demo</Link> to see the chart hour. Training starts from AED 2,000.
               </p>
               <p>
                 This note is that missing line. Equity Fin Academy teaches in person in Dubai, UAE, and online across the UAE. The published courses are two forex tracks. The practical work is on MetaTrader 5, so the same live hour can mark a share, an index, gold, or a currency pair when that is the symbol you bring. There is no separate stock diploma hiding under another name. If you want a chart class on a share, this is how the seat works. If you wanted a class about splitting a salary, this is the wrong room, and the page says so before you travel.

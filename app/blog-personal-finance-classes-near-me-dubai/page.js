@@ -15,7 +15,7 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-personal-finance-classes-near-me-dubai";
 const headline = "Personal Finance and Budgeting Classes Near Me in Dubai";
 const description =
-  "Personal finance classes near me in Dubai usually mean budgeting. If you wanted a live chart class, book a free demo: private 1:1 or a group, from AED 1,500.";
+  "Personal finance classes near me in Dubai usually mean budgeting. If you wanted a live chart class, book a free demo: private 1:1 or a group, from AED 2,000.";
 
 const financeFaq = [
   {
@@ -24,7 +24,7 @@ const financeFaq = [
   },
   {
     q: "I searched budgeting classes near me. What should I do?",
-    text: "If you want help with rent, school fees, a card balance, or what is left at the end of the month, keep looking for a budgeting teacher. If the search wording drifted and you wanted a market class, book a free demo in Dubai or online and name the symbol. Training starts from AED 1,500. The fee for your format is quoted when you enquire.",
+    text: "If you want help with rent, school fees, a card balance, or what is left at the end of the month, keep looking for a budgeting teacher. If the search wording drifted and you wanted a market class, book a free demo in Dubai or online and name the symbol. Training starts from AED 2,000. The fee for your format is quoted when you enquire.",
   },
   {
     q: "Is a free demo a budgeting session?",
@@ -35,7 +35,7 @@ const financeFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Personal Finance Classes Near Me in Dubai | Free Demo, from AED 1,500",
+  title: "Personal Finance Classes Near Me in Dubai | Free Demo, from AED 2,000",
   description,
   keywords:
     "personal finance classes near me Dubai, budgeting classes near me Dubai, stock trading classes near me Dubai, investing classes near me Dubai, forex classes Dubai",

@@ -30,7 +30,7 @@ const posts = [
     ),
     cat: "Private",
     title: "Private One-to-One Forex Training in Dubai for DIFC & Business Leaders",
-    desc: "How executives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, and Abu Dhabi book a private hour. Free demo. From AED 1,500.",
+    desc: "How executives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, and Abu Dhabi book a private hour. Free demo. From AED 2,000.",
     time: "12 min read",
   },
   {
@@ -43,7 +43,7 @@ const posts = [
     ),
     cat: "Course",
     title: "Forex Course in Dubai: From Your Free Demo Class to Confident Live Trading",
-    desc: "What happens in a free demo, how private and group seats differ, how scheduling works, and training from AED 1,500.",
+    desc: "What happens in a free demo, how private and group seats differ, how scheduling works, and training from AED 2,000.",
     time: "12 min read",
   },
   {
@@ -57,7 +57,7 @@ const posts = [
     ),
     cat: "Mentor",
     title: "How to Choose the Best Forex Mentor in Dubai for Executives and Business Owners",
-    desc: "What to test in a free demo, how a full week keeps a private hour, and how Gopi Chandran teaches one-to-one and small-group mentorship from AED 1,500.",
+    desc: "What to test in a free demo, how a full week keeps a private hour, and how Gopi Chandran teaches one-to-one and small-group mentorship from AED 2,000.",
     time: "16 min read",
   },
   {
@@ -70,7 +70,7 @@ const posts = [
     ),
     cat: "Academy",
     title: "Best Forex Training Academy in the UAE: A Practical Guide for Self-Directed Investors",
-    desc: "Private 1:1 or a small group, the two course tracks, a fee from AED 1,500, and how a free demo shows the MetaTrader 5 hour.",
+    desc: "Private 1:1 or a small group, the two course tracks, a fee from AED 2,000, and how a free demo shows the MetaTrader 5 hour.",
     time: "16 min read",
   },
   {
@@ -123,7 +123,7 @@ const posts = [
     ),
     cat: "Gold",
     title: "How to Choose a Forex Mentor in Dubai for Gold (XAUUSD)",
-    desc: "Six questions when the chart is already gold. A private hour can stay on XAUUSD. Training starts from AED 1,500.",
+    desc: "Six questions when the chart is already gold. A private hour can stay on XAUUSD. Training starts from AED 2,000.",
     time: "12 min read",
   },
   {
@@ -567,7 +567,7 @@ const posts = [
     ),
     cat: "Formats and Fees",
     title: "Trading Classes in Dubai: How to Compare Formats and Fees Honestly",
-    desc: "Private, group, weekend, and online seats, and the five lines a fee quote in AED should name. Training starts from AED 1,500.",
+    desc: "Private, group, weekend, and online seats, and the five lines a fee quote in AED should name. Training starts from AED 2,000.",
     time: "14 min read",
   },
   {
@@ -1062,7 +1062,7 @@ const posts = [
     ),
     cat: "Investing Classes",
     title: "Investing Classes Near Me in Dubai",
-    desc: "A live class in Dubai on forex, a share, or gold. Private or group, in the room or online. Free demo before you travel. From AED 1,500.",
+    desc: "A live class in Dubai on forex, a share, or gold. Private or group, in the room or online. Free demo before you travel. From AED 2,000.",
     time: "8 min read",
   },
   {
@@ -1536,7 +1536,7 @@ export default function BlogIndexPage() {
           <div className="container prose-block">
             <h2>Open these before you enquire</h2>
             <p>
-              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">Private one-to-one forex training in Dubai for DIFC and business leaders</Link> is the booking when the week already lives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, or Abu Dhabi. <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">From your free demo class to confident live trading</Link> is the walkthrough of the demo, the two seats, the timetable, and the fee from AED 1,500. <Link href="/blog-best-forex-mentor-dubai-executives">How to choose a forex mentor in Dubai for executives</Link> is the test of a live teacher, a free demo, and a week you can keep. <Link href="/blog-best-forex-training-academy-uae-investors">A practical guide to a forex training academy in the UAE</Link> compares a private hour with a small group for investors who already manage their own capital. <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">How to choose a forex mentor in Dubai for gold (XAUUSD)</Link> is the test when the chart is already gold. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 forex learning roadmap for Dubai executives</Link> is January to March, not a weekly diary. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is the file those hours write into: one place, five columns, and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account.
+              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">Private one-to-one forex training in Dubai for DIFC and business leaders</Link> is the booking when the week already lives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, or Abu Dhabi. <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">From your free demo class to confident live trading</Link> is the walkthrough of the demo, the two seats, the timetable, and the fee from AED 2,000. <Link href="/blog-best-forex-mentor-dubai-executives">How to choose a forex mentor in Dubai for executives</Link> is the test of a live teacher, a free demo, and a week you can keep. <Link href="/blog-best-forex-training-academy-uae-investors">A practical guide to a forex training academy in the UAE</Link> compares a private hour with a small group for investors who already manage their own capital. <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">How to choose a forex mentor in Dubai for gold (XAUUSD)</Link> is the test when the chart is already gold. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 forex learning roadmap for Dubai executives</Link> is January to March, not a weekly diary. <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is the file those hours write into: one place, five columns, and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account.
             </p>
             <p>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai">How to compare one-to-one forex mentors on a first call</Link> is the sheet you fill twice before a demo. <Link href="/blog-evaluate-private-forex-mentor-dubai">How to evaluate a private forex mentor in Dubai</Link> is the questions for one person, and what the first session should include. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda after you sit down. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">Private or group, when the numbers stay private</Link> is the room when a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account. <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">Executive forex coaching for business owners in Business Bay and Downtown Dubai</Link> is the hour when the company already sits in one of those two districts. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.

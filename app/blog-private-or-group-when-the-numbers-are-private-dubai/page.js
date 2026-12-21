@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-private-or-group-when-the-numbers-are-private-dubai";
 const headline = "Private 1:1 or a Group: When the Numbers Should Stay Out of the Room";
 const description =
-  "Private 1:1 or a group forex class in Dubai with Gopi Chandran at Equity Fin Academy: when a figure stays private, and when a shared chart can stay in the group. Free demo. From AED 1,500.";
+  "Private 1:1 or a group forex class in Dubai with Gopi Chandran at Equity Fin Academy: when a figure stays private, and when a shared chart can stay in the group. Free demo. From AED 2,000.";
 
 const roomFaq = [
   {
@@ -170,7 +170,7 @@ export default function PrivateOrGroupPrivacyPost() {
                 Group, because the question is the chart: &quot;I want a group seat on Basic to Intermediate. I will not discuss a balance. Evenings after 7pm Gulf Standard Time, in Dubai or online. Please quote the fee in AED.&quot;
               </p>
               <p>
-                The topic order for either message is on the <Link href="/courses">courses page</Link>. Training starts from AED 1,500. The quote for the room you named is given when you ask. Send the message from the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. A <Link href="/free-demo">free demo class</Link> can be private or group. Say which, so the demo is the room you are judging. If two mentors are still on the phone, fill{" "}
+                The topic order for either message is on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. The quote for the room you named is given when you ask. Send the message from the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030. A <Link href="/free-demo">free demo class</Link> can be private or group. Say which, so the demo is the room you are judging. If two mentors are still on the phone, fill{" "}
                 <Link href="/blog-compare-one-to-one-forex-mentors-dubai">the first-call sheet</Link> before either demo is booked. The agenda of the private sitting, once the room is chosen, is{" "}
                 <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
                 Questions for the person who will teach that sitting are in{" "}

@@ -17,7 +17,7 @@ const whatsapp = whatsappHref("Hi, I'm interested in forex mentorship in Dubai")
 export const metadata = pageMetadata({
   title: "Best Forex Mentor in Dubai: How to Judge | Gopi Chandran",
   description:
-    "How to judge the best forex mentor in Dubai. Gopi Chandran teaches private 1:1 and group classes at Equity Fin Academy, in Dubai or online. Free demo. From AED 1,500.",
+    "How to judge the best forex mentor in Dubai. Gopi Chandran teaches private 1:1 and group classes at Equity Fin Academy, in Dubai or online. Free demo. From AED 2,000.",
   keywords:
     "forex mentorship dubai, trading coach dubai, forex coach Dubai, forex mentor UAE, live mentorship Dubai, private forex coach Dubai, Equity Fin Academy mentor",
   path,
@@ -46,11 +46,11 @@ const pageFaq = [
   },
   {
     q: "Who teaches the private one-to-one hour?",
-    text: "Gopi Chandran, founder and lead mentor of Equity Fin Academy in Dubai, UAE. A private hour is one student, one chart, and a live session on MetaTrader 5, in Dubai or online across the UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 1,500. The demo class is free. WhatsApp +971 55 904 7030.",
+    text: "Gopi Chandran, founder and lead mentor of Equity Fin Academy in Dubai, UAE. A private hour is one student, one chart, and a live session on MetaTrader 5, in Dubai or online across the UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 2,000. The demo class is free. WhatsApp +971 55 904 7030.",
   },
   {
     q: "How do I judge the best forex mentor in Dubai?",
-    text: "Judge whether you will sit with a named person, whether private one-to-one and a group are both real bookings, whether the hour is a live chart on MetaTrader 5, whether the time can move for a working week, and whether a free demo exists before a fee. At Equity Fin Academy that person is Gopi Chandran, founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 1,500. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
+    text: "Judge whether you will sit with a named person, whether private one-to-one and a group are both real bookings, whether the hour is a live chart on MetaTrader 5, whether the time can move for a working week, and whether a free demo exists before a fee. At Equity Fin Academy that person is Gopi Chandran, founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 2,000. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
   },
 ];
 
@@ -210,7 +210,7 @@ export default function ForexMentorshipDubaiPage() {
                   </tr>
                   <tr>
                     <td>Fee</td>
-                    <td>Training starts from AED 1,500. The figure for the format you name is quoted in AED. The <Link href="/free-demo">demo class is free</Link>.</td>
+                    <td>Training starts from AED 2,000. The figure for the format you name is quoted in AED. The <Link href="/free-demo">demo class is free</Link>.</td>
                   </tr>
                 </tbody>
               </table>
@@ -237,7 +237,7 @@ export default function ForexMentorshipDubaiPage() {
                 <strong>The time can live in a professional week.</strong> Weekday evening, weekend review, or online on Gulf Standard Time, from Downtown, the Marina, Palm Jumeirah, Business Bay, DIFC, or another emirate. The public location for an in-person hour is Dubai, UAE.
               </li>
               <li>
-                <strong>A free demo comes before a longer fee.</strong> Training starts from AED 1,500. The <Link href="/free-demo">demo class is free</Link>. The quote for the format you name is in AED when you ask.
+                <strong>A free demo comes before a longer fee.</strong> Training starts from AED 2,000. The <Link href="/free-demo">demo class is free</Link>. The quote for the format you name is in AED when you ask.
               </li>
             </ol>
             <p>

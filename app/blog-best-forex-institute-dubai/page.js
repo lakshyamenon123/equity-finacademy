@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-best-forex-institute-dubai";
 const headline = "Questions to Ask Before You Call a Forex Institute the Best in Dubai";
 const description =
-  "Questions affluent professionals in Dubai should ask a forex institute before they enrol, and what private mentorship should include. Free demo. From AED 1,500.";
+  "Questions affluent professionals in Dubai should ask a forex institute before they enrol, and what private mentorship should include. Free demo. From AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
@@ -39,7 +39,7 @@ const postSchema = articleSchema({
 const instituteFaq = [
   {
     q: "What should I ask before I enrol at a forex institute in Dubai?",
-    text: "Ask who teaches the hour, whether you sit with that person, whether the syllabus is public, whether private one-to-one and group are both real bookings, whether live sessions run on MetaTrader 5, whether the time can move for a working week, whether a free demo exists, and whether the course fee is separate from any broker balance. At Equity Fin Academy the mentor is Gopi Chandran. Training starts from AED 1,500. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
+    text: "Ask who teaches the hour, whether you sit with that person, whether the syllabus is public, whether private one-to-one and group are both real bookings, whether live sessions run on MetaTrader 5, whether the time can move for a working week, whether a free demo exists, and whether the course fee is separate from any broker balance. At Equity Fin Academy the mentor is Gopi Chandran. Training starts from AED 2,000. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
   },
   {
     q: "What should premium private mentorship in Dubai include?",
@@ -93,7 +93,7 @@ export default function BestForexInstituteDubaiPost() {
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. He holds a UAE trading licence. He worked in
                 financial institutions, and now trades full time and teaches students. He hosts the Equity Global
                 YouTube channel. Private one-to-one lessons and group classes run in person in Dubai, UAE, and live
-                online across the UAE. Training starts from AED 1,500. The demo class is free. The longer school
+                online across the UAE. Training starts from AED 2,000. The demo class is free. The longer school
                 checklist is <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>.
                 The coaching page, once you are comparing a person rather than a building, is{" "}
                 <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
@@ -158,7 +158,7 @@ export default function BestForexInstituteDubaiPost() {
                 </li>
                 <li>
                   <strong>Is there a free demo before I pay?</strong> The <Link href="/free-demo">demo class is free</Link>.
-                  It can be private one-to-one or a small group. Training, if you continue, starts from AED 1,500. The
+                  It can be private one-to-one or a small group. Training, if you continue, starts from AED 2,000. The
                   figure for the format you name is quoted in AED when you ask.
                 </li>
                 <li>
@@ -223,7 +223,7 @@ export default function BestForexInstituteDubaiPost() {
                   <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
                 </li>
                 <li>
-                  <strong>A fee you can explain, and a demo before it.</strong> Training starts from AED 1,500. Ask
+                  <strong>A fee you can explain, and a demo before it.</strong> Training starts from AED 2,000. Ask
                   for the quote in AED for the format you named. Book the free demo first if you have not yet heard
                   the teaching.
                 </li>
@@ -261,7 +261,7 @@ export default function BestForexInstituteDubaiPost() {
               <p>
                 Gopi Chandran teaches the private hour and the group. The syllabus is the two tracks on the courses
                 page. Live work is on MetaTrader 5, in person in Dubai, UAE, or online across the UAE. A working week
-                can use a weekday evening, a weekend review, or an online seat. Training starts from AED 1,500. The
+                can use a weekday evening, a weekend review, or an online seat. Training starts from AED 2,000. The
                 demo class is free. You open any broker account yourself. The course fee is paid to the academy for
                 teaching. More than 2,000 students have trained through Equity Global and live mentorship. The academy
                 is rated 5.0 on Google from 30+ reviews. Those figures describe reach and a rating. They are not a

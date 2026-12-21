@@ -132,7 +132,7 @@ export default function GroupForexClassesFriendsPost() {
                 <li>How many people, and whether each of them will attend or some will share a login. Sharing a login is a poor plan. Each person needs their own chart.</li>
                 <li>The track. If anyone cannot mark a swing high, the group starts on Basic to Intermediate. The experienced person brings one question for the last ten minutes. They do not get a second syllabus.</li>
                 <li>The hour on Gulf Standard Time that every person can keep for a month, and whether that seat is in Dubai or online.</li>
-                <li>That each person pays their own seat. The quote is in AED, per person, when you enquire. Training starts from AED 1,500. A broker balance is not part of that quote.</li>
+                <li>That each person pays their own seat. The quote is in AED, per person, when you enquire. Training starts from AED 2,000. A broker balance is not part of that quote.</li>
               </ul>
               <p>
                 How the formats differ, including a weekend seat and a private hour for the person who should not be in the cohort, is{" "}

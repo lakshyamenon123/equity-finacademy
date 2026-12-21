@@ -190,7 +190,7 @@ export default function StartForexMt5Post() {
               </p>
               <p>
                 If the sitting shows you cannot yet name a swing high, you are on Basic to Intermediate. Saying so in the first message saves a week. Send it from the{" "}
-                <Link href="/contact">contact page</Link> and ask for the fee in AED. Training starts from AED 1,500. The quote is the number that applies to you.
+                <Link href="/contact">contact page</Link> and ask for the fee in AED. Training starts from AED 2,000. The quote is the number that applies to you.
               </p>
 
               <AcademyLinks lead="When the platform is installed, the class itself is the" />

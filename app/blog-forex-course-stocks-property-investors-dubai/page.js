@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-forex-course-stocks-property-investors-dubai";
 const headline = "A Forex Course for Dubai Investors Who Already Hold Stocks and Property";
 const description =
-  "A forex course in Dubai if you already hold stocks and property. What the first hours teach, and why the flat is not the learning amount. From AED 1,500.";
+  "A forex course in Dubai if you already hold stocks and property. What the first hours teach, and why the flat is not the learning amount. From AED 2,000.";
 
 const investorCourseFaq = [
   {
@@ -23,7 +23,7 @@ const investorCourseFaq = [
   },
   {
     q: "Can the equity in a Dubai property fund the course or the broker account?",
-    text: "No. This page treats the flat as something you do not sell, refinance, or pledge in order to study. The course fee is quoted in AED when you enquire. Any later learning amount, if you fund one, has to be money you can lose without touching the property. Training starts from AED 1,500.",
+    text: "No. This page treats the flat as something you do not sell, refinance, or pledge in order to study. The course fee is quoted in AED when you enquire. Any later learning amount, if you fund one, has to be money you can lose without touching the property. Training starts from AED 2,000.",
   },
   {
     q: "Is this a budgeting class for people who searched budgeting classes near me?",
@@ -198,7 +198,7 @@ export default function ForexCourseStocksPropertyPost() {
                 <Link href="/blog-private-forex-hour-two-decision-makers-dubai">a private hour for two decision-makers</Link>. Stay here when you decide alone, and the assets in the background are stocks and property.
               </p>
               <p>
-                Training starts from AED 1,500. The figure for a private hour or a group seat is quoted in AED when you enquire. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The academy does not move either one.
+                Training starts from AED 2,000. The figure for a private hour or a group seat is quoted in AED when you enquire. Practical sessions use StarTrader, regulated by the UAE Securities and Commodities Authority, on MetaTrader 5. You open the account yourself. The course fee and the broker balance are separate. The academy does not move either one.
               </p>
 
               <h2>What to send</h2>

@@ -36,7 +36,7 @@ const pairFaq = [
   },
   {
     q: "Do we pay two course fees?",
-    text: "Ask. The fee is quoted in AED for the booking you described. Training starts from AED 1,500. This page does not print a second price for a second person. The quote should name the format, who will be present, and that the broker balance is separate from the fee.",
+    text: "Ask. The fee is quoted in AED for the booking you described. Training starts from AED 2,000. This page does not print a second price for a second person. The quote should name the format, who will be present, and that the broker balance is separate from the fee.",
   },
 ];
 
@@ -182,7 +182,7 @@ export default function TwoDecisionMakersPost() {
               </p>
               <p>
                 The published tracks do not change because two people are present. Basic to Intermediate, then Advanced Institutional Strategies, in the order on the <Link href="/courses">courses page</Link>. A company, a free zone entity, or a title does not move either of you past the quote, the candle, or the swing. The offer, as mentorship rather than as a one-off sitting, is{" "}
-                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. What a fee conversation should name is on the <Link href="/pricing">pricing page</Link>. The figure for this booking is quoted when you enquire. Training starts from AED 1,500.
+                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. What a fee conversation should name is on the <Link href="/pricing">pricing page</Link>. The figure for this booking is quoted when you enquire. Training starts from AED 2,000.
               </p>
 
               <h2>How to write the message</h2>

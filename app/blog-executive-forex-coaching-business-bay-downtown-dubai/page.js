@@ -14,7 +14,7 @@ import PostCta from "../components/PostCta";
 const path = "/blog-executive-forex-coaching-business-bay-downtown-dubai";
 const headline = "Executive Forex Coaching for Business Owners in Business Bay and Downtown Dubai";
 const description =
-  "How a business owner in Business Bay or Downtown Dubai books a private forex hour around client meetings, in Dubai or online. From AED 1,500.";
+  "How a business owner in Business Bay or Downtown Dubai books a private forex hour around client meetings, in Dubai or online. From AED 2,000.";
 
 const bayFaq = [
   {
@@ -35,7 +35,7 @@ const bayFaq = [
   },
   {
     q: "How much does it cost, and is there a free demo?",
-    text: "Training starts from AED 1,500. The fee for a private hour or a group seat is quoted in AED when you enquire. A demo class is free. WhatsApp +971 55 904 7030. Say Business Bay or Downtown Dubai, and whether you will be in the classroom in Dubai, UAE, or online from the office.",
+    text: "Training starts from AED 2,000. The fee for a private hour or a group seat is quoted in AED when you enquire. A demo class is free. WhatsApp +971 55 904 7030. Say Business Bay or Downtown Dubai, and whether you will be in the classroom in Dubai, UAE, or online from the office.",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function BusinessBayDowntownCoachingPost() {
                 There is no Business Bay syllabus and no Downtown Dubai fee. Private one-to-one lessons and group classes use the same two tracks, written on the <Link href="/courses">courses page</Link>. The public location for an in-person class is Dubai, UAE. Ask for directions after a time is agreed. Online from the office is the same teacher when a meeting in the other district will still be running.
               </p>
               <p>
-                Training starts from AED 1,500. The quote for the format you name is given in AED when you ask. What a quote should include is on <Link href="/pricing">pricing</Link>. A figure is not printed by neighbourhood.
+                Training starts from AED 2,000. The quote for the format you name is given in AED when you ask. What a quote should include is on <Link href="/pricing">pricing</Link>. A figure is not printed by neighbourhood.
               </p>
 
               <h2>A week that moves between the two districts</h2>

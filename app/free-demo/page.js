@@ -71,7 +71,7 @@ export default function FreeDemoPage() {
                 WhatsApp. The demo is a live look at how Gopi Chandran teaches, in person in Dubai, UAE, or online.
               </p>
               <p style={{ maxWidth: "58ch" }}>
-                The demo class is free; full private and group forex training at Equity Fin Academy starts from AED 1,500, with the programme tailored to your experience, schedule and goals.
+                The demo class is free; full private and group forex training at Equity Fin Academy starts from AED 2,000, with the programme tailored to your experience, schedule and goals.
               </p>
               <ul className="guide-list">
                 <li>Weekday evenings, Monday to Thursday, and Saturday, all on Dubai time.</li>

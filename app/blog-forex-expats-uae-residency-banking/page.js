@@ -100,7 +100,7 @@ export default function ForexExpatsUaePost() {
                 Equity Fin Academy teaches in person in Dubai, UAE, and live online across the UAE on Gulf Standard Time. The teacher is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. The topic order is on the{" "}
                 <Link href="/courses">courses page</Link>. If you want to see the teaching before you choose a track, book a{" "}
-                <Link href="/free-demo">free demo class</Link>. The fee for a seat is quoted in AED when you enquire. Courses start from AED 1,500.
+                <Link href="/free-demo">free demo class</Link>. The fee for a seat is quoted in AED when you enquire. Courses start from AED 2,000.
               </p>
 
               <h2>Three questions that should not share one answer</h2>

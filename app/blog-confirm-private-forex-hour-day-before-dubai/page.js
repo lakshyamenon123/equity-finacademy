@@ -183,7 +183,7 @@ export default function ConfirmPrivateForexHourDayBefore() {
                 </table>
               </div>
               <p>
-                There is no separate course for Downtown Dubai, Business Bay, Dubai Marina, or Palm Jumeirah, and the fee does not change with the neighbourhood. Training starts from AED 1,500. The figure for a private hour is quoted in AED when you ask. This confirmation does not renegotiate it. A DIFC reader whose real question is the desk, rather than tomorrow&apos;s drive, should read{" "}
+                There is no separate course for Downtown Dubai, Business Bay, Dubai Marina, or Palm Jumeirah, and the fee does not change with the neighbourhood. Training starts from AED 2,000. The figure for a private hour is quoted in AED when you ask. This confirmation does not renegotiate it. A DIFC reader whose real question is the desk, rather than tomorrow&apos;s drive, should read{" "}
                 <Link href="/blog-forex-mentorship-difc-professionals">forex mentorship for DIFC professionals</Link> before treating this note as the whole relationship.
               </p>
 

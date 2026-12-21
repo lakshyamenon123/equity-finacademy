@@ -15,7 +15,7 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-forex-course-dubai-free-demo-to-live-trading";
 const headline = "Forex Course in Dubai: From Your Free Demo Class to Confident Live Trading";
 const description =
-  "What happens in a free forex demo class in Dubai, how private and group seats differ, how scheduling works, and training from AED 1,500.";
+  "What happens in a free forex demo class in Dubai, how private and group seats differ, how scheduling works, and training from AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
@@ -40,7 +40,7 @@ const postSchema = articleSchema({
 const postFaq = [
   {
     q: "What happens in a free demo class for a forex course in Dubai?",
-    text: "You sit with Gopi Chandran, founder and lead mentor of Equity Fin Academy, on a live MetaTrader 5 chart. The hour can be private one-to-one or a small group, in Dubai, UAE, or online. You bring one symbol and one question. You leave knowing whether the teaching looked at your chart. The demo class is free. Training, if you continue, starts from AED 1,500.",
+    text: "You sit with Gopi Chandran, founder and lead mentor of Equity Fin Academy, on a live MetaTrader 5 chart. The hour can be private one-to-one or a small group, in Dubai, UAE, or online. You bring one symbol and one question. You leave knowing whether the teaching looked at your chart. The demo class is free. Training, if you continue, starts from AED 2,000.",
   },
   {
     q: "Should I book the demo as private or as a group?",
@@ -52,7 +52,7 @@ const postFaq = [
   },
   {
     q: "What does a forex course in Dubai cost after the free demo?",
-    text: "Training starts from AED 1,500. The figure for a private hour or a group seat is quoted in AED when you name the format. The demo class is free. The course fee and any broker balance are separate. You open any trading account yourself.",
+    text: "Training starts from AED 2,000. The figure for a private hour or a group seat is quoted in AED when you name the format. The demo class is free. The course fee and any broker balance are separate. You open any trading account yourself.",
   },
 ];
 
@@ -99,7 +99,7 @@ export default function ForexCourseDemoToLivePost() {
                 financial institutions, and now trades full time and teaches students. The two tracks are on{" "}
                 <Link href="/courses">forex courses in Dubai</Link>. The school checklist is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>.
-                Training starts from AED 1,500. The demo class is free. WhatsApp is +971 55 904 7030.
+                Training starts from AED 2,000. The demo class is free. WhatsApp is +971 55 904 7030.
               </p>
 
               <h2>Step 1: decide what the demo is for</h2>
@@ -211,7 +211,7 @@ export default function ForexCourseDemoToLivePost() {
               <p>
                 The longer comparison is{" "}
                 <Link href="/blog-private-vs-group-forex-classes-dubai">private versus group forex classes in Dubai</Link>.
-                Neither seat is a chat thread renamed as mentoring. Both start from AED 1,500. The quote for the
+                Neither seat is a chat thread renamed as mentoring. Both start from AED 2,000. The quote for the
                 format you name comes back in AED when you enquire.
               </p>
 
@@ -238,7 +238,7 @@ export default function ForexCourseDemoToLivePost() {
 
               <h2>Scheduling and the fee, in one place</h2>
               <p>
-                Training starts from AED 1,500. The demo class is free. A private hour can sit on a weekday
+                Training starts from AED 2,000. The demo class is free. A private hour can sit on a weekday
                 evening or move online when the diary changes. A group class follows the shared list at a time you
                 can keep. Say which seat you mean so the reply quotes that seat. WhatsApp{" "}
                 <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">

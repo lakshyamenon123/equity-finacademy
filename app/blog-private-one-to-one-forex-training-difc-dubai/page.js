@@ -15,7 +15,7 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-private-one-to-one-forex-training-difc-dubai";
 const headline = "Private One-to-One Forex Training in Dubai for DIFC & Business Leaders";
 const description =
-  "Private 1:1 forex training in Dubai for DIFC, Business Bay, Downtown, Marina, Palm Jumeirah, and Abu Dhabi leaders. Free demo. From AED 1,500.";
+  "Private 1:1 forex training in Dubai for DIFC, Business Bay, Downtown, Marina, Palm Jumeirah, and Abu Dhabi leaders. Free demo. From AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
@@ -40,7 +40,7 @@ const postSchema = articleSchema({
 const postFaq = [
   {
     q: "Is private one-to-one forex training in Dubai a separate course for DIFC leaders?",
-    text: "No. Private one-to-one training is one student with Gopi Chandran on the same two tracks as every other student: Basic to Intermediate, or Advanced Institutional Strategies. A desk in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, or Abu Dhabi does not add a syllabus or a district fee. Training starts from AED 1,500. The demo class is free.",
+    text: "No. Private one-to-one training is one student with Gopi Chandran on the same two tracks as every other student: Basic to Intermediate, or Advanced Institutional Strategies. A desk in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, or Abu Dhabi does not add a syllabus or a district fee. Training starts from AED 2,000. The demo class is free.",
   },
   {
     q: "Who teaches private forex training at Equity Fin Academy?",
@@ -52,7 +52,7 @@ const postFaq = [
   },
   {
     q: "What should I send before a free demo?",
-    text: "Send the district you will be in, Dubai or online, private one-to-one, one symbol, and two times you can keep. Do not send a password, an account number, or a client book. The demo class is free. Training, if you continue, starts from AED 1,500.",
+    text: "Send the district you will be in, Dubai or online, private one-to-one, one symbol, and two times you can keep. Do not send a password, an account number, or a client book. The demo class is free. Training, if you continue, starts from AED 2,000.",
   },
 ];
 
@@ -102,7 +102,7 @@ export default function PrivateOneToOneDifcPost() {
                 mentor is <Link href="/gopi-chandran">Gopi Chandran</Link>, founder and lead mentor of Equity Fin
                 Academy. He holds a UAE trading licence. He worked in financial institutions, and now trades full
                 time and teaches students. Classes are in person in Dubai, UAE, or live online across the UAE.
-                Training starts from AED 1,500. The demo class is free.
+                Training starts from AED 2,000. The demo class is free.
               </p>
 
               <h2>What a private hour is for, when the week is already full</h2>
@@ -247,7 +247,7 @@ export default function PrivateOneToOneDifcPost() {
 
               <h2>Fee, demo, and what stays separate</h2>
               <p>
-                Training starts from AED 1,500. That is the starting figure for private and group training. The
+                Training starts from AED 2,000. That is the starting figure for private and group training. The
                 quote for the format you name comes back in AED when you enquire. The demo class is free. You open
                 any trading account yourself. The course fee and a broker balance are two transfers. Practical
                 sessions can use StarTrader. You are not asked for a broker password.

@@ -33,7 +33,7 @@ const weekFaq = [
   },
   {
     q: "Does executive mentorship have a different price from a private hour?",
-    text: "This page does not publish a second fee. Training starts from AED 1,500. The figure for the format you name, a private hour or a group seat, is quoted in AED when you ask. A VIP label is not a separate syllabus and not a printed price. If the quote is not one you will pay from money already separate from the business, do not book the longer run.",
+    text: "This page does not publish a second fee. Training starts from AED 2,000. The figure for the format you name, a private hour or a group seat, is quoted in AED when you ask. A VIP label is not a separate syllabus and not a printed price. If the quote is not one you will pay from money already separate from the business, do not book the longer run.",
   },
   {
     q: "The first hour was useful, and I also want the group syllabus. Can I do both?",
@@ -213,7 +213,7 @@ export default function WeekAfterFirstPrivateForexHour() {
                 <Link href="/blog-forex-trading-business-owners-uae">forex education for business owners in the UAE</Link>.
               </p>
               <p>
-                Training starts from AED 1,500. That is a starting point. The fee for the next seat, private or group, is quoted in AED when you name the format. This page does not publish a second price for executive mentorship, or for an arrangement described as VIP. If you want a longer private run, ask for the quote. If the quote is not one you will pay from money already separate from the business, do not book the run. How that quote should be read is on{" "}
+                Training starts from AED 2,000. That is a starting point. The fee for the next seat, private or group, is quoted in AED when you name the format. This page does not publish a second price for executive mentorship, or for an arrangement described as VIP. If you want a longer private run, ask for the quote. If the quote is not one you will pay from money already separate from the business, do not book the run. How that quote should be read is on{" "}
                 <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link>.
               </p>
 

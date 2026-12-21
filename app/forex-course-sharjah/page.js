@@ -11,7 +11,7 @@ import { VIDEOS } from "../lib/videos";
 
 const path = "/forex-course-sharjah";
 const pageDescription =
-  "Forex course for Sharjah: private and group classes online on Gulf Standard Time, or in person in Dubai, UAE. Free demo. From AED 1,500.";
+  "Forex course for Sharjah: private and group classes online on Gulf Standard Time, or in person in Dubai, UAE. Free demo. From AED 2,000.";
 
 export const metadata = pageMetadata({
   title: "Forex Course in Sharjah | Online or Classes in Dubai",
@@ -36,7 +36,7 @@ const pageFaq = [
   },
   {
     q: "What time are classes for someone living in Sharjah?",
-    text: "Sharjah and Dubai share Gulf Standard Time, UTC+4, all year. An evening class at 7pm is 7pm in Sharjah. Many students who already spend the day in Dubai attend in person. If that day does not include the trip, the same private or group class is live online. A free demo is available. Training starts from AED 1,500. WhatsApp is +971 55 904 7030.",
+    text: "Sharjah and Dubai share Gulf Standard Time, UTC+4, all year. An evening class at 7pm is 7pm in Sharjah. Many students who already spend the day in Dubai attend in person. If that day does not include the trip, the same private or group class is live online. A free demo is available. Training starts from AED 2,000. WhatsApp is +971 55 904 7030.",
   },
 ];
 
@@ -126,7 +126,7 @@ export default function ForexCourseSharjahPage() {
               </table>
             </div>
             <p>
-              Private one-to-one means the hour stays on your chart. A group class follows the shared list at a time you can keep. Both start from AED 1,500. Book a <Link href="/free-demo">free demo class</Link> before you decide. WhatsApp is <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">+971 55 904 7030</a>. The topic order is the <Link href="/courses">forex trading course in Dubai</Link>. Abu Dhabi is a longer journey, described on the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>.
+              Private one-to-one means the hour stays on your chart. A group class follows the shared list at a time you can keep. Both start from AED 2,000. Book a <Link href="/free-demo">free demo class</Link> before you decide. WhatsApp is <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">+971 55 904 7030</a>. The topic order is the <Link href="/courses">forex trading course in Dubai</Link>. Abu Dhabi is a longer journey, described on the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>.
             </p>
 
             <h2>What you are travelling for</h2>
