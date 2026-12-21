@@ -86,6 +86,9 @@ a.topic-chip:hover{background:var(--bg);border-color:var(--green)}
 .site-footer{padding-top:40px}
 .mobile-cta{display:none}
 .hero-premium a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.hero-premium a.btn{text-decoration:none}
+.hero-premium a.btn-light{color:var(--green-deep);background:#fff}
+.hero-premium a.btn-ghost{color:#fff}
 .hero-enquiry{background:#fff;color:var(--ink);border-radius:28px;padding:22px 20px 18px;box-shadow:var(--shadow-lg)}
 .hero-enquiry h2{font-size:1.45rem;margin:0 0 4px;color:var(--ink)}
 .hero-enquiry .lead-form{margin-top:12px}
@@ -229,7 +232,7 @@ body.assist-chat-open{overflow:hidden}
 @media (max-width:860px){.offer-grid{grid-template-columns:1fr}}
 @media (max-width:600px){.slot-grid{grid-template-columns:1fr 1fr}.plan-sheet{padding:20px}}
 @media print{.site-header,.site-footer,.mobile-cta,.assist-dock,.exit-offer-backdrop,.no-print{display:none !important}.plan-page{padding:0;max-width:none}.plan-sheet{border:none;padding:0}.plan-line{height:20px}body{background:#fff}}
-@media (max-width:1179px){.nav-links .nav-extra{display:none}}
+@media (max-width:1360px){.nav-links .nav-extra{display:none}}
 .equiti-cta{margin:1.25rem 0 1.5rem;padding:16px 18px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-soft)}
 .equiti-cta .btn{display:inline-flex;text-align:center;white-space:normal;max-width:100%;height:auto;line-height:1.35;border-radius:16px}
 .equiti-disclosure{margin:12px 0 0;font-size:.95rem;color:var(--ink);max-width:68ch}
@@ -246,8 +249,11 @@ body.assist-chat-open{overflow:hidden}
 .mentor-trust-name{font-family:var(--font-serif);font-size:1.15rem;color:var(--ink)!important}
 .mentor-trust-name a{color:var(--ink);text-decoration:none}
 .mentor-trust.is-compact{margin-top:16px;padding:12px}
-.hero-premium .mentor-trust{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
-.hero-premium .mentor-trust-copy p,.hero-premium .mentor-trust-name,.hero-premium .mentor-trust-name a{color:#F4FBF7!important}
+.hero-premium .hero-copy .mentor-trust{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
+.hero-premium .hero-copy .mentor-trust-copy p,.hero-premium .hero-copy .mentor-trust-name,.hero-premium .hero-copy .mentor-trust-name a{color:#F4FBF7!important}
+.hero-enquiry .mentor-trust,.offer-card .mentor-trust{background:#fff;border-color:var(--border)}
+.hero-enquiry .mentor-trust-copy p,.offer-card .mentor-trust-copy p{color:var(--text-muted)!important}
+.hero-enquiry .mentor-trust-name,.hero-enquiry .mentor-trust-name a,.offer-card .mentor-trust-name,.offer-card .mentor-trust-name a{color:var(--ink)!important}
 .booking-switch h2{font-size:1.35rem;margin:0 0 6px;color:var(--ink)}
 .booking-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
 .booking-tabs button{min-height:44px;padding:10px 12px;border:1px solid var(--border);border-radius:14px;background:#fff;color:var(--text-muted);font:inherit;font-size:.82rem;line-height:1.3;text-align:left;cursor:pointer}
@@ -269,7 +275,9 @@ body.assist-chat-open{overflow:hidden}
 .path-option:hover{border-color:var(--green);background:var(--green-tint)}
 .path-answers{font-family:var(--font-mono);font-size:.82rem;color:var(--text-muted)}
 .path-reset{margin-top:14px;border:0;background:transparent;color:var(--text-faint);text-decoration:underline;font:inherit}
-.syllabus-card{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+.syllabus-card{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start;max-width:100%;overflow:hidden}
+.syllabus-card .btn{white-space:normal;height:auto;line-height:1.35}
+.syllabus-card input,.path-guide,.path-option{max-width:100%}
 .closing-cta-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
 .closing-faq h2{font-size:1.4rem}
 .hero-enquiry .booking-switch .btn,.offer-card .booking-switch .btn{width:100%}
@@ -285,4 +293,8 @@ body.assist-chat-open{overflow:hidden}
 }
 @media (max-width:600px){
   .path-guide,.syllabus-card{padding:22px 18px}
+}
+@media (max-width:860px){
+  .nav{flex-wrap:nowrap}
+  .nav-actions .btn-primary{padding:9px 12px;font-size:.68rem}
 }

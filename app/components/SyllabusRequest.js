@@ -72,7 +72,7 @@ export default function SyllabusRequest({ id = "syllabus-request" }) {
               />
             </label>
             <button className="btn btn-primary" type="submit" disabled={pending}>
-              {pending ? "Saving…" : "Get the Full Course Syllabus on WhatsApp"}
+              {pending ? "Saving…" : "Send syllabus on WhatsApp"}
             </button>
             {status ? (
               <p className="lead-status" role="status">

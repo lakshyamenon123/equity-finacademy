@@ -66,7 +66,7 @@ export default function HomePage() {
             </div>
 
             <aside className="hero-enquiry" aria-label="Book a Google Meet or a free demo class">
-              <BookingSwitch id="home-booking" defaultOffer="meet" />
+              <BookingSwitch id="home-booking" defaultOffer="meet" showTrust={false} />
             </aside>
           </div>
         </section>
