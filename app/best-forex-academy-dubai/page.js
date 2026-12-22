@@ -132,7 +132,8 @@ export default function BestForexAcademyDubaiPage() {
             </p>{" "}
             <BookDemoWhatsApp message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />{" "}
             <p>
-              <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>
+              <Link href="/book-meeting">Request a Google Meet with mentor Gopi Chandran</Link>. Chat on WhatsApp
+              +971 55 904 7030 and confirm genuine interest. Gopi then sends the Meet link himself on WhatsApp.
             </p>
             <MentorTrust />
           </div>{" "}
@@ -643,6 +644,68 @@ export default function BestForexAcademyDubaiPage() {
                 </table>
               </div>
               <p>
+                Serious UAE learners often write the same six checks before they enrol. The table below is that shorter evaluation: mentor access, private 1:1 versus a small group, live MetaTrader 5 execution on gold and major pairs, flexible Dubai executive scheduling, a free demo class, and fees from AED 2,000. Equity Fin Academy and Gopi Chandran are named only as the published facts of this school.
+              </p>
+              <div className="table-wrap">
+                <table>
+                  <caption>How serious UAE learners evaluate a forex academy</caption>
+                  <thead>
+                    <tr>
+                      <th>Check</th>
+                      <th>What to confirm</th>
+                      <th>Equity Fin Academy, led by Gopi Chandran</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Mentor access</td>
+                      <td>You sit with the named lead mentor, not an unnamed assistant.</td>
+                      <td>
+                        <Link href="/gopi-chandran">Gopi Chandran</Link> teaches the private hour and the small group.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Private 1:1 vs small group</td>
+                      <td>Both rooms are real bookings, with the same syllabus.</td>
+                      <td>Private one-to-one and a small group, in Dubai, UAE, or online.</td>
+                    </tr>
+                    <tr>
+                      <td>Live MT5 execution</td>
+                      <td>A live chart on gold (XAUUSD) and major pairs, not a recording library.</td>
+                      <td>Live sessions on MetaTrader 5, including gold and major forex pairs.</td>
+                    </tr>
+                    <tr>
+                      <td>Flexible Dubai executive scheduling</td>
+                      <td>A weekday evening, a weekend review, or an online seat on Gulf Standard Time.</td>
+                      <td>Hours can move around a Dubai or Abu Dhabi working week. The academy is open 24/7.</td>
+                    </tr>
+                    <tr>
+                      <td>Free demo class</td>
+                      <td>One hour you can attend before a course fee.</td>
+                      <td>
+                        The <Link href="/free-demo">demo class is free</Link>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Fees from AED 2,000</td>
+                      <td>A starting figure in AED, quoted for the format you name.</td>
+                      <td>Training starts from AED 2,000. The quote comes back in AED when you enquire.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                The enrolment version of this checklist is{" "}
+                <Link href="/blog-best-forex-academy-dubai-verification-checklist">
+                  how to vet the best forex academy in Dubai before you enrol
+                </Link>
+                . Private coaching for a business owner or investor is{" "}
+                <Link href="/blog-executive-private-forex-mentorship-dubai-uae">
+                  executive private 1:1 forex mentorship in Dubai and the UAE
+                </Link>
+                .
+              </p>
+              <p>
                 Readers in Abu Dhabi who are judging a course rather than a Dubai classroom should use <Link href="/blog-best-forex-trading-course-abu-dhabi">how to judge the best forex trading course in Abu Dhabi</Link> and the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. Questions to ask an institute before you enrol, and what a private hour should include, are in <Link href="/blog-best-forex-institute-dubai">what to ask a forex institute in Dubai</Link>. The mentor page, once the question is the person, is <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>
@@ -686,7 +749,7 @@ export default function BestForexAcademyDubaiPage() {
                 {" "}
                 Prefer to write directly? WhatsApp{" "}
                 <a
-                  href="https://wa.me/971559047030"
+                  href="https://wa.me/971559047030?text=Hi%2C%20I%20was%20on%20the%20best%20forex%20academy%20Dubai%20page%20and%20would%20like%20to%20book%20a%20free%20demo%20class."
                   target="_blank"
                   rel="noopener noreferrer"
                 >

@@ -17,7 +17,7 @@ export default function MentorTrust({ compact = false }) {
           <Link href="/gopi-chandran">Gopi Chandran</Link>
         </p>
         <p>Private one-to-one mentorship · Dubai, UAE or online</p>
-        <p>Free demo class + free 1-on-1 Google Meet</p>
+        <p>Free demo class. Meet link sent by Gopi on WhatsApp after a chat.</p>
         <p>Courses starting from AED 2,000</p>
       </div>
     </aside>

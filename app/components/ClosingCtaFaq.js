@@ -11,8 +11,8 @@ export default function ClosingCtaFaq({ heading = "Ask about the next class." })
           <div>
             <h2>{heading}</h2>
             <p>
-              Book a free 1-on-1 Google Meet with Gopi Chandran, or a free demo class. Training starts from AED 2,000.
-              WhatsApp +971 55 904 7030.
+              Request a free 1-on-1 Google Meet with Gopi Chandran, or a free demo class. Training starts from AED 2,000.
+              Chat on WhatsApp +971 55 904 7030. Gopi sends the Meet link himself after you confirm genuine interest.
             </p>
           </div>
           <div className="cta-row">

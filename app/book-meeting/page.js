@@ -13,7 +13,7 @@ import { whatsappHref } from "../lib/whatsapp";
 const path = "/book-meeting";
 const title = "Book a 1-on-1 Google Meet with Gopi Chandran";
 const description =
-  "Book a free, private 1-on-1 Google Meet with mentor Gopi Chandran, or a free demo class. Online or private in Dubai, UAE. Courses from AED 2,000.";
+  "Request a free 1-on-1 Google Meet with mentor Gopi Chandran. Chat on WhatsApp +971 55 904 7030 first. Gopi sends the Meet link himself after you confirm genuine interest. Courses from AED 2,000.";
 
 export const metadata = pageMetadata({
   title: "Book a Google Meet with Mentor | Equity Fin Academy Dubai",
@@ -50,7 +50,8 @@ export default function BookMeetingPage() {
               </h1>
               <p style={{ maxWidth: "52ch", marginTop: 18 }}>
                 Choose Google Meet or a private in-person hour in Dubai. Name, WhatsApp number, a day, and a Dubai time
-                slot. The academy confirms the Meet link on WhatsApp +971 55 904 7030.
+                slot. Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. Gopi Chandran then sends the Google
+                Meet link himself on WhatsApp. This website does not generate or display a Meet link.
               </p>
               <MentorTrust />
               <p style={{ marginTop: 18 }}>

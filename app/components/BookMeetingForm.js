@@ -118,7 +118,9 @@ export default function BookMeetingForm({
           {done.unsaved
             ? "The academy could not store the request just now."
             : "Your free 1-on-1 request is saved."}{" "}
-          {formatLabel(done.format)} · {done.dayLabel} · {done.slotLabel}.
+          {formatLabel(done.format)} · {done.dayLabel} · {done.slotLabel}. Chat on WhatsApp and confirm genuine interest.
+          Gopi Chandran then sends the Google Meet link himself on WhatsApp +971 55 904 7030. This website does not
+          generate or display a Meet link.
         </p>
         <div className="cta-row">
           <a className="btn btn-primary" href={done.whatsapp} target="_blank" rel="noopener noreferrer">

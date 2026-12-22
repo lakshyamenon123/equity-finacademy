@@ -14,7 +14,8 @@ export const MEET_SLOTS = [
   { value: "evening", label: "Evening 6 PM–9 PM GST", start: "180000", end: "210000" },
 ];
 
-export const MEET_NOTE = "Free, private, no obligation — 1-on-1 with mentor Gopi Chandran";
+export const MEET_NOTE =
+  "Free, private, no obligation. Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. Gopi Chandran then sends the Google Meet link himself on WhatsApp. This website does not generate or display a Meet link.";
 
 function dubaiYmd(offsetDays = 0) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -70,7 +71,7 @@ export function meetSummary({ format, dayLabel, slotLabel, email, topic, experie
 export function meetWhatsappText({ name, dayLabel, slotLabel, format }) {
   const when = [dayLabel, slotLabel].filter(Boolean).join(" ");
   const place = format === "in-person" ? "a private in-person meeting in Dubai" : "a free 1-on-1 Google Meet";
-  return `Hi Gopi, I just booked ${place} for ${when} Dubai time. Name: ${name}`;
+  return `Hi Gopi, I would like to request ${place} for ${when} Dubai time. Name: ${name}. I confirm genuine interest and will wait for you to send the Google Meet link on WhatsApp.`;
 }
 
 export function meetWhatsappHref(details) {
@@ -83,7 +84,8 @@ export function googleCalendarHref({ dayStamp, slot, format }) {
   const place = format === "in-person" ? "Private in-person meeting, Dubai, UAE" : "Google Meet (Online)";
   const details = [
     `${place} with mentor Gopi Chandran.`,
-    "The Google Meet link will be confirmed on WhatsApp +971 55 904 7030.",
+    "Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. Gopi Chandran then sends the Google Meet link himself on WhatsApp.",
+    "This website does not generate or display a Meet link.",
     "Free, private, no obligation.",
   ].join(" ");
   const params = new URLSearchParams({
@@ -92,7 +94,7 @@ export function googleCalendarHref({ dayStamp, slot, format }) {
     dates: `${dayStamp}T${chosen.start}/${dayStamp}T${chosen.end}`,
     ctz: "Asia/Dubai",
     details,
-    location: format === "in-person" ? "Dubai, UAE" : "Google Meet",
+    location: format === "in-person" ? "Dubai, UAE" : "WhatsApp +971 55 904 7030",
   });
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
 }
