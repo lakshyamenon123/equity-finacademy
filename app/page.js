@@ -16,6 +16,7 @@ import { homeFaq } from "./lib/homeFaq";
 import { SITE } from "./lib/site";
 import { VIDEOS } from "./lib/videos";
 import EquitiCta from "./components/EquitiCta";
+import BookDemoWhatsApp from "./components/BookDemoWhatsApp";
 
 export const metadata = pageMetadata({
   title: "Forex & Trading Classes in Dubai, UAE",
@@ -47,13 +48,15 @@ export default function HomePage() {
               <span className="eyebrow">Private mentorship · Dubai, UAE</span>
               <h1 className="hero-display">Forex Training Academy in Dubai</h1>
               <p className="hero-sub">
-                Book a free demo class or a free 1-on-1 Google Meet with mentor Gopi Chandran. Private one-to-one or
+                Book a free demo class or request a free 1-on-1 Google Meet with mentor Gopi Chandran. Chat on WhatsApp
+                first. Gopi sends the Meet link himself after you confirm genuine interest. Private one-to-one or
                 small group classes, in Dubai or online. Courses from AED 2,000.
               </p>
               <p className="hero-sub">
                 <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. WhatsApp or call{" "}
                 <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
+              <BookDemoWhatsApp message="Hi, I was on the Equity Fin Academy home page and would like to book a free demo class." />
               <div className="cta-row">
                 <Link href="/book-meeting" className="btn btn-light">
                   Book Google Meet

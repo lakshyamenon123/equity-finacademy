@@ -5,7 +5,7 @@ export const closingFaq = [
   },
   {
     q: "What happens on the free 1-on-1 Google Meet?",
-    text: "You speak privately with Gopi Chandran about your experience, the chart you want to study, and whether a private hour or a small group fits your week. The call is free, private, and carries no obligation. The Meet link is confirmed on WhatsApp +971 55 904 7030.",
+    text: "You speak privately with Gopi Chandran about your experience, the chart you want to study, and whether a private hour or a small group fits your week. The call is free, private, and carries no obligation. Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. Gopi then sends the Google Meet link himself on WhatsApp. This website does not generate or display a Meet link.",
   },
   {
     q: "Private 1-on-1 or a small group?",

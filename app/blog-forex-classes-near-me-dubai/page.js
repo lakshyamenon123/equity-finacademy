@@ -11,16 +11,17 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import { SITE } from "../lib/site";
 import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-forex-classes-near-me-dubai";
-const headline = "Forex Classes Near Me in Dubai: What to Check Before You Visit";
+const headline = "Forex Classes Near Me in Dubai: Free Demo Before You Visit";
 const description =
-  "Forex classes near you in Dubai, UAE. Private or group, in the room or online. Book a free demo before you travel. Training from AED 2,000.";
+  "Forex classes near you in Dubai, UAE. Private or group, in the room or online. Book a free demo on WhatsApp before you travel. Training from AED 2,000.";
 
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Forex Classes Near Me in Dubai, UAE | Free Demo",
+  title: "Forex Classes Near Me in Dubai | Free Demo on WhatsApp",
   description,
   keywords:
     "forex classes near me Dubai, trading classes in Dubai, forex classes Dubai, group forex class Dubai, personal forex coaching UAE",
@@ -33,7 +34,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-10-29",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-22",
   type: "BlogPosting",
 });
 
@@ -63,8 +64,9 @@ export default function ForexClassesNearMeDubaiPost() {
 
             <div className="blog-article">
               <span className="eyebrow">TRADING CLASSES</span>
-              <h1>Forex Classes Near Me in Dubai: What to Check Before You Visit</h1>
-              <AuthorByline detail="29 Oct 2026 · 8 min read" />
+              <h1>{headline}</h1>
+              <AuthorByline detail="29 Oct 2026 · updated 22 Dec 2026 · 8 min read" />
+              <BookDemoWhatsApp message="Hi, I found forex classes near me in Dubai on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A phone in Dubai that searches for forex classes near me gets a map. The pin tells you a place is in the city. It does not tell you who teaches, whether the hour is a group class or a private lesson, or whether you will open a chart. Use the map for the trip. Use the questions below for the class. If the search was broader, and mixed stocks or gold with forex, start with <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link> and come back here once the subject is currencies.
@@ -135,7 +137,11 @@ export default function ForexClassesNearMeDubaiPost() {
               </p>
               <p>
                 Call <a href={`tel:${SITE.telephoneTel}`}>{SITE.telephoneDisplay}</a>, message on{" "}
-                <a href="https://wa.me/971559047030" target="_blank" rel="noopener noreferrer">
+                <a
+                  href="https://wa.me/971559047030?text=Hi%2C%20I%20found%20forex%20classes%20near%20me%20in%20Dubai%20and%20would%20like%20to%20book%20a%20free%20demo%20class."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   WhatsApp
                 </a>
                 , or use the <Link href="/contact">contact page</Link>. Say you want to enrol, and say which format.
@@ -161,8 +167,14 @@ export default function ForexClassesNearMeDubaiPost() {
                 <p>A group class or a private lesson in Dubai, UAE, and online across the UAE. The fee is quoted in AED.</p>
               </div>
               <div className="cta-row">
-                <a href="https://wa.me/971559047030" className="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                  WhatsApp
+                <a
+                  href="https://wa.me/971559047030?text=Hi%2C%20I%20found%20forex%20classes%20near%20me%20in%20Dubai%20and%20would%20like%20to%20book%20a%20free%20demo%20class."
+                  className="btn btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-wa-label="Book your free demo on WhatsApp"
+                >
+                  Book your free demo on WhatsApp
                 </a>
                 <Link href="/courses" className="btn btn-outline">
                   View Courses

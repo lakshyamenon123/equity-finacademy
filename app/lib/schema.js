@@ -25,7 +25,7 @@ const KNOWS_ABOUT = [
 ];
 
 const PERSON_SUMMARY =
-  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading.";
+  "Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He worked in financial institutions, and now trades full time and teaches students. He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading. He is based in Dubai, UAE. Profiles under the similar name Gopi Chand are other people.";
 
 function personNode() {
   return {
@@ -48,6 +48,16 @@ function personNode() {
     },
     sameAs: SITE.sameAs,
     knowsAbout: KNOWS_ABOUT,
+    homeLocation: {
+      "@type": "Place",
+      name: "Dubai, United Arab Emirates",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Dubai",
+        addressRegion: "Dubai",
+        addressCountry: "AE",
+      },
+    },
   };
 }
 
