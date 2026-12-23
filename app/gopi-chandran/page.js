@@ -91,7 +91,7 @@ export default function GopiChandranPage() {
   return (
     <>
       <JsonLd data={organizationSchema()} />
-      <JsonLd data={mentorProfileSchema()} />
+      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-23" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -340,9 +340,17 @@ export default function GopiChandranPage() {
               <a href={EQUITY_GLOBAL.url} target="_blank" rel="noopener noreferrer">
                 Equity Global on YouTube
               </a>
-              , and{" "}
+              ,{" "}
               <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">
                 Instagram @equity_global
+              </a>
+              ,{" "}
+              <a href={SITE.facebook} target="_blank" rel="noopener noreferrer">
+                Facebook
+              </a>
+              , and{" "}
+              <a href={SITE.tiktok} target="_blank" rel="noopener noreferrer">
+                TikTok
               </a>
               . The academy is also listed on{" "}
               <a href="https://www.crunchbase.com/organization/equity-fin-academy" target="_blank" rel="noopener noreferrer">

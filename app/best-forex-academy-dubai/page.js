@@ -95,6 +95,7 @@ export default function BestForexAcademyDubaiPage() {
           name: "How to Choose the Best Forex Academy in Dubai",
           description,
           path,
+          dateModified: "2026-12-23",
         })}
       />{" "}
       <JsonLd
@@ -163,12 +164,22 @@ export default function BestForexAcademyDubaiPage() {
             </p>{" "}
             <p>
               {" "}
+              If the search was the best forex academy in Dubai, or a forex
+              training academy in Dubai or the UAE, start with the named
+              teacher. At Equity Fin Academy that teacher is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link>. He founded the
+              academy, has financial-institution experience, trades full time,
+              and is a UAE-licensed mentor. Private one-to-one and group classes
+              run in Dubai, UAE, and online across the UAE. Training starts from
+              AED 2,000. The demo class is free.{" "}
+            </p>{" "}
+            <p>
+              {" "}
               The rest of this page turns that description into checks you can
-              make before you book. A ranking line on a search result does not
-              tell you who will be in the room, whether a private hour exists,
-              or what the first dirham figure is. Those are the facts a
-              professional week can use. The mentor profile is{" "}
-              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. The topic lists
+              make before you book. Those checks ask who will be in the room,
+              whether a private hour exists, and what the first dirham figure
+              is. The mentor profile is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link>. The topic lists
               are on <Link href="/courses">forex courses</Link>. The city page
               is the{" "}
               <Link href="/forex-academy-in-dubai">forex academy in Dubai</Link>

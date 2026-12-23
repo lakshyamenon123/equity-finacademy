@@ -8,7 +8,7 @@ import MentorTrust from "../components/MentorTrust";
 import OpenChatLink from "../components/OpenChatLink";
 import JsonLd from "../components/JsonLd";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, localAcademySchema, webPageSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, localAcademySchema, personSchema, webPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
@@ -117,8 +117,16 @@ const whyDubai = [
 export default function ForexAcademyDubaiPage() {
   return (
     <>
-      <JsonLd data={webPageSchema({ name: pageTitle, description: pageDescription, path })} />
-      <JsonLd data={localAcademySchema({ description: pageDescription, path })} />
+      <JsonLd
+        data={webPageSchema({
+          name: pageTitle,
+          description: pageDescription,
+          path,
+          dateModified: "2026-12-23",
+        })}
+      />
+      <JsonLd data={localAcademySchema()} />
+      <JsonLd data={personSchema()} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -147,8 +155,9 @@ export default function ForexAcademyDubaiPage() {
                   in Dubai, from complete beginner onward.
                 </h1>
                 <p className="hero-sub" style={{ marginTop: 22 }}>
-                  Book a free demo class with mentor Gopi Chandran. Private one-to-one or small group classes, in Dubai
-                  or online. Courses from AED 2,000.
+                  Equity Fin Academy is a forex training academy in Dubai, UAE. The mentor is{" "}
+                  <Link href="/gopi-chandran">Gopi Chandran</Link>. Book a free demo class. Private one-to-one or small
+                  group classes, in Dubai or online. Courses from AED 2,000.
                 </p>
                 <BookDemoWhatsApp message="Hi, I was on the Dubai academy page (/forex-academy-in-dubai) at Equity Fin Academy and would like to book a free demo class." />
                 <p className="hero-sub" style={{ marginTop: 14 }}>
@@ -207,7 +216,7 @@ export default function ForexAcademyDubaiPage() {
         <section className="tight">
           <div className="container prose-block">
             <p>
-              The mentor is <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. The training offer, with both formats, is the{" "}
+              The mentor is <Link href="/gopi-chandran">Gopi Chandran</Link>. The training offer, with both formats, is the{" "}
               <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> page. Students outside Dubai should use the{" "}
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link> page. A map search has its own checklist:{" "}
               <Link href="/blog-forex-classes-near-me-dubai">forex classes near me in Dubai</Link>. The study order, if you are not ready to book, is{" "}

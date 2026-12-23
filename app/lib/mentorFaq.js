@@ -9,6 +9,6 @@ export const mentorFaq = [
   },
   {
     q: "Who is Gopi Chandran?",
-    text: "Gopi Chandran, also written Gopichandran, is the founder and lead forex mentor of Equity Fin Academy, the forex training academy in Dubai. He teaches one-to-one private lessons, live trading and training, and group classes on MetaTrader 5, and he publishes on the Equity Global YouTube channels in English and Malayalam and on Instagram as equity_global.",
+    text: "Gopi Chandran, also written Gopichandran, is the founder and lead forex mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. He teaches one-to-one private lessons, live trading and training, and group classes on MetaTrader 5. His profile is https://www.equityfinacademy.com/gopi-chandran.",
   },
 ];

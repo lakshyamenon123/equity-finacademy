@@ -13,7 +13,7 @@ import { advancedTopics, basicTopics } from "../lib/curriculum";
 import { pageMetadata } from "../lib/seo";
 import RelatedTraining from "../components/RelatedTraining";
 import FaqList from "../components/FaqList";
-import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, webPageSchema } from "../lib/schema";
+import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, personSchema, webPageSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
 import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
@@ -79,8 +79,16 @@ const Check = () => (
 export default function CoursesPage() {
   return (
     <>
-      <JsonLd data={webPageSchema({ name: coursesTitle, description: coursesDescription, path: "/courses" })} />
-      <JsonLd data={localAcademySchema({ description: coursesDescription, path: "/courses" })} />
+      <JsonLd
+        data={webPageSchema({
+          name: coursesTitle,
+          description: coursesDescription,
+          path: "/courses",
+          dateModified: "2026-12-23",
+        })}
+      />
+      <JsonLd data={localAcademySchema()} />
+      <JsonLd data={personSchema()} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -105,7 +113,10 @@ export default function CoursesPage() {
                 Forex trading courses in Dubai
               </h1>
               <p style={{ maxWidth: "46ch", marginTop: 18 }}>
-                Book a free demo class. Private one-to-one or small group classes, in Dubai or online. Courses from AED 2,000, with the programme tailored to your experience, schedule and goals.
+                A forex course in Dubai at Equity Fin Academy is taught by{" "}
+                <Link href="/gopi-chandran">Gopi Chandran</Link>. Book a free demo class. Private one-to-one or small
+                group classes, in Dubai or online. Courses from AED 2,000, with the programme tailored to your
+                experience, schedule and goals.
               </p>
               <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
               <p style={{ maxWidth: "46ch" }}>

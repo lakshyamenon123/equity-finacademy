@@ -7,11 +7,13 @@
  * ratingCount, and "30+" is a lower bound, not a total. The 5.0 rating stays in
  * visible copy. There is no YouTube star rating, so the 200+ figure is copy only.
  *
- * No Facebook URL was given, so the Facebook icon is removed rather than linked to "#".
+ * Verified public profiles: YouTube Equity Global and Equity Global English,
+ * Instagram equity_global, Facebook equityglobal3, TikTok equityglobal3.
+ * No LinkedIn URL for this Gopi Chandran was verified, so none is published.
  *
  * TODO(owner): A logo file for Organization.logo. public/mentor.jpg is a portrait, not a logo.
  * TODO(owner): Confirm the map pin. Coordinates below are the pin used on the map.
- * The public address is Dubai, UAE. Do not publish a floor or a building name.
+ * The public address is Dubai, UAE. Do not publish a floor, a building name, or an area name.
  * TODO(owner): datePublished for articles that existed before 23 Oct 2026. Those posts
  * do not record a date, so Article schema omits it.
  *
@@ -20,7 +22,6 @@
  * because Next.js redirects /page/ to /page. absoluteUrl("/") is the single homepage URL.
  * Online study is offered across the UAE as well as in-person classes in Dubai. Fees are quoted on enquiry.
  * TODO(owner): An exact Google review total, if reviewCount should be added. 30 is a floor, not a total.
- * TODO(owner): A Facebook profile URL, if one exists.
  */
 
 export const SITE = {
@@ -32,7 +33,7 @@ export const SITE = {
   description:
     "Forex training academy in Dubai and the UAE. Private one-to-one lessons and group classes with live trading sessions, in person in Dubai and online across the UAE. Open 24/7.",
   address: {
-    addressLocality: "Al Qusais",
+    addressLocality: "Dubai",
     addressRegion: "Dubai",
     addressCountry: "AE",
   },
@@ -40,15 +41,19 @@ export const SITE = {
     latitude: 25.264256,
     longitude: 55.38529,
   },
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Equity+Fin+Academy+Al+Qusais+Dubai",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Equity+Fin+Academy+Dubai",
   openDays: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
   opens: "00:00",
   closes: "23:59",
   instagram: "https://www.instagram.com/equity_global/",
+  facebook: "https://www.facebook.com/equityglobal3",
+  tiktok: "https://www.tiktok.com/@equityglobal3",
   sameAs: [
     "https://www.youtube.com/channel/UCTjkKXSStHPPA64qCCSPTOg",
     "https://www.youtube.com/@equityglobalenglish9299",
     "https://www.instagram.com/equity_global/",
+    "https://www.facebook.com/equityglobal3",
+    "https://www.tiktok.com/@equityglobal3",
   ],
   studentsTrained: 2000,
   yearsFullTimeTrading: 10,

@@ -6,7 +6,14 @@ import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
 import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, privateCourseSchema } from "../lib/schema";
+import {
+  breadcrumbSchema,
+  faqPageSchema,
+  organizationSchema,
+  personSchema,
+  privateCourseSchema,
+  webPageSchema,
+} from "../lib/schema";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 
@@ -15,7 +22,7 @@ const path = "/private-group-forex-training-dubai";
 export const metadata = pageMetadata({
   title: "Private & Group Forex Training Dubai | Equity Fin Academy",
   description:
-    "Private one-to-one forex classes and group classes in Dubai, plus live online study across the UAE. Live trading sessions. Fee quoted in AED when you enquire.",
+    "Private one-to-one forex classes and group classes in Dubai, plus live online study across the UAE. Live trading sessions. Training from AED 2,000.",
   keywords:
     "private forex training Dubai, one to one forex classes Dubai, personal forex coaching UAE, group forex training classes Dubai, live trading sessions Dubai, forex classes near me Dubai",
   path,
@@ -24,11 +31,11 @@ export const metadata = pageMetadata({
 const pageFaq = [
   {
     q: "Do you offer private one-to-one forex classes in Dubai?",
-    text: "Yes. Equity Fin Academy offers private one-to-one forex lessons in Dubai, UAE, including live trading sessions and training. Private and group forex training starts from AED 2,000, with the programme tailored to your experience, schedule and goals.",
+    text: "Yes. Equity Fin Academy offers private one-to-one forex classes in Dubai, UAE, taught by Gopi Chandran, including live trading sessions and training. Private and group forex training starts from AED 2,000, with the programme tailored to your experience, schedule and goals.",
   },
   {
     q: "Are the forex classes in Dubai also taught as a group?",
-    text: "Yes. The Basic to Intermediate and Advanced Institutional Strategies tracks run as live group cohorts in Dubai, with live trading sessions and training on a shared syllabus. You can choose a group seat or a private one-to-one lesson.",
+    text: "Yes. The Basic to Intermediate and Advanced Institutional Strategies tracks run as live group forex classes in Dubai, UAE, with Gopi Chandran, live trading sessions, and a shared syllabus. You can choose a group seat or a private one-to-one lesson. Training starts from AED 2,000.",
   },
   {
     q: "Where are forex classes near me if I am in Dubai?",
@@ -49,6 +56,17 @@ export default function PrivateGroupForexTrainingPage() {
           { name: "Private and Group Forex Training", path },
         ])}
       />
+      <JsonLd
+        data={webPageSchema({
+          name: "Private and Group Forex Training in Dubai",
+          description:
+            "Private one-to-one forex classes and group forex classes in Dubai, UAE, with Gopi Chandran. Training from AED 2,000.",
+          path,
+          dateModified: "2026-12-23",
+        })}
+      />
+      <JsonLd data={organizationSchema()} />
+      <JsonLd data={personSchema()} />
       <JsonLd data={faqPageSchema(pageFaq)} />
       <JsonLd data={privateCourseSchema()} />
       <Header active="private-group" />
@@ -66,9 +84,10 @@ export default function PrivateGroupForexTrainingPage() {
               Private one-to-one lessons and group forex classes in Dubai.
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "66ch" }}>
-              Equity Fin Academy offers both. Private forex training, one-to-one forex classes, and personal forex
-              coaching in the UAE are a booked lesson with the instructor. Group forex training is the shared cohort.
-              Both include live trading sessions and training at the Dubai classroom.
+              Equity Fin Academy offers both. Private one-to-one forex classes in Dubai and group forex classes in
+              Dubai are taught by <Link href="/gopi-chandran">Gopi Chandran</Link>. A private hour is a booked lesson
+              on your chart. A group class follows the shared syllabus. Both include live trading sessions in Dubai,
+              UAE, or online across the UAE. Training starts from AED 2,000.
             </p>
           </div>
         </section>
@@ -113,7 +132,7 @@ export default function PrivateGroupForexTrainingPage() {
             <p>
               To book a private lesson, call <a href="tel:+971559047030">+971 55 904 7030</a> or use the{" "}
               <Link href="/contact">contact form</Link> and say you want one-to-one. Ask the fee and the next
-              available session. The instructor is <Link href="/about">Gopi Chandran</Link>.
+              available session. The instructor is <Link href="/gopi-chandran">Gopi Chandran</Link>.
             </p>
             <p>
               WhatsApp access is separate. Students on Advanced Institutional Strategies keep lifetime access to the

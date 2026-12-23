@@ -6,7 +6,7 @@ import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
 import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema, webPageSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
@@ -63,6 +63,17 @@ export default function ForexMentorshipDubaiPage() {
           { name: "Forex Mentorship in Dubai", path },
         ])}
       />
+      <JsonLd
+        data={webPageSchema({
+          name: "Forex Mentorship in Dubai",
+          description:
+            "Gopi Chandran is the forex mentor at Equity Fin Academy in Dubai, UAE. Private one-to-one and group classes. Training from AED 2,000.",
+          path,
+          dateModified: "2026-12-23",
+        })}
+      />
+      <JsonLd data={organizationSchema()} />
+      <JsonLd data={personSchema()} />
       <JsonLd data={faqPageSchema(pageFaq)} />
       <Header active="mentorship-dubai" />
       <main>
@@ -78,7 +89,7 @@ export default function ForexMentorshipDubaiPage() {
               Forex Mentorship in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
-              Forex mentorship in Dubai, at this academy, means a trading coach who will look at your chart and say what was early. The coach is Gopi Chandran. This page is about that coaching. The comparison of a private hour and a group cohort lives on a different page, so you are not reading the same article twice.
+              Forex mentorship in Dubai, at this academy, means a trading coach who will look at your chart and say what was early. The coach is <Link href="/gopi-chandran">Gopi Chandran</Link>, founder and lead mentor of Equity Fin Academy. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. This page is about that coaching. The comparison of a private hour and a group cohort lives on a different page, so you are not reading the same article twice.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <span className="topic-chip">Trading coach in Dubai</span>
@@ -91,8 +102,8 @@ export default function ForexMentorshipDubaiPage() {
               <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
                 WhatsApp +971 55 904 7030
               </a>
-              <Link href="/about" className="btn btn-outline">
-                Meet the coach
+              <Link href="/gopi-chandran" className="btn btn-outline">
+                Gopi Chandran
               </Link>
               <OpenChatLink className="btn btn-outline">Ask about mentorship</OpenChatLink>
             </div>
@@ -106,7 +117,7 @@ export default function ForexMentorshipDubaiPage() {
               A trading coach in Dubai is easy to advertise and harder to pin down. Some pages use the word for a group webinar. Some use it for a chat thread. Some use it for a person who will sit with your chart and disagree with you. Equity Fin Academy uses it for the last of those, and then splits it into pieces you can actually book, because a vague mentorship is how fees become confusing.
             </p>
             <p>
-              The coach is <Link href="/about">Gopi Chandran</Link>, founder and lead instructor, with an MBA in Finance. He teaches the live classes. More than 2,000 students have been trained through the Equity Global channel and live mentorship. The academy is rated 5.0 on Google from 30+ reviews. The channels carry 200+ YouTube reviews and comments. The academy is open 24/7. Those are the public facts. They describe reach and a rating. They do not describe a result on your account.
+              The coach is <Link href="/gopi-chandran">Gopi Chandran</Link>, founder and lead mentor. He teaches the live classes. More than 2,000 students have been trained through the Equity Global channel and live mentorship. The academy is rated 5.0 on Google from 30+ reviews. The channels carry 200+ YouTube reviews and comments. The academy is open 24/7. Those are the public facts. They describe reach and a rating. They do not describe a result on your account.
             </p>
             <p>
               If you only want to know whether to sit alone or with a cohort, stop here and read{" "}

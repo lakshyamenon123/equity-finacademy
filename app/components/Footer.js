@@ -77,6 +77,12 @@ export default function Footer() {
               <a href={EQUITY_GLOBAL.url} target="_blank" rel="noopener noreferrer">
                 YouTube · Malayalam
               </a>
+              <a href="https://www.facebook.com/equityglobal3" target="_blank" rel="noopener noreferrer">
+                Facebook
+              </a>
+              <a href="https://www.tiktok.com/@equityglobal3" target="_blank" rel="noopener noreferrer">
+                TikTok
+              </a>
             </p>
           </div>
 
@@ -89,7 +95,7 @@ export default function Footer() {
               <Link href="/free-trading-plan">Free Trading Plan</Link>
               <Link href="/executive-market-briefing">Executive Market Briefing</Link>
               <Link href="/about">About Us</Link>
-              <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>
+              <Link href="/gopi-chandran">Gopi Chandran</Link>
               <Link href="/why-choose-us">Why Choose Us</Link>
               <Link href="/courses">Forex Courses</Link>
               <Link href="/pricing">Pricing</Link>
