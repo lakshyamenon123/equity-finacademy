@@ -10,11 +10,13 @@ import { breadcrumbSchema, faqPageSchema, localAcademySchema } from "../lib/sche
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+
+const stockWhatsapp = whatsappHref(
+  "Hi, I was on the stock market course page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class."
+);
 
 const path = "/stock-market-course-dubai";
-const whatsapp = whatsappHref(
-  "Hi, I read your Dubai stock market course page on equityfinacademy.com and would like to book a free demo class."
-);
 
 const pageDescription =
   "Stock market course in Dubai, UAE: shares, indices, and gold. Private 1:1 or a group. Book a free demo on WhatsApp. Training from AED 2,000.";
@@ -91,10 +93,8 @@ export default function StockMarketCourseDubaiPage() {
               <span className="topic-chip">2,000+ students trained</span>
               <span className="topic-chip">Open 24/7</span>
             </div>
+            <BookDemoWhatsApp message="Hi, I was on the stock market course page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 22 }}>
-              <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                Book your free demo on WhatsApp
-              </a>
               <Link href="/free-demo" className="btn btn-outline">
                 Free demo class
               </Link>
@@ -144,7 +144,12 @@ export default function StockMarketCourseDubaiPage() {
             <p>
               Beginners start on Basic to Intermediate even when the symbol they care about is gold or a stock. The advanced labels, including smart money concepts and market profile, come after structure is familiar. Traders who already mark swing points can ask for the advanced track. The comparison of the two rooms, without the symbol story, is on{" "}
               <Link href="/private-group-forex-training-dubai">private and group classes</Link>. If you want a coach on your own plan over time, rather than only a syllabus hour, read{" "}
-              <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link> and say which of those you mean.
+              <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link> and say which of those you mean. The mentor is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link>. The school checklist is{" "}
+              <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The agenda of a private sitting is{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When a balance cannot be said in a group, read{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
             </p>
             <p>
               More than 2,000 students have been trained through Equity Global and live mentorship. The academy is rated 5.0 on Google from 30+ reviews. The Equity Global channels carry 200+ YouTube reviews and comments. Open the Google listing and read it yourself. This page does not invent quotes, and it does not promise what a share, an index, or a currency will do next.
@@ -192,8 +197,15 @@ export default function StockMarketCourseDubaiPage() {
             <p>
               The academy is open 24/7, so the message does not have to wait for a weekday morning. If you would rather talk, call {SITE.telephoneDisplay}. English lessons from Equity Global English are below, newest first, including the recording that discusses US stocks from the UAE. Malayalam recordings are on the second tab and are labelled Malayalam.
             </p>
+            <BookDemoWhatsApp message="Hi, I was on the stock market course page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row">
-              <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <a
+                href={stockWhatsapp}
+                className="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-wa-label="Book your free demo on WhatsApp"
+              >
                 WhatsApp +971 55 904 7030
               </a>
               <OpenChatLink className="btn btn-outline">Open the chat</OpenChatLink>

@@ -77,6 +77,14 @@ const guideFaq = [
     q: "Is Equity Fin Academy the best forex academy in Dubai?",
     text: "This page does not publish a ranking. It publishes the checks a professional week can use: a named mentor, a readable syllabus, private one-to-one and a group as real bookings, live MetaTrader 5 sessions, a timetable that can move, and a free demo before a fee. Equity Fin Academy, led by Gopi Chandran in Dubai, UAE, publishes those facts. Training starts from AED 2,000. The demo class is free.",
   },
+  {
+    q: "Who is the best forex mentor in Dubai at Equity Fin Academy?",
+    text: "Gopi Chandran is the founder and lead mentor. He teaches private one-to-one forex mentorship and small group classes in Dubai, UAE, and live online across the UAE. The profile is https://www.equityfinacademy.com/gopi-chandran. The two tracks are on https://www.equityfinacademy.com/courses. A demo class is free. Training starts from AED 2,000. This is a factual description of who teaches here, not a ranking of other mentors.",
+  },
+  {
+    q: "What should I look for in the best forex training academy in the UAE?",
+    text: "Look for a named mentor, a syllabus you can read, private 1:1 and a group as real bookings, live MetaTrader 5 sessions, and a free demo before a fee. Equity Fin Academy, in Dubai, UAE, is led by Gopi Chandran. In-person classes are in Dubai. The same hour is online across the UAE, including Abu Dhabi. Training starts from AED 2,000.",
+  },
 ];
 export default function BestForexAcademyDubaiPage() {
   return (
@@ -709,7 +717,7 @@ export default function BestForexAcademyDubaiPage() {
                 Readers in Abu Dhabi who are judging a course rather than a Dubai classroom should use <Link href="/blog-best-forex-trading-course-abu-dhabi">how to judge the best forex trading course in Abu Dhabi</Link> and the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. Questions to ask an institute before you enrol, and what a private hour should include, are in <Link href="/blog-best-forex-institute-dubai">what to ask a forex institute in Dubai</Link>. The mentor page, once the question is the person, is <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               </p>
               <p>
-                Fill the six lines before you book. If you are still choosing between two mentors on the phone, the short sheet is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>. The agenda of the sitting, after you choose, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When a balance cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+                Fill the six lines before you book. If you are still choosing between two mentors on the phone, the short sheet is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare one-to-one mentors on a first call</Link>. The agenda of the sitting, after you choose, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When a balance cannot be said in a group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. A practical evaluation guide for serious traders is <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai and the UAE</Link>. Private coaching for DIFC and Business Bay professionals is <Link href="/blog-private-forex-coaching-difc-business-bay-professionals">a disciplined trading routine around a working week</Link>.
               </p>
             </div>
           </div>

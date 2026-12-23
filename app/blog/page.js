@@ -20,6 +20,34 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-best-forex-mentor-dubai-how-to-choose",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+        <path d="M15 8h5M17.5 5.5v5" />
+      </>
+    ),
+    cat: "Mentor",
+    title: "How to Choose the Best Forex Mentor in Dubai & UAE: What Serious Traders Look For",
+    desc: "A practical evaluation guide: live-chart teaching, private 1:1 or a small group, Dubai session times, a free demo, and training from AED 2,000.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-private-forex-coaching-difc-business-bay-professionals",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+        <path d="M15 8h5M17.5 5.5v5" />
+      </>
+    ),
+    cat: "Private",
+    title: "Private Forex Coaching for DIFC & Business Bay Professionals: Structuring a Disciplined Trading Routine",
+    desc: "How executives in DIFC, Business Bay, Downtown Dubai, Dubai Marina, Palm Jumeirah, and Abu Dhabi place a private hour around London and New York overlaps.",
+    time: "14 min read",
+  },
+  {
     href: "/blog-best-forex-academy-dubai-verification-checklist",
     icon: (
       <>
