@@ -10,9 +10,8 @@ const DIRECTORY_URLS = [
   "https://uaeclick.com/equity-fin-academy",
 ];
 
-// Organization profiles only. Person.sameAs stays the mentor's own channels:
-// Equity Global, Equity Global English, and Instagram. Crunchbase and the
-// UAE directory listings describe the academy, so they sit on Organization.
+// Person.sameAs is the mentor's public channels. Organization.sameAs adds the
+// academy listings. Crunchbase and the UAE directories describe the academy.
 const organizationSameAs = [...SITE.sameAs, CRUNCHBASE_URL, ...DIRECTORY_URLS];
 
 const KNOWS_ABOUT = [
@@ -148,9 +147,9 @@ export function absoluteListItem(position, name, path) {
   };
 }
 
-export function webPageSchema({ name, description, path }) {
+export function webPageSchema({ name, description, path, dateModified }) {
   const url = absoluteUrl(path);
-  return {
+  const page = {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": url,
@@ -177,7 +176,10 @@ export function webPageSchema({ name, description, path }) {
         addressCountry: "AE",
       },
     },
+    author: { "@id": PERSON_ID },
   };
+  if (dateModified) page.dateModified = dateModified;
+  return page;
 }
 
 export function websiteSchema() {
@@ -237,38 +239,18 @@ export function organizationSchema() {
   };
 }
 
-// Page-level school node for a location or course URL. The canonical
-// organization stays on the homepage @id. Address is Dubai, UAE only.
-export function localAcademySchema({ description, path }) {
-  const url = absoluteUrl(path);
-  return {
-    "@context": "https://schema.org",
-    "@type": ["EducationalOrganization", "LocalBusiness"],
-    "@id": `${url}#local`,
-    name: SITE.name,
-    description,
-    url,
-    telephone: SITE.telephoneTel,
-    image: `${SITE.url}/og-image.png`,
-    priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Dubai",
-      addressRegion: "Dubai",
-      addressCountry: "AE",
-    },
-    areaServed,
-    parentOrganization: { "@id": `${SITE.url}/#organization` },
-    currenciesAccepted: "AED",
-    inLanguage: "en-AE",
-  };
+// Location and course pages used to emit a second LocalBusiness with its own
+// @id. That split the academy entity. Every page now points at the same
+// organization node, with founder and sameAs.
+export function localAcademySchema() {
+  return organizationSchema();
 }
 
 // ProfilePage wrapper. The Person node is mainEntity, with @id PERSON_ID,
 // so Organization.founder and Article.author can point at the same person.
-export function mentorProfileSchema() {
+export function mentorProfileSchema({ dateModified } = {}) {
   const url = absoluteUrl("/gopi-chandran");
-  return {
+  const page = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "@id": `${url}#profile`,
@@ -277,8 +259,11 @@ export function mentorProfileSchema() {
     description: PERSON_SUMMARY,
     inLanguage: "en-AE",
     isPartOf: { "@id": `${SITE.url}/#website` },
+    about: { "@id": PERSON_ID },
     mainEntity: personNode(),
   };
+  if (dateModified) page.dateModified = dateModified;
+  return page;
 }
 
 export function personSchema() {

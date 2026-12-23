@@ -1,6 +1,6 @@
 # Equity Fin Academy
 
-Next.js site for the forex academy in Al Qusais, Dubai.
+Next.js site for the forex academy in Dubai, UAE.
 
 ## Chat and enquiries
 

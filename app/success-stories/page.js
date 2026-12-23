@@ -79,7 +79,7 @@ export default function SuccessStoriesPage() {
                 rated 5.0 on Google from 30+ reviews. The Equity Global channel has 200+ YouTube reviews and comments.
               </p>
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Equity+Fin+Academy+Al+Qusais+Dubai"
+                href="https://www.google.com/maps/search/?api=1&query=Equity+Fin+Academy+Dubai"
                 target="_blank"
                 rel="noopener"
                 className="btn btn-primary"

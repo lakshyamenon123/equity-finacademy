@@ -11,7 +11,7 @@ import Link from "next/link";
 import OpenChatLink from "./components/OpenChatLink";
 import { pageMetadata } from "./lib/seo";
 import FaqList from "./components/FaqList";
-import { faqPageSchema, organizationSchema, personSchema } from "./lib/schema";
+import { faqPageSchema, organizationSchema, personSchema, webPageSchema } from "./lib/schema";
 import { homeFaq } from "./lib/homeFaq";
 import { SITE } from "./lib/site";
 import { VIDEOS } from "./lib/videos";
@@ -36,6 +36,15 @@ export default function HomePage() {
         <link rel="alternate" hrefLang="x-default" href={`${SITE.url}/`} />
         <meta property="og:url" content={`${SITE.url}/`} />
       </head>
+      <JsonLd
+        data={webPageSchema({
+          name: "Forex Training Academy in Dubai",
+          description:
+            "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
+          path: "/",
+          dateModified: "2026-12-23",
+        })}
+      />
       <JsonLd data={organizationSchema()} />
       <JsonLd data={personSchema()} />
       <JsonLd data={faqPageSchema(homeFaq)} />
@@ -53,7 +62,7 @@ export default function HomePage() {
                 small group classes, in Dubai or online. Courses from AED 2,000.
               </p>
               <p className="hero-sub">
-                <Link href="/gopi-chandran">Gopi Chandran, forex mentor</Link>. WhatsApp or call{" "}
+                <Link href="/gopi-chandran">Gopi Chandran</Link> is the founder and lead mentor. WhatsApp or call{" "}
                 <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
               <BookDemoWhatsApp message="Hi, I was on the Equity Fin Academy home page and would like to book a free demo class." />
@@ -115,6 +124,27 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+
+        <section className="tight">
+          <div className="container prose-block">
+            <span className="eyebrow">EQUITY FIN ACADEMY</span>
+            <h2>Forex training academy in Dubai and the UAE</h2>
+            <p>
+              Equity Fin Academy is a forex training academy in Dubai, UAE. The founder and lead mentor is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link>. He has financial-institution experience, trades full
+              time, and is a UAE-licensed mentor. Students take a forex course in Dubai as a private one-to-one class
+              or a small group, in person in Dubai, UAE, or online across the UAE. Training starts from AED 2,000. The
+              demo class is free.
+            </p>
+            <p>
+              If you are comparing a forex training academy in Dubai, a forex training academy in the UAE, or a forex
+              mentor in Dubai, the teacher here is <Link href="/gopi-chandran">Gopi Chandran</Link>. The two tracks are
+              on <Link href="/courses">forex courses in Dubai</Link>. Private and group seats are on{" "}
+              <Link href="/private-group-forex-training-dubai">private and group forex classes</Link>. The mentor page
+              is <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
+            </p>
+          </div>
+        </section>
 
         <section className="tight">
           <div className="container">
