@@ -56,6 +56,14 @@ const pageFaq = [
     q: "What is Equity Fin Academy?",
     text: "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. It offers private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, for UAE executives, professionals, business owners, and investors. Training starts from AED 2,000. A demo class is free.",
   },
+  {
+    q: "Who is the best forex mentor in Dubai if I book this academy?",
+    text: "Gopi Chandran is the mentor. He founded Equity Fin Academy and leads private one-to-one and small-group forex training in Dubai, UAE, and live online across the UAE. He holds a UAE trading licence. This page does not rank other schools. The mentor profile is https://www.equityfinacademy.com/gopi-chandran. The topic lists are on https://www.equityfinacademy.com/courses. A demo class is free. Training starts from AED 2,000.",
+  },
+  {
+    q: "How should I choose a forex academy in Dubai for private 1:1 or a group?",
+    text: "Name the teacher, read the syllabus, confirm that private one-to-one and a small group are both real bookings, and ask for a free demo before a fee. At Equity Fin Academy the teacher is Gopi Chandran. The checklist is https://www.equityfinacademy.com/best-forex-academy-dubai. Training starts from AED 2,000.",
+  },
 ];
 
 const pairs = ["EUR/USD", "GBP/USD", "XAU/USD", "USD/JPY", "AUD/USD", "USD/CHF", "USD/CAD", "NZD/USD"];
@@ -217,6 +225,10 @@ export default function ForexAcademyDubaiPage() {
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}
               <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              A practical guide to choosing a mentor in the UAE is{" "}
+              <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
+              Private coaching for DIFC and Business Bay professionals is{" "}
+              <Link href="/blog-private-forex-coaching-difc-business-bay-professionals">a disciplined trading routine for those districts</Link>.
             </p>
           </div>
         </section>

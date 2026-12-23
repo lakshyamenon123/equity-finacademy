@@ -19,12 +19,12 @@ import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseC
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
-const coursesTitle = "Forex trading courses in Dubai";
+const coursesTitle = "Forex Courses in Dubai, UAE | Private 1:1 & Group";
 const coursesDescription =
-  "Forex trading courses in Dubai, UAE, and chart classes for a share, an index, or gold. Private, group, weekend, or online. Free demo. From AED 2,000.";
+  "Private 1-on-1 forex mentorship with Gopi Chandran, plus group classes in Dubai, UAE. Book a free demo. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Courses in Dubai, UAE | Private",
+  title: "Forex Courses in Dubai, UAE | Private 1:1 & Group | Equity Fin Academy",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -153,6 +153,10 @@ export default function CoursesPage() {
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}
               <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              A practical evaluation guide is{" "}
+              <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
+              Private coaching for DIFC and Business Bay professionals is{" "}
+              <Link href="/blog-private-forex-coaching-difc-business-bay-professionals">a disciplined trading routine for those districts</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
               <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live online course</Link> are three different jobs. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a visa question and a bank question off the chart. Two notes help before you choose the hour. <Link href="/blog-forex-chart-timeframes-dubai">Which chart timeframe to open</Link> is the button to have ready. <Link href="/blog-mt5-order-ticket-dubai">The MT5 order ticket</Link> names the fields a live hour will point at. After a few demo fills, <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link> is how a busy week looks at those rows. Choose the first hour before you ask for a price. A shared evening after a UAE workday is{" "}

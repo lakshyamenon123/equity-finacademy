@@ -37,6 +37,8 @@ function personNode() {
     url: absoluteUrl("/gopi-chandran"),
     image: `${SITE.url}/mentor.jpg`,
     description: PERSON_SUMMARY,
+    disambiguatingDescription:
+      "Gopi Chandran is the Dubai-based forex mentor and founder of Equity Fin Academy in Dubai, UAE. He is not the same person as unrelated namesakes, including profiles in India.",
     worksFor: {
       "@type": "EducationalOrganization",
       "@id": ORG_ID,
@@ -271,7 +273,7 @@ export function mentorProfileSchema() {
     "@type": "ProfilePage",
     "@id": `${url}#profile`,
     url,
-    name: "Gopi Chandran — Forex Mentor in Dubai",
+    name: "Gopi Chandran — Dubai Forex Mentor & Founder of Equity Fin Academy",
     description: PERSON_SUMMARY,
     inLanguage: "en-AE",
     isPartOf: { "@id": `${SITE.url}/#website` },

@@ -12,9 +12,9 @@ import { SITE } from "../lib/site";
 import { EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH } from "../lib/videos";
 
 const path = "/gopi-chandran";
-const title = "Gopi Chandran — Forex Mentor in Dubai | Equity Fin Academy";
+const title = "Gopi Chandran — Dubai Forex Mentor & Founder | Equity Fin Academy";
 const description =
-  "Gopi Chandran is a UAE-licensed forex mentor in Dubai and founder of Equity Fin Academy. Full-time trader. Equity Global on YouTube. From AED 2,000.";
+  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy, Dubai, UAE. UAE-licensed. Equity Global on YouTube. Training from AED 2,000.";
 
 const mentorPageFaq = [
   {
@@ -43,7 +43,15 @@ const mentorPageFaq = [
   },
   {
     q: "Who is the best forex mentor in Dubai?",
-    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy, a forex training academy in Dubai, UAE. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, for executives, professionals, business owners, and investors. A demo class is free, and training is from AED 2,000. WhatsApp +971 55 904 7030.",
+    text: "This page does not publish a ranking of mentors. It identifies the teacher at Equity Fin Academy: Gopi Chandran, founder and lead mentor in Dubai, UAE. He teaches private one-to-one mentoring and small group classes, with live trading sessions on MetaTrader 5, for executives, professionals, business owners, and investors. A demo class is free, and training is from AED 2,000. WhatsApp +971 55 904 7030.",
+  },
+  {
+    q: "Who is the Gopi Chandran forex mentor in Dubai?",
+    text: "Gopi Chandran is the Dubai-based forex mentor and founder of Equity Fin Academy in Dubai, UAE. He holds a UAE trading licence, worked in financial institutions, and now trades full time and teaches students. He hosts Equity Global on YouTube. Search results for Gopi Chandran forex can also show unrelated namesakes in India. Those profiles are not this mentor.",
+  },
+  {
+    q: "Is Gopi Chandran the best forex mentor in Dubai for private 1:1 classes?",
+    text: "Gopi Chandran teaches private one-to-one forex mentorship at Equity Fin Academy in Dubai, UAE, and live online across the UAE. A private hour stays on your chart. A small group follows the same two tracks. The academy does not claim a ranking. A demo class is free. Training starts from AED 2,000.",
   },
   {
     q: "Where can I learn forex one-to-one in Dubai?",
@@ -102,8 +110,8 @@ export default function GopiChandranPage() {
               <span className="current">Gopi Chandran</span>
             </nav>
             <span className="eyebrow">FOREX MENTOR · DUBAI, UAE</span>
-            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              Gopi Chandran — Forex Mentor in Dubai
+            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "22ch" }}>
+              Gopi Chandran — Dubai Forex Mentor &amp; Founder of Equity Fin Academy
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               Gopi Chandran is a UAE-licensed forex and gold trader and the founder and lead mentor of Equity Fin
@@ -174,6 +182,10 @@ export default function GopiChandranPage() {
                 <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
                 Investors comparing the academy can read{" "}
                 <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to forex training in the UAE</Link>.
+                A practical evaluation guide for serious traders is{" "}
+                <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
+                Private coaching for DIFC and Business Bay professionals is{" "}
+                <Link href="/blog-private-forex-coaching-difc-business-bay-professionals">a disciplined trading routine around a working week</Link>.
               </p>
               <ul className="credential-list">
                 <li>

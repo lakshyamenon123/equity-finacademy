@@ -15,9 +15,9 @@ const path = "/blog-forex-course-dubai-beginners";
 const headline = "Forex Course in Dubai for Beginners: What to Expect";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Dubai for Beginners | Free Demo, from AED 2,000",
+  title: "Forex Course Dubai for Beginners | Free Demo | Equity Fin Academy",
   description:
-    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 2,000.",
+    "Beginner forex course in Dubai, UAE with Gopi Chandran. Private 1:1 or a group on MetaTrader 5. Book a free demo on WhatsApp. Training from AED 2,000.",
   keywords:
     "forex course Dubai for beginners, forex classes for beginners Dubai, what to expect forex course, group forex training classes Dubai, forex classes near me Dubai",
   path,
@@ -27,10 +27,10 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "A beginner forex course in Dubai: Basic to Intermediate, private 1:1 or a group, on MetaTrader 5. Book a free demo class. Training from AED 2,000.",
+    "Beginner forex course in Dubai, UAE with Gopi Chandran. Private 1:1 or a group on MetaTrader 5. Book a free demo on WhatsApp. Training from AED 2,000.",
   path,
   datePublished: "2026-10-23",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-23",
   type: "BlogPosting",
 });
 
@@ -61,8 +61,8 @@ export default function BeginnersCoursePost() {
             <div className="blog-article">
               <span className="eyebrow">BEGINNERS</span>
               <h1>Forex Course in Dubai for Beginners: What to Expect</h1>
-              <AuthorByline detail="23 Oct 2026 · updated 18 Dec 2026 · 8 min read" />
-              <BookDemoWhatsApp message="Hi, I read your Dubai beginner forex course guide on equityfinacademy.com and would like to book a free demo class." />
+              <AuthorByline detail="23 Oct 2026 · updated 23 Dec 2026 · 8 min read" />
+              <BookDemoWhatsApp message="Hi, I was on the beginner forex course guide (/blog-forex-course-dubai-beginners) at Equity Fin Academy and would like to book a free demo class." />
 
               <p>
                 A beginner forex course should feel slower than the ads. The class follows a specific list of topics. This is that list for Equity Fin Academy in Dubai, UAE — what happens before you enrol, what the Basic to Intermediate class covers, and what we will
@@ -192,7 +192,11 @@ export default function BeginnersCoursePost() {
                 lessons. English recordings are listed first below, and Malayalam recordings are on the Malayalam tab. The articles on this site are in English.
               </p>
               <p>
-                The instructor is <Link href="/about">Gopi Chandran</Link>. More than 2,000 students have been trained
+                The instructor is <Link href="/gopi-chandran">Gopi Chandran</Link>. The school checklist is{" "}
+                <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The agenda of a private sitting is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When a balance cannot be said in a group, read{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Currency an Abu Dhabi professional may already live with is{" "}
+                <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. More than 2,000 students have been trained
                 through that channel and live mentorship. The academy is rated 5.0 on Google from 30+ reviews, and the
                 Equity Global channel has 200+ YouTube reviews and comments — check Google yourself rather than a quote
                 reconstructed here. If you are still comparing schools, use{" "}
@@ -206,6 +210,7 @@ export default function BeginnersCoursePost() {
                 <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
               <AcademyLinks lead="The enrolment pages are the" />
+              <BookDemoWhatsApp message="Hi, I finished the beginner forex course guide (/blog-forex-course-dubai-beginners) at Equity Fin Academy and would like to book a free demo class." />
               <PostCta path="/blog-forex-course-dubai-beginners" />
             </div>
           </div>
