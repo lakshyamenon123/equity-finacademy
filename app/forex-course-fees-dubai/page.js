@@ -15,9 +15,9 @@ const path = "/forex-course-fees-dubai";
 const whatsapp = whatsappHref("Hi, I'd like the current forex course fee in Dubai");
 
 export const metadata = pageMetadata({
-  title: "Forex Course Fees in Dubai (2026) | Equity Fin Academy",
+  title: "Forex Course Fees in Dubai | Private 1:1 & Group, from AED 2,000",
   description:
-    "Forex course fees in Dubai for 2026: what changes a quote for group classes and private lessons. No price is published. Ask for the current fee.",
+    "Forex course fees in Dubai: private 1:1 and group classes, training from AED 2,000, and a free demo. The quote for the format you name comes back in AED.",
   keywords:
     "forex course fees Dubai, forex course fees in Dubai 2026, forex trading course cost Dubai, forex class price Dubai, private forex lesson fee Dubai, Equity Fin Academy fees",
   path,
@@ -26,11 +26,11 @@ export const metadata = pageMetadata({
 const pageFaq = [
   {
     q: "What are the forex course fees in Dubai for 2026?",
-    text: "Equity Fin Academy does not publish a dirham figure. Fees change by cohort and by enrolment timing, and a number printed on a page goes stale. WhatsApp +971 55 904 7030, or use the chat, and the current fee is quoted in AED. The academy is open 24/7.",
+    text: "Training starts from AED 2,000. The figure for a private hour or a group seat is quoted in AED when you name the format. WhatsApp +971 55 904 7030, or use the chat. The demo class is free. The academy is open 24/7.",
   },
   {
-    q: "Why is there no price on the website?",
-    text: "The pricing page says the same thing: fees vary by cohort, so the academy quotes the current number when you enquire rather than leaving an outdated figure on the site. This page explains what the quote depends on. It does not add a price the rest of the site has refused to print.",
+    q: "Why is the exact quote given when I enquire?",
+    text: "Training starts from AED 2,000. The exact figure depends on the track and the format, so the academy quotes that number in AED when you enquire. This page explains what the quote depends on.",
   },
   {
     q: "Is the advanced track a different fee from the beginner track?",
@@ -70,7 +70,7 @@ export default function ForexCourseFeesDubaiPage() {
               Forex Course Fees in Dubai (2026)
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
-              Forex course fees in Dubai are quoted when you ask, not printed as a number that will be wrong by the next cohort. This page is the 2026 explanation of what the quote depends on, what each track includes, and how to get the current figure on WhatsApp. It does not invent a price.
+              Forex course fees in Dubai start from AED 2,000. This page explains what the quote depends on, what each track includes, and how to get the figure for a private hour or a group seat on WhatsApp. The demo class is free.
             </p>
             <div className="cta-row" style={{ marginTop: 22 }}>
               <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
@@ -88,10 +88,11 @@ export default function ForexCourseFeesDubaiPage() {
 
         <section>
           <div className="container prose-block">
-            <h2>Why this page will not show a dirham figure</h2>
+            <h2>The starting fee, and the quote for the format you name</h2>
             <p>
-              A forex course fee in Dubai is one of the first things a serious student asks, and one of the easiest things for a website to get wrong. Cohorts do not all cost the same. Enrolment timing changes the quote. A number left on a page in January is a poor guide in October. Equity Fin Academy therefore does not publish a price on{" "}
-              <Link href="/pricing">the pricing page</Link>, on the course pages, or here. You message, and the current fee comes back in writing.
+              A forex course fee in Dubai is one of the first things a serious student asks. Training at Equity Fin Academy starts from AED 2,000. The figure for a private hour or a group seat is quoted in AED when you enquire, because the track and the format change the number. What each track includes is on{" "}
+              <Link href="/pricing">the pricing page</Link>. A longer guide to private 1:1 versus a group, written for 2026–2027, is{" "}
+              <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
             </p>
             <p>
               That is a choice about accuracy, not a trick. You should still know what you are buying before you ask for the number. The rest of this page is that list: two tracks, two formats, what sits inside the fee, and what never does. If a site will not say those things and also will not quote a fee when you ask, walk away. If it prints a bargain and hides the real figure behind a deposit into a broker, use the checklist on{" "}

@@ -32,7 +32,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-17",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-24",
   type: "BlogPosting",
 });
 
@@ -79,7 +79,7 @@ export default function ChooseForexMentorGoldPost() {
             <div className="blog-article">
               <span className="eyebrow">GOLD · DUBAI, UAE</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="17 Dec 2026 · 12 min read" />
+              <AuthorByline detail="17 Dec 2026 · updated 24 Dec 2026 · 12 min read" />
 
               <p>
                 A search for the best forex mentor in Dubai often starts on a gold chart. XAUUSD is already open. The
@@ -112,8 +112,16 @@ export default function ChooseForexMentorGoldPost() {
                 The longer school comparison, written for the academy rather than for the metal, is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>. The
                 coaching relationship around the room is{" "}
-                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. Use this page when the chart you
-                will bring is already gold.
+                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. An executive comparison of
+                private 1:1 mentor access and a large-group classroom is{" "}
+                <Link href="/blog-best-forex-academy-dubai-executive-checklist">
+                  an executive checklist for the best forex academy in Dubai
+                </Link>
+                . What a private hour or a group seat starts from, in AED, is{" "}
+                <Link href="/blog-forex-course-fees-dubai-private-vs-group">
+                  forex course fees in Dubai: private 1:1 vs group
+                </Link>
+                . Use this page when the chart you will bring is already gold.
               </p>
 
               <h2>Six questions before you book a gold hour</h2>

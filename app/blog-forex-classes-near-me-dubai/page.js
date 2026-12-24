@@ -21,7 +21,7 @@ const description =
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Forex Classes Near Me in Dubai | Free Demo on WhatsApp",
+  title: "Forex Classes Near Me Dubai | Private 1:1 & Group | Free Demo",
   description,
   keywords:
     "forex classes near me Dubai, trading classes in Dubai, forex classes Dubai, group forex class Dubai, personal forex coaching UAE",

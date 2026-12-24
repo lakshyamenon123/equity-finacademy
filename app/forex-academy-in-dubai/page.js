@@ -13,12 +13,12 @@ import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-academy-in-dubai";
-const pageTitle = "Forex Courses in Dubai";
+const pageTitle = "Forex Course Dubai | Private 1:1 & Group Classes";
 const pageDescription =
-  "Forex academy in Dubai, UAE: private and group classes, in person or online across the emirates. Free demo. Training from AED 2,000.";
+  "Forex course in Dubai, UAE: private 1:1 and group classes, in person or online. Free demo. Training from AED 2,000. Classroom in Dubai.";
 
 export const metadata = pageMetadata({
-  title: "Forex Academy in Dubai, UAE | Private & Group",
+  title: "Forex Course Dubai | Private 1:1 & Group | Free Demo, from AED 2,000",
   description: pageDescription,
   keywords:
     "forex course Dubai, forex courses in Dubai, forex training academy Dubai, trading classes in Dubai, forex classes near me Dubai, forex academy in Dubai",
@@ -122,7 +122,7 @@ export default function ForexAcademyDubaiPage() {
           name: pageTitle,
           description: pageDescription,
           path,
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={localAcademySchema()} />

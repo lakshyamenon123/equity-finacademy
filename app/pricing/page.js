@@ -10,7 +10,7 @@ import { breadcrumbSchema, faqPageSchema, webPageSchema } from "../lib/schema";
 const path = "/pricing";
 const pageTitle = "What's Included in Dubai Forex Fees";
 const pageDescription =
-  "What a Dubai forex course fee includes: group classes, private lessons, and live sessions. The dirham figure is quoted when you enquire.";
+  "What a Dubai forex course fee includes: group classes, private lessons, and live sessions. Training starts from AED 2,000. The quote for the format you name comes back in AED.";
 
 export const metadata = pageMetadata({
   title: `${pageTitle} | Equity Fin Academy`,
@@ -22,8 +22,8 @@ export const metadata = pageMetadata({
 
 const pricingFaq = [
   {
-    q: "Why don't you list a price on the website?",
-    text: "Fees can change between cohorts and depend on current enrolment. Rather than publish a number that might be outdated by the time you read it, we quote the current fee in AED when you enquire.",
+    q: "What does forex training start from?",
+    text: "Training starts from AED 2,000. The figure for a private hour or a group seat is quoted in AED when you enquire, after you name the format. The demo class is free.",
   },
   {
     q: "Is broker account funding included in the course fee?",
@@ -71,11 +71,11 @@ export default function PricingPage() {
               What&apos;s included, track by track.
             </h1>
             <p style={{ maxWidth: "60ch", marginTop: 18 }}>
-              Course fees are quoted in AED. They vary by cohort and enrolment timing, so we don&apos;t publish a number that goes stale.
+              Training starts from AED 2,000. Course fees are quoted in AED for the track and the format you name.
               Here&apos;s exactly what each track includes — call or message us for the current dirham figure. Private
               one-to-one lessons, including live trading sessions, are available too. That fee is also quoted when you
-              enquire and is not listed here. This URL is the inclusion list. What changes a 2026 quote, track by track, is written on the{" "}
-              <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link> page. That page does not add a price either. The two syllabuses are on{" "}
+              enquire. This URL is the inclusion list. What changes a quote, track by track, is written on the{" "}
+              <Link href="/forex-course-fees-dubai">forex course fees in Dubai</Link> page. The two syllabuses are on{" "}
               <Link href="/courses">forex trading courses in Dubai</Link>. The first month, before you ask for a number, is{" "}
               <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. To ask for the figure, use the <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030.
             </p>

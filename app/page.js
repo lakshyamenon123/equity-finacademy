@@ -42,7 +42,7 @@ export default function HomePage() {
           description:
             "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
           path: "/",
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={organizationSchema()} />
@@ -213,6 +213,10 @@ export default function HomePage() {
               The topic order is on <Link href="/courses">the courses page</Link>. A <Link href="/free-demo">free demo class</Link> is how you see the teaching before you choose a track. Private and group training starts from AED 2,000. The fee for your format is quoted when you ask, on <Link href="/contact">the contact page</Link>.
             </p>
             <p>
+              If you are comparing academies as an executive, read{" "}
+              <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
+              If the question is the fee for a private hour or a group seat, read{" "}
+              <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
               If you are still choosing the teacher,{" "}
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai">compare one-to-one forex mentors on a first call</Link>.
               If a balance cannot be said in a group, the room is{" "}

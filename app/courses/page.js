@@ -19,12 +19,12 @@ import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseC
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
-const coursesTitle = "Forex Courses in Dubai, UAE | Private 1:1 & Group";
+const coursesTitle = "Forex Course Dubai | Private 1:1 & Group Classes";
 const coursesDescription =
-  "Private 1-on-1 forex mentorship with Gopi Chandran, plus group classes in Dubai, UAE. Book a free demo. Training from AED 2,000.";
+  "Forex course in Dubai, UAE: private 1:1 and group classes with Gopi Chandran. Free demo. Training from AED 2,000. In person or online across the UAE.";
 
 export const metadata = pageMetadata({
-  title: "Forex Courses in Dubai, UAE | Private 1:1 & Group | Equity Fin Academy",
+  title: "Forex Course Dubai | Private 1:1 & Group | Free Demo, from AED 2,000",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={localAcademySchema()} />
@@ -160,6 +160,12 @@ export default function CoursesPage() {
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
               Currency an Abu Dhabi professional may already live with is{" "}
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              If the chart is already gold, the mentor questions are in{" "}
+              <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>.
+              Executives comparing academies can read{" "}
+              <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
+              The fee guide for a private hour beside a group seat is{" "}
+              <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
               Private one-to-one training for DIFC and business leaders is{" "}
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}
