@@ -297,4 +297,5 @@ body.assist-chat-open{overflow:hidden}
 @media (max-width:860px){
   .nav{flex-wrap:nowrap}
   .nav-actions .btn-primary{padding:9px 12px;font-size:.68rem}
+  .bg-glow .cta-row{padding-right:78px;padding-bottom:10px}
 }
