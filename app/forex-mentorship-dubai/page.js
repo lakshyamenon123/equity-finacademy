@@ -18,9 +18,9 @@ const whatsapp = whatsappHref(
 );
 
 export const metadata = pageMetadata({
-  title: "Forex Mentorship Dubai | Private 1:1 & Group | Free Demo",
+  title: "Best Forex Mentor in Dubai: How to Judge | Gopi Chandran",
   description:
-    "Forex mentorship in Dubai with Gopi Chandran: private 1:1 and group classes, in Dubai or online. Free demo. Training from AED 2,000.",
+    "How to judge the best forex mentor in Dubai. Gopi Chandran teaches private 1:1 and group classes at Equity Fin Academy, in Dubai or online. Free demo. From AED 2,000.",
   keywords:
     "forex mentorship dubai, trading coach dubai, forex coach Dubai, forex mentor UAE, live mentorship Dubai, private forex coach Dubai, Equity Fin Academy mentor",
   path,

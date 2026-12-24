@@ -14,12 +14,12 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/forex-course-abu-dhabi";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
-const pageTitle = "Forex Course Abu Dhabi | Private 1:1 & Group Classes";
+const pageTitle = "Best Forex Trading Course in Abu Dhabi";
 const pageDescription =
-  "Forex course for Abu Dhabi professionals: private 1:1 and group classes with Gopi Chandran, online or in Dubai, UAE. Free demo. Training from AED 2,000.";
+  "Best forex trading course in Abu Dhabi for professionals: online, private 1:1, or a group with Gopi Chandran. Classroom in Dubai, UAE. Free demo. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course Abu Dhabi | Private 1:1 & Group | Free Demo, from AED 2,000",
+  title: "Best Forex Trading Course in Abu Dhabi | Online or Private",
   description: pageDescription,
   keywords:
     "forex course Abu Dhabi, currency trading course Abu Dhabi, forex training Abu Dhabi, online forex course Abu Dhabi, forex classes Abu Dhabi to Dubai, learn forex trading Abu Dhabi, United Arab Emirates",

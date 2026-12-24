@@ -19,12 +19,12 @@ import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseC
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
-const coursesTitle = "Forex Course Dubai | Private 1:1 & Group Classes";
+const coursesTitle = "Forex Courses in Dubai, UAE | Private 1:1 & Group";
 const coursesDescription =
-  "Forex course in Dubai, UAE: private 1:1 and group classes with Gopi Chandran. Free demo. Training from AED 2,000. In person or online across the UAE.";
+  "Private 1-on-1 forex mentorship with Gopi Chandran, plus group classes in Dubai, UAE. Book a free demo. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course Dubai | Private 1:1 & Group | Free Demo, from AED 2,000",
+  title: "Forex Courses in Dubai, UAE | Private 1:1 & Group | Equity Fin Academy",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
