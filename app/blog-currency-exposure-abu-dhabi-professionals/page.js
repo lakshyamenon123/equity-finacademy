@@ -60,7 +60,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-24",
   type: "BlogPosting",
 });
 
@@ -92,7 +92,7 @@ export default function CurrencyExposureAbuDhabiPost() {
             <div className="blog-article">
               <span className="eyebrow">ABU DHABI</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="26 Nov 2026 · updated 22 Dec 2026 · 12 min read" />
+              <AuthorByline detail="26 Nov 2026 · updated 24 Dec 2026 · 12 min read" />
 
               <p>
                 A professional in Abu Dhabi who is paid in dirhams, holds a few US shares, and pays for travel or school in another currency already lives with currency exposure. The sentence that usually follows is that a forex account would diversify it. That sentence skips the list of what is already exposed. This note is that list, and then the separate decision to study forex. It does not tell you to buy a currency, and it does not name a share of a portfolio.
@@ -105,6 +105,10 @@ export default function CurrencyExposureAbuDhabiPost() {
                 <Link href="/blog-best-forex-academy-dubai-verification-checklist">the Dubai academy verification checklist</Link>.
                 A private hour around a professional week is{" "}
                 <Link href="/blog-executive-private-forex-mentorship-dubai-uae">executive private 1:1 forex mentorship in Dubai and the UAE</Link>.
+                An executive comparison of academies is{" "}
+                <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
+                The fee guide for a private hour beside a group seat is{" "}
+                <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
               </p>
 
               <h2>Write the exposure you already have</h2>

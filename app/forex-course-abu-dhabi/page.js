@@ -9,6 +9,7 @@ import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, localAcademySchema, webPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-course-abu-dhabi";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
@@ -59,7 +60,7 @@ const pageFaq = [
 export default function ForexCourseAbuDhabiPage() {
   return (
     <>
-      <JsonLd data={webPageSchema({ name: pageTitle, description: pageDescription, path })} />
+      <JsonLd data={webPageSchema({ name: pageTitle, description: pageDescription, path, dateModified: "2026-12-24" })} />
       <JsonLd data={localAcademySchema({ description: pageDescription, path })} />
       <JsonLd
         data={breadcrumbSchema([
@@ -87,13 +88,11 @@ export default function ForexCourseAbuDhabiPage() {
               trip is for, what you will actually learn, and what you can study before you travel. The note that separates currency exposure you may already have from a trading account is{" "}
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
             </p>
-            <div className="cta-row" style={{ marginTop: 28 }}>
-              <Link href="/free-demo" className="btn btn-primary">
+            <BookDemoWhatsApp message="Hi, I was on the forex course Abu Dhabi page (/forex-course-abu-dhabi) and would like to book a free demo of private 1:1 or group classes for Abu Dhabi." />
+            <div className="cta-row" style={{ marginTop: 12 }}>
+              <Link href="/free-demo" className="btn btn-outline">
                 Free demo class
               </Link>
-              <a href="https://wa.me/971559047030" className="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                WhatsApp +971 55 904 7030
-              </a>
               <a href="tel:+971559047030" className="btn btn-outline">
                 Call +971 55 904 7030
               </a>

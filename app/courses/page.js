@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={localAcademySchema()} />
@@ -160,6 +160,12 @@ export default function CoursesPage() {
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
               Currency an Abu Dhabi professional may already live with is{" "}
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              If the chart is already gold, the mentor questions are in{" "}
+              <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>.
+              Executives comparing academies can read{" "}
+              <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
+              The fee guide for a private hour beside a group seat is{" "}
+              <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
               Private one-to-one training for DIFC and business leaders is{" "}
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}

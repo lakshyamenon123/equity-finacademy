@@ -122,7 +122,7 @@ export default function ForexAcademyDubaiPage() {
           name: pageTitle,
           description: pageDescription,
           path,
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={localAcademySchema()} />

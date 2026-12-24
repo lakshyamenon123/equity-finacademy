@@ -10,9 +10,12 @@ import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema, webP
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-mentorship-dubai";
-const whatsapp = whatsappHref("Hi, I'm interested in forex mentorship in Dubai");
+const whatsapp = whatsappHref(
+  "Hi, I was on the forex mentorship Dubai page (/forex-mentorship-dubai) and would like to book a free demo of private 1:1 or group mentorship in Dubai."
+);
 
 export const metadata = pageMetadata({
   title: "Best Forex Mentor in Dubai: How to Judge | Gopi Chandran",
@@ -69,7 +72,7 @@ export default function ForexMentorshipDubaiPage() {
           description:
             "Gopi Chandran is the forex mentor at Equity Fin Academy in Dubai, UAE. Private one-to-one and group classes. Training from AED 2,000.",
           path,
-          dateModified: "2026-12-23",
+          dateModified: "2026-12-24",
         })}
       />
       <JsonLd data={organizationSchema()} />
@@ -98,10 +101,8 @@ export default function ForexMentorshipDubaiPage() {
                 5.0 on Google from 30+ reviews
               </a>
             </div>
-            <div className="cta-row" style={{ marginTop: 22 }}>
-              <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                WhatsApp +971 55 904 7030
-              </a>
+            <BookDemoWhatsApp message="Hi, I was on the forex mentorship Dubai page (/forex-mentorship-dubai) and would like to book a free demo of private 1:1 or group mentorship in Dubai." />
+            <div className="cta-row" style={{ marginTop: 12 }}>
               <Link href="/gopi-chandran" className="btn btn-outline">
                 Gopi Chandran
               </Link>

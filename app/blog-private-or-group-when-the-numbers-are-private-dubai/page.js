@@ -51,7 +51,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-24",
   type: "BlogPosting",
 });
 
@@ -83,7 +83,7 @@ export default function PrivateOrGroupPrivacyPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE OR GROUP</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="4 Dec 2026 · updated 22 Dec 2026 · 13 min read" />
+              <AuthorByline detail="4 Dec 2026 · updated 24 Dec 2026 · 13 min read" />
 
               <p>
                 A group forex class in Dubai is a good room for a shared chart and a question any student could have asked. It is a poor room for a balance, a bonus, an employer&apos;s flow, or a family portfolio. People who manage personal capital often choose the format by the timetable and then discover, in the first hour, that the useful question cannot be said aloud. This note is that choice, made before you book.
@@ -182,6 +182,8 @@ export default function PrivateOrGroupPrivacyPost() {
                 Currency you may already hold, before either room, is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
                 If you are still choosing a school, use <Link href="/blog-best-forex-academy-dubai-verification-checklist">the Dubai academy verification checklist</Link>.
                 A discreet private hour for a business owner or investor is <Link href="/blog-executive-private-forex-mentorship-dubai-uae">executive private 1:1 forex mentorship in Dubai and the UAE</Link>.
+                An executive comparison of academies is <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
+                The fee guide for the two rooms is <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
               </p>
 
               <h2>The risk does not change with the room</h2>

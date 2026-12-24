@@ -60,7 +60,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-24",
   type: "BlogPosting",
 });
 
@@ -92,7 +92,7 @@ export default function PrivateMentorshipHourPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE MENTORSHIP</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="26 Nov 2026 · updated 22 Dec 2026 · 12 min read" />
+              <AuthorByline detail="26 Nov 2026 · updated 24 Dec 2026 · 12 min read" />
 
               <p>
                 An executive, a founder, or someone who works in DIFC often asks for VIP forex mentorship, or for a private one-to-one, and then cannot say what the sitting will be spent on. The label arrives before the agenda. This note is the agenda of one hour with{" "}
@@ -230,6 +230,10 @@ export default function PrivateMentorshipHourPost() {
                 <Link href="/blog-executive-private-forex-mentorship-dubai-uae">executive private 1:1 forex mentorship in Dubai and the UAE</Link>.
                 The enrolment checks, if you are still choosing a school, are{" "}
                 <Link href="/blog-best-forex-academy-dubai-verification-checklist">how to vet a forex academy in Dubai</Link>.
+                An executive comparison of academies is{" "}
+                <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
+                The fee guide for this sitting beside a group seat is{" "}
+                <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
               </p>
 
               <h2>Book a free demo class or a one-to-one meeting</h2>

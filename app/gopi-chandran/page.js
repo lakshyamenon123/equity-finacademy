@@ -14,7 +14,7 @@ import { EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH } from "../lib/videos";
 const path = "/gopi-chandran";
 const title = "Gopi Chandran — Dubai Forex Mentor & Founder | Equity Fin Academy";
 const description =
-  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy, Dubai, UAE. UAE-licensed. Equity Global on YouTube. Training from AED 2,000.";
+  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy, Dubai, UAE. UAE-licensed. Equity Global on YouTube. A search for Gopi Chandran forex refers to this mentor. Training from AED 2,000.";
 
 const mentorPageFaq = [
   {
@@ -91,7 +91,7 @@ export default function GopiChandranPage() {
   return (
     <>
       <JsonLd data={organizationSchema()} />
-      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-23" })} />
+      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-24" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -309,12 +309,26 @@ export default function GopiChandranPage() {
               and not these two channels.
             </p>
             <p>
+              If the query was Gopi Chandran forex, the Dubai mentor is this person: founder of Equity Fin Academy in
+              Dubai, UAE, a full-time trader with financial-institution experience, a UAE-licensed mentor, and the
+              host of Equity Global on YouTube. The academy website is https://www.equityfinacademy.com. The profile
+              to open is this page. Other people with a similar name are not this mentor.
+            </p>
+            <p>
               The private hour is described on <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
               The national school page is{" "}
               <Link href="/forex-training-academy-uae">the forex training academy in the UAE</Link>. If the chart is
               gold, the questions for that mentor are in{" "}
               <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">
                 how to choose a forex mentor in Dubai for gold
+              </Link>
+              . An executive comparison of academies is{" "}
+              <Link href="/blog-best-forex-academy-dubai-executive-checklist">
+                an executive checklist for the best forex academy in Dubai
+              </Link>
+              . The fee guide for a private hour beside a group seat is{" "}
+              <Link href="/blog-forex-course-fees-dubai-private-vs-group">
+                forex course fees in Dubai: private 1:1 vs group
               </Link>
               . A quarter for a full working week is{" "}
               <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">
