@@ -15,7 +15,7 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-investing-classes-near-me-dubai";
 const headline = "Investing Classes Near Me in Dubai: Free Demo, from AED 2,000";
 const description =
-  "Investing classes near you in Dubai. Private 1:1 or a small group on forex, a share, or gold. Book a free demo on WhatsApp. Training from AED 2,000.";
+  "Investing classes near you in Dubai, UAE. Private 1:1 or a small group. Book a free demo class on WhatsApp. Training from AED 2,000.";
 
 const investingFaq = [
   {
@@ -35,7 +35,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me in Dubai | Free Demo on WhatsApp",
+  title: "Investing Classes Near Me Dubai, UAE | Free Demo from AED 2,000",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",
@@ -48,7 +48,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-03",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-25",
   type: "BlogPosting",
 });
 
@@ -81,8 +81,8 @@ export default function InvestingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">INVESTING CLASSES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="3 Nov 2026 · updated 22 Dec 2026 · 9 min read" />
-              <BookDemoWhatsApp message="Hi, I found investing classes near me in Dubai on equityfinacademy.com and would like to book a free demo class." />
+              <AuthorByline detail="3 Nov 2026 · updated 25 Dec 2026 · 9 min read" />
+              <BookDemoWhatsApp message="Hi, I was on the investing classes near me page (/blog-investing-classes-near-me-dubai) at Equity Fin Academy and would like to book a free demo class." />
 
               <p>
                 Investing classes near me, for someone in Dubai, means a live hour you can attend in the city or join online from Abu Dhabi, Sharjah, or another emirate. You name one market. Equity Fin Academy teaches forex, and the same MetaTrader 5 hour can open a share, an index, or gold. Private or small group, with <Link href="/gopi-chandran">Gopi Chandran</Link>. A <Link href="/free-demo">free demo</Link> is how you see the hour before you travel. Training starts from AED 2,000.
@@ -190,6 +190,7 @@ export default function InvestingClassesNearMePost() {
               <h2>Questions from a near-me search</h2>
               <FaqList items={investingFaq} />
               <AcademyLinks lead="When the subject is forex and you are ready for a seat, the school pages are the" />
+              <BookDemoWhatsApp message="Hi, I finished the investing classes near me page (/blog-investing-classes-near-me-dubai) at Equity Fin Academy and would like to book a free demo class." />
               <PostCta path="/blog-investing-classes-near-me-dubai" />
             </div>
           </div>
