@@ -19,10 +19,10 @@ const stockWhatsapp = whatsappHref(
 const path = "/stock-market-course-dubai";
 
 const pageDescription =
-  "Stock market course in Dubai, UAE: shares, indices, and gold. Private 1:1 or a group. Book a free demo on WhatsApp. Training from AED 2,000.";
+  "Stock market course in Dubai, UAE: shares, indices, and gold. Private 1:1 or a group class. Book a free demo class on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course Dubai | Free Demo from AED 2,000",
+  title: "Stock Market Course Dubai, UAE | Private 1:1, Group, Free Demo",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -93,7 +93,7 @@ export default function StockMarketCourseDubaiPage() {
               <span className="topic-chip">2,000+ students trained</span>
               <span className="topic-chip">Open 24/7</span>
             </div>
-            <BookDemoWhatsApp message="Hi, I was on the stock market course page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
+            <BookDemoWhatsApp message="Hi, I was on the stock market course Dubai page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 22 }}>
               <Link href="/free-demo" className="btn btn-outline">
                 Free demo class

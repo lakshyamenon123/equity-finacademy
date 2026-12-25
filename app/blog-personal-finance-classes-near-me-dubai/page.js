@@ -15,7 +15,7 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-personal-finance-classes-near-me-dubai";
 const headline = "Personal Finance Classes Near Me in Dubai: Budget Class or Chart Class?";
 const description =
-  "Personal finance classes near you in Dubai usually mean budgeting. If you wanted a live chart class, book a free demo on WhatsApp. From AED 2,000.";
+  "Personal finance classes near you in Dubai, UAE usually mean budgeting. If you wanted a live chart class, book a free demo on WhatsApp. Private 1:1 or group. From AED 2,000.";
 
 const financeFaq = [
   {
@@ -35,7 +35,7 @@ const financeFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Personal Finance Classes Near Me in Dubai | Free Demo on WhatsApp",
+  title: "Personal Finance Classes Near Me Dubai, UAE | Free Demo Class",
   description,
   keywords:
     "personal finance classes near me Dubai, budgeting classes near me Dubai, stock trading classes near me Dubai, investing classes near me Dubai, forex classes Dubai",
@@ -48,7 +48,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-10",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-25",
   type: "BlogPosting",
 });
 
@@ -80,8 +80,8 @@ export default function PersonalFinanceClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">CLASSES NEAR ME</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="10 Nov 2026 · updated 22 Dec 2026 · 10 min read" />
-              <BookDemoWhatsApp message="Hi, I found personal finance classes near me in Dubai on equityfinacademy.com and would like to book a free demo class." />
+              <AuthorByline detail="10 Nov 2026 · updated 25 Dec 2026 · 10 min read" />
+              <BookDemoWhatsApp message="Hi, I was on the personal finance classes near me page (/blog-personal-finance-classes-near-me-dubai) at Equity Fin Academy and would like to book a free demo class." />
 
               <p>
                 Personal finance classes near me, and budgeting classes near me, are a search for an hour about money you already have: salary in dirhams, rent, school fees, a card balance, and what is left. Equity Fin Academy does not teach that hour. If that is the class you need, keep looking. If the phone suggested those words and you actually wanted a live chart, this page says how to tell the rooms apart before you cross Dubai.
@@ -201,6 +201,7 @@ export default function PersonalFinanceClassesNearMePost() {
               <h2>Questions about these searches</h2>
               <FaqList items={financeFaq} />
               <AcademyLinks lead="When the subject is a chart and you want a seat, the school pages are the" />
+              <BookDemoWhatsApp message="Hi, I finished the personal finance classes near me page (/blog-personal-finance-classes-near-me-dubai) at Equity Fin Academy and would like to book a free demo class." />
               <PostCta path="/blog-personal-finance-classes-near-me-dubai" />
             </div>
           </div>

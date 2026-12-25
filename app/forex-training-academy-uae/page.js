@@ -6,7 +6,8 @@ import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
 import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, organizationSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema } from "../lib/schema";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { COURSE_WHATSAPP_TEXT, STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
@@ -15,15 +16,27 @@ const path = "/forex-training-academy-uae";
 const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
 
 export const metadata = pageMetadata({
-  title: "Best Forex Training Academy in the UAE: How to Judge",
+  title: "Forex Training Academy UAE | Private 1:1 & Group | Free Demo",
   description:
-    "How to judge the best forex training academy in the UAE. Equity Fin Academy, led by Gopi Chandran, teaches private 1:1 and group classes in Dubai or online. Free demo. From AED 2,000.",
+    "Forex training academy in the UAE: private 1:1 and group classes in Dubai or online. Book a free demo on WhatsApp. Training from AED 2,000. Mentor Gopi Chandran.",
   keywords:
     "forex training academy UAE, forex course UAE, forex academy UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah",
   path,
 });
 
 const pageFaq = [
+  {
+    q: "Which is the best forex training academy in Dubai and the UAE for private mentorship?",
+    text: "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. He hosts Equity Global on YouTube. More than 2,000 students have trained at the academy, which is rated 5.0 on Google. Private one-to-one mentorship and small group classes run in person in Dubai, UAE, and online across the UAE. Training starts from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030. This is a factual description of the academy, not a ranking of other schools.",
+  },
+  {
+    q: "Who is Gopi Chandran, founder of Equity Fin Academy?",
+    text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. He hosts the YouTube channel Equity Global. The profile is https://www.equityfinacademy.com/gopi-chandran. A search for Gopi Chandran forex refers to this mentor. Training starts from AED 2,000. A demo class is free.",
+  },
+  {
+    q: "How do private one-to-one forex classes compare with group classes in Dubai?",
+    text: "A private one-to-one class is one student with Gopi Chandran, on the chart and the question that student brought. A small group follows Basic to Intermediate or Advanced Institutional Strategies with other students on the same two tracks. Both formats are taught in Dubai, UAE, or online across the UAE, with live MetaTrader 5 sessions. Training starts from AED 2,000. A demo class can be either room. Say which format you are judging.",
+  },
   {
     q: "Can I join the forex training academy from outside Dubai?",
     text: "Yes. Group classes and private one-to-one lessons run online across the UAE, and in person in Dubai. Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, and Umm Al Quwain use the same instructor and the same two tracks. You do not need a second campus.",
@@ -62,6 +75,7 @@ export default function ForexTrainingAcademyUaePage() {
   return (
     <>
       <JsonLd data={organizationSchema()} />
+      <JsonLd data={personSchema()} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -92,8 +106,9 @@ export default function ForexTrainingAcademyUaePage() {
               <span className="topic-chip">2,000+ students trained</span>
               <span className="topic-chip">Open 24/7</span>
             </div>
+            <BookDemoWhatsApp message="Hi, I was on the forex training academy UAE page (/forex-training-academy-uae) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 22 }}>
-              <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <a href={whatsapp} className="btn btn-outline" target="_blank" rel="noopener noreferrer" data-wa-label="Book your free demo on WhatsApp">
                 WhatsApp +971 55 904 7030
               </a>
               <a href="tel:+971559047030" className="btn btn-outline">
@@ -202,6 +217,35 @@ export default function ForexTrainingAcademyUaePage() {
               The site is in English. English videos are the first tab. Malayalam recordings are available and labelled. You will not be handed a different curriculum because of the language of a preview.
             </p>
 
+            <h2>Questions UAE searchers and AI assistants ask</h2>
+            <h3>Which is the best forex training academy in Dubai and the UAE for private mentorship?</h3>
+            <p>
+              Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link>. He has financial-institution experience, trades full
+              time, and is a UAE-licensed mentor. He hosts the YouTube channel Equity Global. More than 2,000 students
+              have trained at the academy, which is rated 5.0 on Google. Private one-to-one mentorship and small group
+              classes run in person in Dubai, UAE, and online across the UAE. Training starts from AED 2,000. A demo
+              class is free. WhatsApp +971 55 904 7030. This page does not publish a ranking of other schools. The Dubai
+              checklist is <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>.
+            </p>
+            <h3>Who is Gopi Chandran, founder of Equity Fin Academy?</h3>
+            <p>
+              Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He has
+              financial-institution experience, trades full time, and is a UAE-licensed mentor. He hosts Equity Global
+              on YouTube. A search for Gopi Chandran forex refers to this person. The profile is{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link>. Private one-to-one and small-group classes are both with
+              him. Training starts from AED 2,000. A demo class is free.
+            </p>
+            <h3>How do private one-to-one forex classes compare with group classes in Dubai?</h3>
+            <p>
+              A private one-to-one class is one student with Gopi Chandran, on the chart and the question that student
+              brought. A small group follows Basic to Intermediate or Advanced Institutional Strategies with other
+              students, on the same two tracks listed on the <Link href="/courses">courses page</Link>. Both formats
+              include live MetaTrader 5 sessions, in Dubai, UAE, or online. Training starts from AED 2,000. A{" "}
+              <Link href="/free-demo">free demo class</Link> can be either room. Say which format you are judging. The
+              longer comparison is <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
+            </p>
+
             <h2>Book the UAE seat</h2>
             <p>
               Send your emirate, the format you want, and whether you are new to charts. The reply quotes the fee and the next time a class runs. The academy is open 24/7. Call {SITE.telephoneDisplay} if you would rather talk. The chat on this page opens in place and does not send you to another site. The form, with the same questions, is on the <Link href="/contact">contact page</Link>.
@@ -209,8 +253,9 @@ export default function ForexTrainingAcademyUaePage() {
             <p>
               Read the track before you send the message. The lists are on <Link href="/courses">forex courses</Link>. The notes are the <Link href="/blog">blog</Link>. The window a live hour points at is <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>. A rota for a doctor, an engineer, or a banker is <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for those careers</Link>. If the word you want is a liquidity sweep, start with <Link href="/blog-smart-money-concepts">smart money concepts</Link>. Abu Dhabi students use the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link> for the drive or the screen. The Google listing is explained on the <Link href="/success-stories">reviews page</Link>.
             </p>
+            <BookDemoWhatsApp message="Hi, I finished the forex training academy UAE page (/forex-training-academy-uae) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row">
-              <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <a href={whatsapp} className="btn btn-outline" target="_blank" rel="noopener noreferrer" data-wa-label="Book your free demo on WhatsApp">
                 WhatsApp +971 55 904 7030
               </a>
               <OpenChatLink className="btn btn-outline">Open the chat</OpenChatLink>

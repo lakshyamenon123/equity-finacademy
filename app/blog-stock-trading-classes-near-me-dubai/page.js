@@ -14,12 +14,12 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/blog-stock-trading-classes-near-me-dubai";
 const headline = "Stock Trading Classes Near Me in Dubai: Live Chart, Free Demo";
 const description =
-  "Stock trading classes near you in Dubai. Live private 1:1 or a small group on a share, an index, or gold. Book a free demo on WhatsApp. From AED 2,000.";
+  "Stock trading classes near you in Dubai, UAE. Private 1:1 or a small group on a share, an index, or gold. Book a free demo class on WhatsApp. From AED 2,000.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Stock Trading Classes Near Me in Dubai | Free Demo on WhatsApp",
+  title: "Stock Trading Classes Near Me Dubai, UAE | Free Demo from AED 2,000",
   description,
   keywords:
     "stock trading classes near me, stock trading classes near me Dubai, stock market course Dubai, trading classes in Dubai, investing classes near me Dubai",
@@ -32,7 +32,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-16",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-25",
   type: "BlogPosting",
 });
 
@@ -79,8 +79,8 @@ export default function StockTradingClassesNearMePost() {
             <div className="blog-article">
               <span className="eyebrow">STOCK TRADING CLASSES</span>
               <h1>Stock Trading Classes Near Me in Dubai</h1>
-              <AuthorByline detail="16 Nov 2026 · updated 22 Dec 2026 · 9 min read" />
-              <BookDemoWhatsApp message="Hi, I found stock trading classes near me in Dubai on equityfinacademy.com and would like to book a free demo class." />
+              <AuthorByline detail="16 Nov 2026 · updated 25 Dec 2026 · 9 min read" />
+              <BookDemoWhatsApp message="Hi, I was on the stock trading classes near me page (/blog-stock-trading-classes-near-me-dubai) at Equity Fin Academy and would like to book a free demo class." />
 
               <p>
                 Stock trading classes near me, for a reader in the UAE, means a live chart on one share, an index, or gold: in Dubai, or online on Gulf Standard Time. Distance is the part a map can decide. It cannot tell you whether the hour will open your symbol, who will be in the room, or whether the syllabus is a share, a currency, or a household budget. Book a <Link href="/free-demo">free demo</Link> to see the chart hour. Training starts from AED 2,000.
@@ -206,6 +206,7 @@ export default function StockTradingClassesNearMePost() {
               </div>
 
               <AcademyLinks lead="When the subject is a chart and you want a seat, the school pages are the" />
+              <BookDemoWhatsApp message="Hi, I finished the stock trading classes near me page (/blog-stock-trading-classes-near-me-dubai) at Equity Fin Academy and would like to book a free demo class." />
               <PostCta path="/blog-stock-trading-classes-near-me-dubai" />
             </div>
           </div>
