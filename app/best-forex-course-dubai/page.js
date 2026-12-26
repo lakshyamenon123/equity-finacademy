@@ -9,6 +9,7 @@ import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/best-forex-course-dubai";
 
@@ -68,6 +69,7 @@ export default function BestForexCourseDubaiPage() {
               “Best” is a fit question. This page is the checklist we would want you to use on any academy in Dubai,
               including ours. Equity Fin Academy is rated 5.0 on Google from 30+ reviews and has trained 2,000+ students.
             </p>
+            <BookDemoWhatsApp message="Hi, I was on the best forex course Dubai page (/best-forex-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
           </div>
         </section>
 
