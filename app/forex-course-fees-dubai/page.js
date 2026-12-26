@@ -10,6 +10,7 @@ import { breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-course-fees-dubai";
 const whatsapp = whatsappHref("Hi, I'd like the current forex course fee in Dubai");
@@ -72,6 +73,7 @@ export default function ForexCourseFeesDubaiPage() {
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               Forex course fees in Dubai start from AED 2,000. This page explains what the quote depends on, what each track includes, and how to get the figure for a private hour or a group seat on WhatsApp. The demo class is free.
             </p>
+            <BookDemoWhatsApp message="Hi, I was on the forex course fees Dubai page (/forex-course-fees-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 22 }}>
               <a href={whatsapp} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
                 WhatsApp +971 55 904 7030

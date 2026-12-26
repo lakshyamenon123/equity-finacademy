@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-24",
+          dateModified: "2026-12-26",
         })}
       />
       <JsonLd data={localAcademySchema()} />
@@ -119,6 +119,9 @@ export default function CoursesPage() {
                 experience, schedule and goals.
               </p>
               <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
+              <p style={{ maxWidth: "46ch", marginTop: 8 }}>
+                Private 1:1 and group forex training starts from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030.
+              </p>
               <p style={{ maxWidth: "46ch" }}>
                 WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.{" "}
                 <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>.
@@ -174,6 +177,12 @@ export default function CoursesPage() {
               <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
               Private coaching for DIFC and Business Bay professionals is{" "}
               <Link href="/blog-private-forex-coaching-difc-business-bay-professionals">a disciplined trading routine for those districts</Link>.
+              A 2027 plan for a forex course in Dubai is{" "}
+              <Link href="/blog-executive-forex-course-dubai-2027-guide">the executive forex course Dubai 2027 guide</Link>.
+              How UAE professionals evaluate the mentor is{" "}
+              <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">the best forex mentor in Dubai mentorship guide</Link>.
+              Yesterday&apos;s executive comparison is{" "}
+              <Link href="/blog-best-forex-training-academy-uae-executive-guide">the best forex training academy in the UAE</Link>.
             </p>
             <p style={{ maxWidth: "66ch" }}>
               <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live online course</Link> are three different jobs. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a visa question and a bank question off the chart. Two notes help before you choose the hour. <Link href="/blog-forex-chart-timeframes-dubai">Which chart timeframe to open</Link> is the button to have ready. <Link href="/blog-mt5-order-ticket-dubai">The MT5 order ticket</Link> names the fields a live hour will point at. After a few demo fills, <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link> is how a busy week looks at those rows. Choose the first hour before you ask for a price. A shared evening after a UAE workday is{" "}
@@ -189,7 +198,7 @@ export default function CoursesPage() {
               <Link href="/free-demo" className="btn btn-outline">
                 Free demo class
               </Link>
-              <a href={whatsappHref("Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class.")} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
+              <a href={whatsappHref("Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class.")} className="btn btn-outline" target="_blank" rel="noopener noreferrer" data-wa-label="Book your free demo on WhatsApp">
                 WhatsApp +971 55 904 7030
               </a>
               <a href="tel:+971559047030" className="btn btn-outline">
@@ -539,6 +548,7 @@ export default function CoursesPage() {
             <p>
               Read one article before the first hour so the class is spent on your chart. The <Link href="/blog">forex blog</Link> is the index. <Link href="/blog-prepare-group-forex-class-dubai">How to prepare for a group class</Link> is the homework for a shared hour. Google reviews stay on Google. The <Link href="/success-stories">reviews page</Link> says how to read the 5.0 listing. To book, use <Link href="/contact">contact</Link> or WhatsApp +971 55 904 7030, and name the track, the format, and Dubai or online. The six lines to fill in before you pay are on <Link href="/why-choose-us">the enrolment checklist</Link>. Abu Dhabi students should use the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link> for the drive or the online seat.
             </p>
+            <BookDemoWhatsApp message="Hi, I finished the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
           </div>
         </section>
 

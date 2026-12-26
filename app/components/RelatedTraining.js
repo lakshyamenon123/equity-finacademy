@@ -1,6 +1,10 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide", label: "Best forex mentor in Dubai: mentorship guide" },
+  { href: "/blog-executive-forex-course-dubai-2027-guide", label: "Forex course in Dubai for 2027" },
+  { href: "/blog-best-forex-training-academy-uae-executive-guide", label: "Best forex training academy in the UAE" },
+  { href: "/blog-private-forex-classes-dubai-busy-business-owners", label: "Private forex classes for business owners" },
   { href: "/blog-private-one-to-one-forex-training-difc-dubai", label: "Private 1:1 forex training for DIFC leaders" },
   { href: "/blog-forex-course-dubai-free-demo-to-live-trading", label: "Forex course Dubai: free demo to live trading" },
   { href: "/blog-choose-forex-mentor-gold-xauusd-dubai", label: "Choose a forex mentor for gold (XAUUSD)" },
