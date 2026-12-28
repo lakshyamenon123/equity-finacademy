@@ -20,6 +20,33 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-january-2027-first-forex-class-dubai",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "January",
+    title: "January 2027: How UAE Executives Book a First Forex Class in Dubai After the Year-End Close",
+    desc: "What to send this week, how a first forex class in Dubai is held after the year-end close, a free demo, and training from AED 2,000. Not a quarter roadmap.",
+    time: "13 min read",
+  },
+  {
+    href: "/blog-forex-mentorship-dubai-traders-already-live-mt5",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+        <path d="M15 8h5M17.5 5.5v5" />
+      </>
+    ),
+    cat: "Private",
+    title: "Forex Mentorship in Dubai for Traders Who Already Have a Live MT5 Account",
+    desc: "What to bring to a private hour if you already trade, what stays off the chart, a free demo, and training from AED 2,000.",
+    time: "13 min read",
+  },
+  {
     href: "/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide",
     icon: (
       <>

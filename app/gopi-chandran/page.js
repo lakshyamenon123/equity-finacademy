@@ -101,7 +101,7 @@ export default function GopiChandranPage() {
     <>
       <JsonLd data={organizationSchema()} />
       <JsonLd data={personSchema()} />
-      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-26" })} />
+      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-28" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -204,6 +204,14 @@ export default function GopiChandranPage() {
                 . A 2027 plan for a forex course in Dubai is{" "}
                 <Link href="/blog-executive-forex-course-dubai-2027-guide">
                   the executive forex course Dubai 2027 guide
+                </Link>
+                . A January booking after the year-end close is{" "}
+                <Link href="/blog-january-2027-first-forex-class-dubai">
+                  how UAE executives book a first forex class in Dubai for January 2027
+                </Link>
+                . If the account is already live, the sitting is{" "}
+                <Link href="/blog-forex-mentorship-dubai-traders-already-live-mt5">
+                  forex mentorship in Dubai for traders who already have a live MT5 account
                 </Link>
                 .
                 Private coaching for DIFC and Business Bay professionals is{" "}
