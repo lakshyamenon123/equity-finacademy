@@ -1,6 +1,8 @@
 import { Spectral, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import EnquiryWidget from "./components/EnquiryWidget";
+import GoogleAdsConversion from "./components/GoogleAdsConversion";
+import GoogleAdsTag from "./components/GoogleAdsTag";
 import WhatsAppClickTracker from "./components/WhatsAppClickTracker";
 import ExitOffer from "./components/ExitOffer";
 import JsonLd from "./components/JsonLd";
@@ -79,6 +81,8 @@ export default function RootLayout({ children }) {
         <ExitOffer />
         <PageEffects />
         <WhatsAppClickTracker />
+        <GoogleAdsTag />
+        <GoogleAdsConversion />
         <Analytics />
       </body>
     </html>
