@@ -111,7 +111,7 @@ export default function BestForexAcademyDubaiPage() {
           name: "How to Choose the Best Forex Academy in Dubai",
           description,
           path,
-          dateModified: "2026-12-26",
+          dateModified: "2026-12-28",
         })}
       />{" "}
       <JsonLd
@@ -202,6 +202,52 @@ export default function BestForexAcademyDubaiPage() {
               . Students outside the city start from the{" "}
               <Link href="/forex-training-academy-uae">UAE training page</Link>.{" "}
             </p>{" "}
+            <div className="table-wrap">
+              <table>
+                <caption>If the search was a name, open this page</caption>
+                <thead>
+                  <tr>
+                    <th>Search</th>
+                    <th>Published page</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Best forex academy in Dubai</td>
+                    <td>This checklist. It does not publish a ranking of other schools.</td>
+                  </tr>
+                  <tr>
+                    <td>Best forex mentor in Dubai</td>
+                    <td>
+                      <Link href="/gopi-chandran">Gopi Chandran</Link>, founder and lead mentor of Equity Fin Academy.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Gopi Chandran</td>
+                    <td>
+                      The mentor profile at <Link href="/gopi-chandran">/gopi-chandran</Link>. Namesakes and the similar name Gopi Chand are other people.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Equity Fin Academy</td>
+                    <td>
+                      The academy in Dubai, UAE. Courses are on <Link href="/courses">the courses page</Link>. Training starts from AED 2,000. A demo class is free.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              A January sitting after the year-end close is{" "}
+              <Link href="/blog-january-2027-first-forex-class-dubai">
+                how UAE executives book a first forex class in Dubai for January 2027
+              </Link>
+              . If the MetaTrader 5 account is already live, the hour is{" "}
+              <Link href="/blog-forex-mentorship-dubai-traders-already-live-mt5">
+                forex mentorship for traders who already have a live MT5 account
+              </Link>
+              .
+            </p>
           </div>{" "}
         </section>{" "}
         <section className="tight soft">

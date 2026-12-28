@@ -104,6 +104,21 @@ export default function ContactPage() {
                   WhatsApp +971 55 904 7030
                 </a>
               </div>
+              <p style={{ maxWidth: "56ch", marginTop: 16 }}>
+                If WhatsApp is easier, send five lines: your name, private or a small group, Dubai or online, two times you can keep, and one symbol if you already watch a chart. Training starts from AED 2,000. The demo class is free.
+              </p>
+              <div className="cta-row">
+                <a
+                  href={whatsappHref(
+                    "Hi Gopi, I would like to enquire about forex training at Equity Fin Academy.\nName:\nPrivate or small group:\nDubai or online:\nTwo times I can keep:\nOne symbol, or I am new:"
+                  )}
+                  className="btn btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Send those five lines on WhatsApp
+                </a>
+              </div>
               <MentorTrust />
             </div>
             <div className="info-card offer-card contact-quick" id="enquiry">

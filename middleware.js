@@ -133,6 +133,8 @@ const PAGES = new Set([
   "/blog-best-forex-institute-dubai",
   "/blog-best-forex-mentor-dubai-executives",
   "/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide",
+  "/blog-forex-mentorship-dubai-traders-already-live-mt5",
+  "/blog-january-2027-first-forex-class-dubai",
   "/blog-best-forex-mentor-dubai-how-to-choose",
   "/blog-best-forex-training-academy-uae-executive-guide",
   "/blog-best-forex-training-academy-uae-investors",
