@@ -2,9 +2,19 @@ import { NextResponse } from "next/server";
 
 const CANONICAL_ORIGIN = "https://www.equityfinacademy.com";
 
-// Marketing parameters create a second URL for the same document. Google
-// reports that URL as an alternate with a canonical. Drop them in one 301
-// to the clean page. Leave other parameters alone, and never touch /api.
+// Non-Ads marketing parameters create a second URL for the same document.
+// Google reports that URL as an alternate with a canonical. Drop them in
+// one 301. Keep Google Ads click identifiers on the URL that renders so
+// the Google tag can store the ad click. The canonical tag still points
+// at the clean URL. Leave other parameters alone, and never touch /api.
+const ADS_CLICK_PARAMS = new Set([
+  "gclid",
+  "gbraid",
+  "wbraid",
+  "gad_source",
+  "gad_campaignid",
+]);
+
 const TRACKING_PARAMS = new Set([
   "utm_source",
   "utm_medium",
@@ -12,12 +22,7 @@ const TRACKING_PARAMS = new Set([
   "utm_content",
   "utm_term",
   "utm_id",
-  "gclid",
   "fbclid",
-  "gbraid",
-  "wbraid",
-  "gad_source",
-  "gad_campaignid",
   "mc_cid",
   "mc_eid",
   "msclkid",
@@ -325,14 +330,17 @@ export function middleware(request) {
   const isContact = stripped.toLowerCase() === "/contact";
 
   for (const key of [...params.keys()]) {
-    if (TRACKING_PARAMS.has(key.toLowerCase())) {
+    const lower = key.toLowerCase();
+    if (ADS_CLICK_PARAMS.has(lower)) continue;
+    if (TRACKING_PARAMS.has(lower)) {
       params.delete(key);
       queryChanged = true;
     }
   }
 
-  // "/" is the canonical homepage, not a trailing-slash URL. With no tracking
-  // parameters there is nothing to change, so the request must pass through.
+  // "/" is the canonical homepage, not a trailing-slash URL. With no
+  // strippable tracking parameters there is nothing to change, so the
+  // request must pass through. Google Ads click identifiers stay on the URL.
   if (pathname === "/" && !queryChanged) return NextResponse.next();
 
   // Legacy paths are stored in lowercase. /About-Us was still a 404 because the
@@ -345,7 +353,8 @@ export function middleware(request) {
   if (!target && !queryChanged) return NextResponse.next();
   // One absolute 301, including when a trailing slash and a tracking
   // parameter arrive together. A relative Location that keeps the slash
-  // would send /blog/ back to /blog/.
+  // would send /blog/ back to /blog/. Remaining query parameters, including
+  // Google Ads click identifiers, stay on that hop.
   return redirectAbsolute(target || stripped, params, request);
 }
 
