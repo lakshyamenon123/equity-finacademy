@@ -316,21 +316,17 @@ function cleanClickPath(value) {
   return path;
 }
 
-function cleanClickLabel(value) {
-  return clip(value, 120);
-}
-
 export function clickStorageKind() {
   const kind = storageKind();
   return kind === "redis" || kind === "postgres" ? kind : "";
 }
 
 export function prepareWhatsAppClick(input) {
-  const label = cleanClickLabel(input?.label);
+  // Privacy: store only the page path and the timestamp. Ignore labels,
+  // query strings, IP addresses, and any other field the client might send.
   return {
     id: crypto.randomUUID(),
     path: cleanClickPath(input?.path),
-    ...(label ? { label } : {}),
     createdAt: dubaiTimestamp(),
   };
 }
@@ -338,7 +334,6 @@ export function prepareWhatsAppClick(input) {
 function publicClick(click) {
   return {
     path: click.path || "/",
-    label: click.label || "",
     createdAt: click.createdAt,
   };
 }
@@ -355,7 +350,7 @@ export async function saveWhatsAppClick(input) {
     const sql = await postgresSql();
     await sql`
       INSERT INTO whatsapp_clicks (id, path, label, created_at)
-      VALUES (${click.id}, ${click.path}, ${click.label || ""}, ${click.createdAt})
+      VALUES (${click.id}, ${click.path}, ${""}, ${click.createdAt})
     `;
     return { ok: true, stored: true, status: 201 };
   } catch {
@@ -401,7 +396,6 @@ export async function listWhatsAppClicks(sinceMs) {
   return result.map((row) =>
     publicClick({
       path: row.path,
-      label: row.label || "",
       createdAt: dubaiTimestamp(new Date(row.created_at)),
     })
   );
@@ -413,7 +407,7 @@ export function summarizeWhatsAppClicks(clicks) {
     const path = click.path || "/";
     byPath[path] = (byPath[path] || 0) + 1;
   }
-  return { ok: true, count: clicks.length, clicks, byPath };
+  return { ok: true, total: clicks.length, byPath };
 }
 
 function publicLead(lead) {

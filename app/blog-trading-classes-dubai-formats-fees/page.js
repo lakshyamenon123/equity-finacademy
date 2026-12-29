@@ -10,11 +10,12 @@ import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-trading-classes-dubai-formats-fees";
 const headline = "Trading Classes in Dubai: How to Compare Formats and Fees Honestly";
 const description =
-  "Trading classes in Dubai, UAE: private, group, weekend, or online, for forex, a share, or gold. What a fee quote in AED should list. From AED 2,000.";
+  "Trading classes in Dubai, UAE: private, group, weekend, or online. How to compare formats, what a fee quote in AED should list, and a free demo. From AED 2,000.";
 
 const formatFaq = [
   {
@@ -51,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-29",
   type: "BlogPosting",
 });
 
@@ -83,7 +84,8 @@ export default function TradingClassesDubaiFormatsFeesPost() {
             <div className="blog-article">
               <span className="eyebrow">FORMATS AND FEES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="30 Nov 2026 · 14 min read" />
+              <AuthorByline detail="29 Dec 2026 · 16 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read the trading classes in Dubai formats and fees note (/blog-trading-classes-dubai-formats-fees) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A search for trading classes in Dubai returns a pile of formats that look similar in a headline and are not similar in the room. A private hour, a group cohort, a Saturday review, and a live online seat can share a syllabus and still be different purchases. The fee is the other half of the comparison, and it is the half most pages blur. This note is a way to compare them without inventing a price list.
@@ -199,6 +201,36 @@ export default function TradingClassesDubaiFormatsFeesPost() {
                 <Link href="/blog-private-one-to-one-forex-training-dubai">private one-to-one training for a fortnight you can keep</Link> instead of forcing a cohort.
               </p>
 
+              <h2>A worked week: one professional, four formats</h2>
+              <p>
+                Take a Sunday-to-Thursday professional who lives in Dubai Marina, works in DIFC, and can protect one evening. The syllabus does not change. The purchase does.
+              </p>
+              <ul>
+                <li>
+                  If the chart is new, a group cohort on Basic to Intermediate gives the topic order. The evening has to match the cohort, or the seat is the wrong format.
+                </li>
+                <li>
+                  If the chart is already open and the question is one level, a private hour keeps the sitting on that chart. The agenda of that sitting is{" "}
+                  <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+                </li>
+                <li>
+                  If a balance or an employer figure cannot be said in a group, the room is private. That choice is{" "}
+                  <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+                </li>
+                <li>
+                  If Saturday is the only free morning, the hour is a review. The forex market is shut. Do not book Saturday expecting a live London candle.
+                </li>
+              </ul>
+              <p>
+                The same week from Abu Dhabi stays online unless a visit to Dubai is already planned. Currency a professional in the capital may already live with, kept apart from a learning account, is{" "}
+                <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. The path from a free demo into a paid month is{" "}
+                <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              </p>
+              <p>
+                Equity Fin Academy teaches these formats in Dubai, UAE, and online across the UAE. The mentor is{" "}
+                <Link href="/gopi-chandran">Gopi Chandran</Link>. Training starts from AED 2,000. The demo class is free. WhatsApp +971 55 904 7030.
+              </p>
+
               <h2>The message that gets a comparable quote</h2>
               <p>
                 Send one note. A line that says &quot;trading classes in Dubai, what is the price&quot; comes back as a question, because the price depends on the format.
@@ -215,6 +247,7 @@ export default function TradingClassesDubaiFormatsFeesPost() {
 
               <FaqList items={formatFaq} />
               <AcademyLinks lead="When the format is chosen, the live class is the" />
+              <BookDemoWhatsApp message="Hi Gopi, I finished the trading classes in Dubai formats and fees note (/blog-trading-classes-dubai-formats-fees) on equityfinacademy.com and would like to book a free demo class." />
               <PostCta path={path} />
             </div>
           </div>

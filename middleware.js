@@ -50,6 +50,8 @@ function redirectAbsolute(pathname, params, request) {
   // A 301 to the same path and query loops. "/" is already canonical, so a
   // trailing-slash rule must not send it to itself.
   if (samePathAndQuery(request, url)) return NextResponse.next();
+  // Absolute Location. A relative "/" made some crawlers treat the hop as
+  // incomplete, and Search Console then listed the tracking URL separately.
   const headers = { Location: url.toString() };
   // Do not set Link here. next.config.js and vercel.json already send one
   // canonical Link on /contact, including on this 301. A second Link header
@@ -139,6 +141,8 @@ const PAGES = new Set([
   "/blog-best-forex-mentor-dubai-executives",
   "/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide",
   "/blog-forex-mentorship-dubai-traders-already-live-mt5",
+  "/blog-executive-forex-course-dubai-private-syllabus",
+  "/blog-investing-classes-dubai-professionals",
   "/blog-january-2027-first-forex-class-dubai",
   "/blog-best-forex-mentor-dubai-how-to-choose",
   "/blog-best-forex-training-academy-uae-executive-guide",

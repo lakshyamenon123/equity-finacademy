@@ -101,6 +101,16 @@ const place = {
   address: postalAddress,
 };
 
+// Google rich results reject a date-only value on ProfilePage.dateModified.
+// Emit a full ISO 8601 datetime with the Dubai offset. A value that already
+// includes a time is left alone.
+export function schemaDateTime(value) {
+  if (!value) return value;
+  const text = String(value).trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return `${text}T00:00:00+04:00`;
+  return text;
+}
+
 function breadcrumbItemUrl(path) {
   const url = absoluteUrl(path);
   const parsed = new URL(url);
@@ -178,7 +188,7 @@ export function webPageSchema({ name, description, path, dateModified }) {
     },
     author: { "@id": PERSON_ID },
   };
-  if (dateModified) page.dateModified = dateModified;
+  if (dateModified) page.dateModified = schemaDateTime(dateModified);
   return page;
 }
 
@@ -262,7 +272,7 @@ export function mentorProfileSchema({ dateModified } = {}) {
     about: { "@id": PERSON_ID },
     mainEntity: personNode(),
   };
-  if (dateModified) page.dateModified = dateModified;
+  if (dateModified) page.dateModified = schemaDateTime(dateModified);
   return page;
 }
 
@@ -298,8 +308,8 @@ export function articleSchema({ headline, description, path, datePublished, date
       "@id": ORG_ID,
     },
   };
-  if (datePublished) article.datePublished = datePublished;
-  if (dateModified || datePublished) article.dateModified = dateModified || datePublished;
+  if (datePublished) article.datePublished = schemaDateTime(datePublished);
+  if (dateModified || datePublished) article.dateModified = schemaDateTime(dateModified || datePublished);
   return article;
 }
 

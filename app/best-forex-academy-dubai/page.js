@@ -18,9 +18,9 @@ import { SITE } from "../lib/site";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/best-forex-academy-dubai";
 const title =
-  "How to Choose the Best Forex Academy in Dubai | Equity Fin Academy";
+  "Best Forex Academy in Dubai | Gopi Chandran, Free Demo";
 const description =
-  "How to judge the best forex academy in Dubai: mentor access, private 1:1 or a group, live sessions, curriculum depth, a timetable for professionals, and a free demo. From AED 2,000.";
+  "Best forex academy in Dubai checklist: mentor Gopi Chandran, private 1:1 or a group, live MetaTrader 5 sessions, and a free demo. Equity Fin Academy, Dubai, UAE. From AED 2,000.";
 export const metadata = pageMetadata({
   title,
   description,
@@ -111,7 +111,7 @@ export default function BestForexAcademyDubaiPage() {
           name: "How to Choose the Best Forex Academy in Dubai",
           description,
           path,
-          dateModified: "2026-12-28",
+          dateModified: "2026-12-29",
         })}
       />{" "}
       <JsonLd
@@ -469,6 +469,14 @@ export default function BestForexAcademyDubaiPage() {
               . What a fee quote should name, format by format, is{" "}
               <Link href="/blog-trading-classes-dubai-formats-fees">
                 trading classes in Dubai: formats and fees
+              </Link>
+              . The mentorship guide that identifies Gopi Chandran is{" "}
+              <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">
+                the best forex mentor in Dubai: a Gopi Chandran mentorship guide
+              </Link>
+              . An executive forex course, written as a private syllabus, is{" "}
+              <Link href="/blog-executive-forex-course-dubai-private-syllabus">
+                the executive forex course in Dubai
               </Link>
               .{" "}
             </p>{" "}

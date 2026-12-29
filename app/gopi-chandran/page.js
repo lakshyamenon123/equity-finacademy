@@ -15,7 +15,7 @@ import { whatsappHref } from "../lib/whatsapp";
 const path = "/gopi-chandran";
 const title = "Gopi Chandran — Dubai Forex Mentor & Founder | Equity Fin Academy";
 const description =
-  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy, Dubai, UAE. UAE-licensed. Equity Global on YouTube. A search for Gopi Chandran forex refers to this mentor. Training from AED 2,000.";
+  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy, Dubai, UAE. UAE-licensed. Equity Global on YouTube. A search for Gopi Chandran forex refers to this mentor. Book a free demo. Training from AED 2,000.";
 
 const mentorPageFaq = [
   {
@@ -101,7 +101,7 @@ export default function GopiChandranPage() {
     <>
       <JsonLd data={organizationSchema()} />
       <JsonLd data={personSchema()} />
-      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-28" })} />
+      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-29" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -200,6 +200,14 @@ export default function GopiChandranPage() {
                 The mentorship guide that identifies this person, and what a free demo contains, is{" "}
                 <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">
                   the best forex mentor in Dubai: a Gopi Chandran mentorship guide
+                </Link>
+                . An executive forex course in Dubai, written as a private syllabus, is{" "}
+                <Link href="/blog-executive-forex-course-dubai-private-syllabus">
+                  the executive forex course for business owners and DIFC professionals
+                </Link>
+                . Investing classes for a professional who already holds a portfolio are{" "}
+                <Link href="/blog-investing-classes-dubai-professionals">
+                  investing classes in Dubai for professionals
                 </Link>
                 . A 2027 plan for a forex course in Dubai is{" "}
                 <Link href="/blog-executive-forex-course-dubai-2027-guide">
