@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-26",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-29",
   type: "BlogPosting",
 });
 
@@ -84,7 +84,7 @@ export default function BestForexMentorDubaiGopiChandranMentorshipGuidePost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE MENTORSHIP · DUBAI, UAE</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="26 Dec 2026 · 14 min read" />
+              <AuthorByline detail="29 Dec 2026 · 16 min read" />
               <BookDemoWhatsApp message="Hi Gopi, I read the best forex mentor in Dubai mentorship guide (/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
@@ -274,6 +274,31 @@ export default function BestForexMentorDubaiGopiChandranMentorshipGuidePost() {
                 using MetaTrader 5. Watch it so the first live hour can stay on the chart. It is preparation. It is not
                 the sitting. Practical sessions use StarTrader. You open the account yourself. The course fee and any
                 broker balance are separate.
+              </p>
+
+              <h2>What to send before a first mentorship hour</h2>
+              <p>
+                A useful first message is short. It names the person, the room, and the chart. It does not attach a statement, a password, or a client book.
+              </p>
+              <ol>
+                <li>Your name and a UAE mobile.</li>
+                <li>Private one-to-one, or a small group. Say which demo you want to sit.</li>
+                <li>Dubai, UAE, or online on Gulf Standard Time.</li>
+                <li>One symbol you already watch, or the words &quot;I am new to charts&quot;.</li>
+                <li>Two times you can keep this week.</li>
+              </ol>
+              <p>
+                If the chart is already gold, the questions for that mentor are in{" "}
+                <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>.
+                If a figure cannot be said in a group, the room is{" "}
+                <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
+                The agenda once you sit down is{" "}
+                <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
+                The path from that demo into a paid month is{" "}
+                <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              </p>
+              <p>
+                Gopi Chandran replies on WhatsApp +971 55 904 7030. If you asked for a Google Meet, he sends the Meet link himself after that conversation. The website does not generate a Meet link. Training starts from AED 2,000. The demo class is free.
               </p>
 
               <h2>A short evaluation you can finish this evening</h2>

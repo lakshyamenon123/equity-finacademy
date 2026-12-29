@@ -6,7 +6,7 @@ import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
 import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, localAcademySchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, localAcademySchema, webPageSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
@@ -19,10 +19,10 @@ const stockWhatsapp = whatsappHref(
 const path = "/stock-market-course-dubai";
 
 const pageDescription =
-  "Stock market course in Dubai, UAE: shares, indices, and gold. Private 1:1 or a group class. Book a free demo class on WhatsApp. Training from AED 2,000.";
+  "Stock trading classes near you in Dubai, UAE: shares, indices, and gold on MetaTrader 5. Private 1:1 or a group. Book your free demo on WhatsApp. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course Dubai, UAE | Private 1:1, Group, Free Demo",
+  title: "Stock Trading Classes Near Me Dubai | Free Demo",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -60,6 +60,14 @@ export default function StockMarketCourseDubaiPage() {
   return (
     <>
       <JsonLd
+        data={webPageSchema({
+          name: "Stock Trading Classes Near Me in Dubai",
+          description: pageDescription,
+          path,
+          dateModified: "2026-12-29",
+        })}
+      />
+      <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
           { name: "Stock Market Course in Dubai", path },
@@ -84,7 +92,8 @@ export default function StockMarketCourseDubaiPage() {
               A stock market course in Dubai should name the chart you will mark and the person who will correct it. Searches for stock market courses in Dubai, and for investing classes in the city, reach this page. There is one course to book. Equity Fin Academy teaches that chart work in person in Dubai, UAE, and online across the UAE on Gulf Standard Time. Private and group classes start from AED 2,000. Stocks, indices, and gold are marked on MetaTrader 5, alongside forex, in a live group class or a private lesson. If the search was stock trading classes nearby, the longer note is{" "}
               <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link>. The first weeks of study, before you enquire, are in{" "}
               <Link href="/blog-stock-market-course-dubai-first-weeks">what a stock market course in Dubai should cover first</Link>. How a private hour, a group, a weekend, and an online seat compare, including the fee quote, is{" "}
-              <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>.
+              <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>. If the search was investing classes for a professional who already holds a portfolio, the longer note is{" "}
+              <Link href="/blog-investing-classes-dubai-professionals">investing classes in Dubai for professionals</Link>.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <a className="topic-chip" href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">

@@ -19,9 +19,9 @@ import EquitiCta from "./components/EquitiCta";
 import BookDemoWhatsApp from "./components/BookDemoWhatsApp";
 
 export const metadata = pageMetadata({
-  title: "Forex & Trading Classes in Dubai, UAE",
+  title: "Forex Training Academy in Dubai | Free Demo",
   description:
-    "Forex, investing, and stock trading classes in Dubai, UAE. Private or group, in the room or online. Book a free demo. Training from AED 2,000.",
+    "Forex training academy in Dubai, UAE, with mentor Gopi Chandran. Private 1:1 or a small group. Book your free demo on WhatsApp. Training from AED 2,000.",
   keywords:
     "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
   path: "/",
@@ -42,7 +42,7 @@ export default function HomePage() {
           description:
             "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
           path: "/",
-          dateModified: "2026-12-24",
+          dateModified: "2026-12-29",
         })}
       />
       <JsonLd data={organizationSchema()} />
@@ -482,7 +482,7 @@ export default function HomePage() {
                 <Link href="/blog-trading-journal-system-dubai">A trading journal system for busy professionals</Link> is one file and a worked week you can copy. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda of a one-to-one sitting. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">When the numbers stay private</Link> is the room if a balance cannot be said aloud. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> separates money you already live with from a learning account. <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">A forex mentor for gold (XAUUSD)</Link> is the test when that chart is already open. <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">A Q1 2027 roadmap for Dubai executives</Link> is January to March.
               </li>
               <li>
-                <Link href="/blog-forex-classes-near-me-dubai">Forex classes near me in Dubai</Link> is the visit checklist once you know you want forex. <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">A mentorship guide to the best forex mentor in Dubai</Link> is how UAE professionals evaluate Gopi Chandran. <Link href="/blog-executive-forex-course-dubai-2027-guide">A 2027 guide to a forex course in Dubai</Link> is how executives choose private training or a small group. <Link href="/blog-best-forex-training-academy-uae-executive-guide">A 2026–2027 executive guide to the best forex training academy in the UAE</Link> and <Link href="/blog-private-forex-classes-dubai-busy-business-owners">private forex classes for busy business owners</Link> are the notes published on 25 December.
+                <Link href="/blog-forex-classes-near-me-dubai">Forex classes near me in Dubai</Link> is the visit checklist once you know you want forex. <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">A mentorship guide to the best forex mentor in Dubai</Link> is how UAE professionals evaluate Gopi Chandran. <Link href="/blog-executive-forex-course-dubai-private-syllabus">An executive forex course in Dubai</Link> is the private syllabus for a business owner or a DIFC professional. <Link href="/blog-investing-classes-dubai-professionals">Investing classes in Dubai for professionals</Link> separates a chart hour from a portfolio review. <Link href="/blog-executive-forex-course-dubai-2027-guide">A 2027 guide to a forex course in Dubai</Link> is how executives choose private training or a small group. <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">From a free demo class to live trading</Link> is the path after that first sitting. <Link href="/blog-best-forex-training-academy-uae-executive-guide">A 2026–2027 executive guide to the best forex training academy in the UAE</Link> and <Link href="/blog-private-forex-classes-dubai-busy-business-owners">private forex classes for busy business owners</Link> are the notes published on 25 December.
               </li>
               <li>
                 <Link href="/blog-private-and-group-forex-classes-dubai">Private and group classes used together</Link> is a month that includes both. <Link href="/blog-private-vs-group-forex-classes-dubai">Private versus group</Link> is the choice between them. <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">When the numbers stay private</Link> is the room if a balance cannot be said aloud.

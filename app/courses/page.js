@@ -19,12 +19,12 @@ import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseC
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
-const coursesTitle = "Forex Courses in Dubai, UAE | Private 1:1 & Group";
+const coursesTitle = "Forex Course Dubai | Private 1:1 and Group";
 const coursesDescription =
-  "Private 1-on-1 forex mentorship with Gopi Chandran, plus group classes in Dubai, UAE. Book a free demo. Training from AED 2,000.";
+  "Forex course in Dubai with Gopi Chandran: private 1:1 mentorship or a small group. Book your free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Courses in Dubai, UAE | Private 1:1 & Group | Equity Fin Academy",
+  title: "Forex Course Dubai | Private 1:1, Free Demo",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-26",
+          dateModified: "2026-12-29",
         })}
       />
       <JsonLd data={localAcademySchema()} />
@@ -155,6 +155,10 @@ export default function CoursesPage() {
               <Link href="/forex-academy-in-dubai">forex courses in Dubai</Link>.
               Executives choosing a teacher can read{" "}
               <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
+              An executive forex course, written as a private syllabus rather than a 2027 calendar, is{" "}
+              <Link href="/blog-executive-forex-course-dubai-private-syllabus">the executive forex course in Dubai</Link>.
+              Investing classes for a professional who already holds a portfolio are{" "}
+              <Link href="/blog-investing-classes-dubai-professionals">investing classes in Dubai for professionals</Link>.
               Investors comparing private and group study can read{" "}
               <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
               The agenda of one private sitting is{" "}

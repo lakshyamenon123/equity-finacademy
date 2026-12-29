@@ -23,7 +23,6 @@ export async function POST(request) {
     }
     const { status, ...payload } = await saveWhatsAppClick({
       path: body.path,
-      label: body.label,
     });
     return Response.json(payload, { status: status || 200, headers: { "cache-control": "no-store" } });
   } catch {
@@ -42,7 +41,7 @@ export async function GET(request) {
     }
     if (!clickStorageKind()) {
       return Response.json(
-        { ok: true, count: 0, clicks: [], byPath: {} },
+        { ok: true, total: 0, byPath: {} },
         { headers: { "cache-control": "no-store" } }
       );
     }

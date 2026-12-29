@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-executive-forex-course-dubai-private-syllabus",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "Executive",
+    title: "Executive Forex Course in Dubai: A Private Syllabus for Business Owners and DIFC Professionals",
+    desc: "What an executive forex course in Dubai should contain: one symbol, a private hour, MetaTrader 5, a free demo, and training from AED 2,000. Not a 2027 calendar.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-investing-classes-dubai-professionals",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+      </>
+    ),
+    cat: "Investing",
+    title: "Investing Classes in Dubai for Professionals Who Already Hold a Portfolio",
+    desc: "How a Dubai professional should read a search for investing classes: a chart hour on a share, an index, gold, or forex, kept apart from a portfolio review. Free demo. From AED 2,000.",
+    time: "13 min read",
+  },
+  {
     href: "/blog-january-2027-first-forex-class-dubai",
     icon: (
       <>

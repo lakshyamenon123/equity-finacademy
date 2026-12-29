@@ -6,7 +6,7 @@ import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
 import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
-import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema } from "../lib/schema";
+import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema, webPageSchema } from "../lib/schema";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
@@ -16,9 +16,9 @@ const path = "/forex-training-academy-uae";
 const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
 
 export const metadata = pageMetadata({
-  title: "Forex Training Academy UAE | Private 1:1 & Group | Free Demo",
+  title: "Forex Training Academy UAE | Free Demo",
   description:
-    "Forex training academy in the UAE: private 1:1 and group classes in Dubai or online. Book a free demo on WhatsApp. Training from AED 2,000. Mentor Gopi Chandran.",
+    "Forex training academy in the UAE, led by Gopi Chandran. Private 1:1 or a group in Dubai or online. Book your free demo on WhatsApp. Training from AED 2,000.",
   keywords:
     "forex training academy UAE, forex course UAE, forex academy UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah",
   path,
@@ -74,6 +74,15 @@ const pageFaq = [
 export default function ForexTrainingAcademyUaePage() {
   return (
     <>
+      <JsonLd
+        data={webPageSchema({
+          name: "Forex Training Academy in the UAE",
+          description:
+            "Forex training academy in the UAE, led by Gopi Chandran. Private 1:1 or a group in Dubai or online. Book your free demo on WhatsApp. Training from AED 2,000.",
+          path,
+          dateModified: "2026-12-29",
+        })}
+      />
       <JsonLd data={organizationSchema()} />
       <JsonLd data={personSchema()} />
       <JsonLd

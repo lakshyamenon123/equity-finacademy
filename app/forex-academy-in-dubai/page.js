@@ -15,10 +15,10 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/forex-academy-in-dubai";
 const pageTitle = "Forex Courses in Dubai";
 const pageDescription =
-  "Forex academy in Dubai, UAE: private and group classes, in person or online across the emirates. Free demo. Training from AED 2,000.";
+  "Forex academy in Dubai, UAE, led by Gopi Chandran. Private 1:1 or a small group, in person or online. Book your free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Academy in Dubai, UAE | Private & Group",
+  title: "Forex Academy in Dubai | Free Demo, from AED 2,000",
   description: pageDescription,
   keywords:
     "forex course Dubai, forex courses in Dubai, forex training academy Dubai, trading classes in Dubai, forex classes near me Dubai, forex academy in Dubai",
@@ -122,7 +122,7 @@ export default function ForexAcademyDubaiPage() {
           name: pageTitle,
           description: pageDescription,
           path,
-          dateModified: "2026-12-24",
+          dateModified: "2026-12-29",
         })}
       />
       <JsonLd data={localAcademySchema()} />
