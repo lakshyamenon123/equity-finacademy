@@ -107,7 +107,7 @@ const place = {
 export function schemaDateTime(value) {
   if (!value) return value;
   const text = String(value).trim();
-  if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return `${text}T00:00:00+04:00`;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return `${text}T08:00:00+04:00`;
   return text;
 }
 

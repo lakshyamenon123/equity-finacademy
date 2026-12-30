@@ -12,6 +12,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import { whatsappHref } from "../lib/whatsapp";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-currency-exposure-abu-dhabi-professionals";
 const headline = "Currency Exposure Before a Forex Course: A Note for Abu Dhabi Professionals";
@@ -60,7 +61,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-24",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -92,7 +93,8 @@ export default function CurrencyExposureAbuDhabiPost() {
             <div className="blog-article">
               <span className="eyebrow">ABU DHABI</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="26 Nov 2026 · updated 24 Dec 2026 · 12 min read" />
+              <AuthorByline detail="26 Nov 2026 · updated 30 Dec 2026 · 12 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read currency exposure for Abu Dhabi professionals (/blog-currency-exposure-abu-dhabi-professionals) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A professional in Abu Dhabi who is paid in dirhams, holds a few US shares, and pays for travel or school in another currency already lives with currency exposure. The sentence that usually follows is that a forex account would diversify it. That sentence skips the list of what is already exposed. This note is that list, and then the separate decision to study forex. It does not tell you to buy a currency, and it does not name a share of a portfolio.

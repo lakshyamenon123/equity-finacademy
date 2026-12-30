@@ -10,6 +10,7 @@ import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-private-or-group-when-the-numbers-are-private-dubai";
 const headline = "Private 1:1 or a Group: When the Numbers Should Stay Out of the Room";
@@ -51,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-24",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -83,7 +84,8 @@ export default function PrivateOrGroupPrivacyPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE OR GROUP</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="4 Dec 2026 · updated 24 Dec 2026 · 13 min read" />
+              <AuthorByline detail="4 Dec 2026 · updated 30 Dec 2026 · 13 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read private or group when the numbers stay private (/blog-private-or-group-when-the-numbers-are-private-dubai) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A group forex class in Dubai is a good room for a shared chart and a question any student could have asked. It is a poor room for a balance, a bonus, an employer&apos;s flow, or a family portfolio. People who manage personal capital often choose the format by the timetable and then discover, in the first hour, that the useful question cannot be said aloud. This note is that choice, made before you book.

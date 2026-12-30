@@ -33,7 +33,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-21",
-  dateModified: "2026-12-21",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -84,7 +84,7 @@ export default function ForexCourseDemoToLivePost() {
             <div className="blog-article">
               <span className="eyebrow">FOREX COURSE · DUBAI, UAE</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="21 Dec 2026 · 12 min read" />
+              <AuthorByline detail="21 Dec 2026 · updated 30 Dec 2026 · 12 min read" />
               <BookDemoWhatsApp message="Hi, I read your forex course Dubai guide from free demo to live trading on equityfinacademy.com and would like to book a free demo class." />
 
               <p>

@@ -12,6 +12,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import { whatsappHref } from "../lib/whatsapp";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-private-forex-mentorship-hour-dubai";
 const headline = "What a Private One-to-One Forex Mentorship Hour in Dubai Contains";
@@ -60,7 +61,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-24",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -92,7 +93,8 @@ export default function PrivateMentorshipHourPost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE MENTORSHIP</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="26 Nov 2026 · updated 24 Dec 2026 · 12 min read" />
+              <AuthorByline detail="26 Nov 2026 · updated 30 Dec 2026 · 12 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read what one private forex mentorship hour in Dubai contains (/blog-private-forex-mentorship-hour-dubai) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 An executive, a founder, or someone who works in DIFC often asks for VIP forex mentorship, or for a private one-to-one, and then cannot say what the sitting will be spent on. The label arrives before the agenda. This note is the agenda of one hour with{" "}
