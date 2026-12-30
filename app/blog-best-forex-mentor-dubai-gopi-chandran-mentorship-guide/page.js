@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-26",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -84,7 +84,7 @@ export default function BestForexMentorDubaiGopiChandranMentorshipGuidePost() {
             <div className="blog-article">
               <span className="eyebrow">PRIVATE MENTORSHIP · DUBAI, UAE</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="29 Dec 2026 · 16 min read" />
+              <AuthorByline detail="26 Dec 2026 · updated 30 Dec 2026 · 16 min read" />
               <BookDemoWhatsApp message="Hi Gopi, I read the best forex mentor in Dubai mentorship guide (/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>

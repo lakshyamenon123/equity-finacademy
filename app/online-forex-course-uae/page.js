@@ -7,13 +7,14 @@ import Link from "next/link";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/online-forex-course-uae";
 
 export const metadata = pageMetadata({
-  title: "Online Forex Course in the UAE | Equity Fin Academy",
+  title: "Online Forex Course in the UAE | Live Mentorship, Free Demo",
   description:
-    "Learn forex online across the UAE, or in person in Dubai. Private lessons, group classes, and live trading sessions. Fees quoted on enquiry.",
+    "Online forex course in the UAE with Gopi Chandran: live private 1:1 or a small group on MetaTrader 5, not a recording library. Book your free demo on WhatsApp. From AED 2,000.",
   keywords:
     "online forex course UAE, forex course online Dubai, learn forex trading online UAE, self paced forex course, Equity Global YouTube, forex classes remote UAE",
   path,
@@ -22,7 +23,7 @@ export const metadata = pageMetadata({
 const pageFaq = [
   {
     q: "Does Equity Fin Academy sell a paid online forex course in the UAE?",
-    text: "Yes. You can learn online across the UAE, or in person in Dubai. Fees are quoted when you enquire and are not published on this site.",
+    text: "Yes. You can learn online across the UAE, or in person in Dubai. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. The demo class is free.",
   },
   {
     q: "Are the YouTube lessons in English?",
@@ -62,6 +63,7 @@ export default function OnlineForexCourseUaePage() {
               Learn in person in Dubai, UAE, or online across the UAE. Free lessons are also on this site and on the Equity Global channel. This page explains both, then
               shows how to judge any online forex course sold into the UAE before you pay someone else.
             </p>
+            <BookDemoWhatsApp message="Hi Gopi, I was on the online forex course UAE page (/online-forex-course-uae) at Equity Fin Academy and would like to book a free demo class." />
           </div>
         </section>
 
@@ -69,7 +71,7 @@ export default function OnlineForexCourseUaePage() {
           <div className="container prose-block">
             <h2>What “online” means here</h2>
             <p>
-              You can study online across the UAE, or join a class in person in Dubai. Fees are quoted when you enquire and are not listed on this page. Free lessons stay on the Equity Global channel and on this site. Call{" "}
+              You can study online across the UAE, or join a class in person in Dubai. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. A demo class is free. Free lessons stay on the Equity Global channel and on this site. Call{" "}
               <a href="tel:+971559047030">+971 55 904 7030</a> and we will tell you which format is running.
             </p>
             <p>
@@ -123,7 +125,8 @@ export default function OnlineForexCourseUaePage() {
             </ul>
             <p>
               If you are choosing between a playlist, a live seat, and a private hour, read{" "}
-              <Link href="/blog-forex-mentorship-vs-self-study-dubai">forex mentorship, self-study, and online courses in Dubai</Link> before you pay. Expats who are mixing a visa, a bank, and a trading account should read{" "}
+              <Link href="/blog-forex-mentorship-vs-self-study-dubai">forex mentorship, self-study, and online courses in Dubai</Link> before you pay. The comparison of private live mentorship and a recorded course is{" "}
+              <Link href="/blog-online-forex-trading-course-uae-live-vs-recorded">an online forex trading course in the UAE</Link>. Expats who are mixing a visa, a bank, and a trading account should read{" "}
               <Link href="/blog-forex-expats-uae-residency-banking">forex for expats in the UAE</Link> first. That page is not legal or tax advice.
             </p>
             <p>

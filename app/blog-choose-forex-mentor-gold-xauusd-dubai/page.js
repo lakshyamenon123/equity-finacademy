@@ -10,6 +10,7 @@ import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-choose-forex-mentor-gold-xauusd-dubai";
 const headline = "How to Choose the Best Forex Mentor in Dubai for Gold (XAUUSD) Trading";
@@ -32,7 +33,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-17",
-  dateModified: "2026-12-24",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -79,7 +80,8 @@ export default function ChooseForexMentorGoldPost() {
             <div className="blog-article">
               <span className="eyebrow">GOLD · DUBAI, UAE</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="17 Dec 2026 · updated 24 Dec 2026 · 12 min read" />
+              <AuthorByline detail="17 Dec 2026 · updated 30 Dec 2026 · 12 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read how to choose a forex mentor in Dubai for gold (/blog-choose-forex-mentor-gold-xauusd-dubai) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A search for the best forex mentor in Dubai often starts on a gold chart. XAUUSD is already open. The

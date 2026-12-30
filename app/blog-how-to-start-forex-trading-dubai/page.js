@@ -9,6 +9,7 @@ import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-how-to-start-forex-trading-dubai";
 const headline = "How to Start Forex Trading in Dubai";
@@ -18,8 +19,9 @@ const description =
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "How to Start Forex Trading in Dubai | Equity Fin Academy",
-  description,
+  title: "How to Start Forex Trading in Dubai | Free Demo Class",
+  description:
+    "How to start forex trading in Dubai: a first-month plan, a group class or a private lesson, and a free demo with Gopi Chandran. Training from AED 2,000.",
   keywords:
     "how to start forex trading in Dubai, forex course Dubai, private forex training Dubai, one to one forex classes, group forex classes Dubai, personal forex coaching UAE",
   path,
@@ -31,6 +33,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-04",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -61,7 +64,8 @@ export default function HowToStartForexTradingDubaiPost() {
             <div className="blog-article">
               <span className="eyebrow">GETTING STARTED</span>
               <h1>How to Start Forex Trading in Dubai</h1>
-              <AuthorByline detail="4 Nov 2026 · 8 min read" />
+              <AuthorByline detail="4 Nov 2026 · updated 30 Dec 2026 · 8 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read how to start forex trading in Dubai (/blog-how-to-start-forex-trading-dubai) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 Starting forex trading in Dubai is a month of decisions, not a download. You learn what a quote is, you open a demo, you choose a group class or a private hour, and you send a message that a teacher can answer. The person who teaches at Equity Fin Academy is{" "}

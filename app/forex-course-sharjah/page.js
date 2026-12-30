@@ -8,13 +8,14 @@ import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, localAcademySchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-course-sharjah";
 const pageDescription =
   "Forex course for Sharjah: private and group classes online on Gulf Standard Time, or in person in Dubai, UAE. Free demo. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Sharjah | Online or Classes in Dubai",
+  title: "Forex Course in Sharjah | Online or Dubai, Free Demo",
   description: pageDescription,
   keywords:
     "forex course Sharjah, forex training Sharjah, forex classes near Sharjah, learn forex Al Nahda, forex academy near Sharjah Dubai",
@@ -68,6 +69,7 @@ export default function ForexCourseSharjahPage() {
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "64ch" }}>
               Equity Fin Academy teaches in person in Dubai, UAE, a short trip from Sharjah, and online across the UAE. There is no second campus in Sharjah.
             </p>
+            <BookDemoWhatsApp message="Hi Gopi, I was on the forex course Sharjah page (/forex-course-sharjah) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 28 }}>
               <Link href="/free-demo" className="btn btn-primary">
                 Free demo class

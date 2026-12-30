@@ -19,10 +19,10 @@ const stockWhatsapp = whatsappHref(
 const path = "/stock-market-course-dubai";
 
 const pageDescription =
-  "Stock trading classes near you in Dubai, UAE: shares, indices, and gold on MetaTrader 5. Private 1:1 or a group. Book your free demo on WhatsApp. From AED 2,000.";
+  "Stock market course in Dubai, UAE: shares, indices, and gold on MetaTrader 5 with Gopi Chandran. Private 1:1 or a group. Book your free demo on WhatsApp. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Trading Classes Near Me Dubai | Free Demo",
+  title: "Stock Market Course in Dubai | Free Demo, from AED 2,000",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -64,7 +64,7 @@ export default function StockMarketCourseDubaiPage() {
           name: "Stock Trading Classes Near Me in Dubai",
           description: pageDescription,
           path,
-          dateModified: "2026-12-29",
+          dateModified: "2026-12-30",
         })}
       />
       <JsonLd

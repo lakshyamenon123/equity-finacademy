@@ -39,7 +39,7 @@ const formatFaq = [
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "Trading Classes in Dubai, UAE | Formats and Fees",
+  title: "Trading Classes in Dubai | Compare Formats and Fees",
   description,
   keywords:
     "trading classes in Dubai, forex classes Dubai fees, private forex class Dubai, group forex class Dubai, weekend trading class Dubai",
@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -84,7 +84,7 @@ export default function TradingClassesDubaiFormatsFeesPost() {
             <div className="blog-article">
               <span className="eyebrow">FORMATS AND FEES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="29 Dec 2026 · 16 min read" />
+              <AuthorByline detail="30 Nov 2026 · updated 30 Dec 2026 · 16 min read" />
               <BookDemoWhatsApp message="Hi Gopi, I read the trading classes in Dubai formats and fees note (/blog-trading-classes-dubai-formats-fees) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
@@ -238,6 +238,17 @@ export default function TradingClassesDubaiFormatsFeesPost() {
               <p>
                 A usable version: &quot;Trading classes in Dubai. Basic to Intermediate. Private hour, online, Tuesday after 7pm Gulf Standard Time. I want the fee in AED, and I want the broker balance kept separate. I would like a free demo first.&quot; Change the track, the format, and the hour so they are true. Send it from the{" "}
                 <Link href="/contact">contact page</Link> or WhatsApp +971 55 904 7030.
+              </p>
+              <p>
+                A busy professional who is still deciding how to begin can also read{" "}
+                <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. If the
+                question is an online seat rather than a classroom, the comparison of live mentorship and a recorded
+                course is{" "}
+                <Link href="/blog-online-forex-trading-course-uae-live-vs-recorded">
+                  an online forex trading course in the UAE
+                </Link>
+                . A gold chart, kept inside the same tracks, is{" "}
+                <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor for gold</Link>.
               </p>
               <p>
                 The six checks before you pay, including the broker and the reviews, are on{" "}

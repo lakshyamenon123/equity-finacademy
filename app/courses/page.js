@@ -24,7 +24,7 @@ const coursesDescription =
   "Forex course in Dubai with Gopi Chandran: private 1:1 mentorship or a small group. Book your free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course Dubai | Private 1:1, Free Demo",
+  title: "Forex Course in Dubai | Private 1:1, Free Demo",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-29",
+          dateModified: "2026-12-30",
         })}
       />
       <JsonLd data={localAcademySchema()} />

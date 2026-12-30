@@ -18,7 +18,7 @@ const pageDescription =
   "Forex academy in Dubai, UAE, led by Gopi Chandran. Private 1:1 or a small group, in person or online. Book your free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Academy in Dubai | Free Demo, from AED 2,000",
+  title: "Forex Academy in Dubai | Gopi Chandran, Free Demo",
   description: pageDescription,
   keywords:
     "forex course Dubai, forex courses in Dubai, forex training academy Dubai, trading classes in Dubai, forex classes near me Dubai, forex academy in Dubai",
@@ -122,7 +122,7 @@ export default function ForexAcademyDubaiPage() {
           name: pageTitle,
           description: pageDescription,
           path,
-          dateModified: "2026-12-29",
+          dateModified: "2026-12-30",
         })}
       />
       <JsonLd data={localAcademySchema()} />

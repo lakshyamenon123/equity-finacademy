@@ -35,7 +35,7 @@ const investingFaq = [
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Investing Classes Near Me Dubai, UAE | Free Demo from AED 2,000",
+  title: "Investing Classes Near Me in Dubai | Free Demo Class",
   description,
   keywords:
     "investing classes near me Dubai, trading classes near me Dubai, dubai trading courses, forex classes Dubai, stock market course Dubai",

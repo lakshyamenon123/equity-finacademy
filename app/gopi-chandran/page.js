@@ -101,7 +101,7 @@ export default function GopiChandranPage() {
     <>
       <JsonLd data={organizationSchema()} />
       <JsonLd data={personSchema()} />
-      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-29" })} />
+      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-30T08:00:00+04:00" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -216,6 +216,14 @@ export default function GopiChandranPage() {
                 . A January booking after the year-end close is{" "}
                 <Link href="/blog-january-2027-first-forex-class-dubai">
                   how UAE executives book a first forex class in Dubai for January 2027
+                </Link>
+                . A busy professional starting from a full working week can read{" "}
+                <Link href="/blog-how-to-start-forex-trading-dubai-busy-professional">
+                  how to start forex trading in Dubai as a busy professional
+                </Link>
+                . An online trading course in the UAE, compared with a recording library, is{" "}
+                <Link href="/blog-online-forex-trading-course-uae-live-vs-recorded">
+                  private live mentorship versus recorded courses
                 </Link>
                 . If the account is already live, the sitting is{" "}
                 <Link href="/blog-forex-mentorship-dubai-traders-already-live-mt5">

@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-how-to-start-forex-trading-dubai-busy-professional",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "Start",
+    title: "How to Start Forex Trading in Dubai as a Busy Professional",
+    desc: "One symbol, a free demo, and a private hour or a small group around a Sunday-to-Thursday week. Training from AED 2,000. Not a first-month syllabus.",
+    time: "13 min read",
+  },
+  {
+    href: "/blog-online-forex-trading-course-uae-live-vs-recorded",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+      </>
+    ),
+    cat: "Online",
+    title: "Online Forex Trading Course in the UAE: Private Live Mentorship vs Recorded Courses",
+    desc: "How to tell a live online hour from a recording. Mentor Gopi Chandran. Free demo. Training from AED 2,000. Classroom in Dubai, UAE.",
+    time: "13 min read",
+  },
+  {
     href: "/blog-executive-forex-course-dubai-private-syllabus",
     icon: (
       <>

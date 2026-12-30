@@ -15,9 +15,9 @@ const path = "/blog-forex-course-dubai-beginners";
 const headline = "Forex Course in Dubai for Beginners: What to Expect";
 
 export const metadata = pageMetadata({
-  title: "Forex Course Dubai for Beginners | Free Demo | Equity Fin Academy",
+  title: "Forex Course in Dubai for Beginners | Free Demo Class",
   description:
-    "Beginner forex course in Dubai, UAE with Gopi Chandran. Private 1:1 or a group on MetaTrader 5. Book a free demo on WhatsApp. Training from AED 2,000.",
+    "Beginner forex course in Dubai, UAE with Gopi Chandran. See what the first class covers, private 1:1 or a group on MetaTrader 5. Book your free demo on WhatsApp. From AED 2,000.",
   keywords:
     "forex course Dubai for beginners, forex classes for beginners Dubai, what to expect forex course, group forex training classes Dubai, forex classes near me Dubai",
   path,
@@ -27,10 +27,10 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "Beginner forex course in Dubai, UAE with Gopi Chandran. Private 1:1 or a group on MetaTrader 5. Book a free demo on WhatsApp. Training from AED 2,000.",
+    "Beginner forex course in Dubai, UAE with Gopi Chandran. See what the first class covers, private 1:1 or a group on MetaTrader 5. Book your free demo on WhatsApp. From AED 2,000.",
   path,
   datePublished: "2026-10-23",
-  dateModified: "2026-12-23",
+  dateModified: "2026-12-30",
   type: "BlogPosting",
 });
 
@@ -61,7 +61,7 @@ export default function BeginnersCoursePost() {
             <div className="blog-article">
               <span className="eyebrow">BEGINNERS</span>
               <h1>Forex Course in Dubai for Beginners: What to Expect</h1>
-              <AuthorByline detail="23 Oct 2026 · updated 23 Dec 2026 · 8 min read" />
+              <AuthorByline detail="23 Oct 2026 · updated 30 Dec 2026 · 8 min read" />
               <BookDemoWhatsApp message="Hi, I was on the beginner forex course guide (/blog-forex-course-dubai-beginners) at Equity Fin Academy and would like to book a free demo class." />
 
               <p>

@@ -10,14 +10,15 @@ import { breadcrumbSchema, faqPageSchema, organizationSchema } from "../lib/sche
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { COURSE_WHATSAPP_TEXT, STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-training-academy-dubai";
 const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
 
 export const metadata = pageMetadata({
-  title: "Forex Training Academy in Dubai | Equity Fin Academy",
+  title: "Forex Training Academy in Dubai | Free Demo, from AED 2,000",
   description:
-    "Forex training academy in Dubai for private one-to-one and group classes with live sessions. 2,000+ students. In the room or online. Open 24/7.",
+    "Forex training academy in Dubai, UAE, led by Gopi Chandran. Private one-to-one or a small group, in the room or online. Book your free demo on WhatsApp. From AED 2,000.",
   keywords:
     "forex training academy Dubai, forex academy Dubai, forex training Dubai, forex classes Dubai, private forex training Dubai, group forex classes Dubai",
   path,
@@ -82,6 +83,7 @@ export default function ForexTrainingAcademyDubaiPage() {
               Equity Fin Academy is a forex training academy in Dubai for people who want a teacher in the room, not another playlist. Private one-to-one lessons and group classes both include live trading sessions. If you live in another emirate, the{" "}
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link> page explains the online seat.
             </p>
+            <BookDemoWhatsApp message="Hi Gopi, I was on the forex training academy Dubai page (/forex-training-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="topics-row" style={{ marginTop: 22 }}>
               <a className="topic-chip" href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
                 5.0 on Google from 30+ reviews
@@ -120,7 +122,7 @@ export default function ForexTrainingAcademyDubaiPage() {
               A private lesson is for a chart you already have an opinion about. You bring the pair, the timeframe, and the question. The hour is spent on that, not on a syllabus slide you have already understood. People book private forex training in Dubai when a group pace is too slow, when they trade a session the cohort does not cover, or when they want the instructor to watch them place the order and say what was early.
             </p>
             <p>
-              Private one-to-one lessons are available in Dubai and online across the UAE. They include live trading sessions and training. There is no published price. The fee depends on the length and the track, and it is quoted when you enquire. Nothing on this page is a discount or a payment plan.
+              Private one-to-one lessons are available in Dubai and online across the UAE. They include live trading sessions and training. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. A demo class is free.
             </p>
             <p>
               If you are unsure whether you want the private room, read{" "}
