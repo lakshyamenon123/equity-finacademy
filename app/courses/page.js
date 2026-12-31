@@ -21,10 +21,10 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const coursesTitle = "Forex Course Dubai | Private 1:1 and Group";
 const coursesDescription =
-  "Forex course in Dubai with Gopi Chandran: private 1:1 mentorship or a small group. Book your free demo on WhatsApp. Training from AED 2,000.";
+  "Forex trading course in Dubai with Gopi Chandran: private 1:1 mentorship or a small group. Book your free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Dubai | Private 1:1, Free Demo",
+  title: "Forex Trading Course in Dubai | Private 1:1, Free Demo",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-30",
+          dateModified: "2026-12-31",
         })}
       />
       <JsonLd data={localAcademySchema()} />
@@ -218,7 +218,7 @@ export default function CoursesPage() {
             <span className="eyebrow">WHO THE COURSES ARE FOR</span>
             <h2>Forex trading courses in Dubai, for a week that is already full.</h2>
             <p>
-              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit. The agenda of a private sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If a balance cannot be said in the group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Abu Dhabi professionals who already live with more than one currency should read <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The file a short evening can finish is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>.
+              On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit. The agenda of a private sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If a balance cannot be said in the group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Abu Dhabi professionals who already live with more than one currency should read <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The file a short evening can finish is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. The path from a free demo into a paid month is <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>. A timed script for a private mentor demo is <Link href="/blog-best-forex-mentor-dubai-demo-script">a 20-minute demo script before you choose a private forex mentor in Dubai</Link>.
             </p>
             <div className="table-wrap">
               <table>

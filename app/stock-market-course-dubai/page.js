@@ -19,10 +19,10 @@ const stockWhatsapp = whatsappHref(
 const path = "/stock-market-course-dubai";
 
 const pageDescription =
-  "Stock market course in Dubai, UAE: shares, indices, and gold on MetaTrader 5 with Gopi Chandran. Private 1:1 or a group. Book your free demo on WhatsApp. From AED 2,000.";
+  "Stock market course and stock market courses in Dubai, UAE: shares, indices, and gold on MetaTrader 5 with Gopi Chandran. Private 1:1 or a group. Free demo on WhatsApp. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai | Free Demo, from AED 2,000",
+  title: "Stock Market Course in Dubai | Classes from AED 2,000",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -64,7 +64,7 @@ export default function StockMarketCourseDubaiPage() {
           name: "Stock Trading Classes Near Me in Dubai",
           description: pageDescription,
           path,
-          dateModified: "2026-12-30",
+          dateModified: "2026-12-31",
         })}
       />
       <JsonLd
@@ -93,7 +93,8 @@ export default function StockMarketCourseDubaiPage() {
               <Link href="/blog-stock-trading-classes-near-me-dubai">stock trading classes near me in Dubai</Link>. The first weeks of study, before you enquire, are in{" "}
               <Link href="/blog-stock-market-course-dubai-first-weeks">what a stock market course in Dubai should cover first</Link>. How a private hour, a group, a weekend, and an online seat compare, including the fee quote, is{" "}
               <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>. If the search was investing classes for a professional who already holds a portfolio, the longer note is{" "}
-              <Link href="/blog-investing-classes-dubai-professionals">investing classes in Dubai for professionals</Link>.
+              <Link href="/blog-investing-classes-dubai-professionals">investing classes in Dubai for professionals</Link>. If you are still choosing between an equities class and multi-asset private mentorship, read{" "}
+              <Link href="/blog-stock-market-courses-dubai-equities-or-forex-mentorship">stock market courses in Dubai: equities class or forex mentorship</Link>.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <a className="topic-chip" href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">

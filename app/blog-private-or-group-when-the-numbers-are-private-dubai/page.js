@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-30",
+  dateModified: "2026-12-31",
   type: "BlogPosting",
 });
 

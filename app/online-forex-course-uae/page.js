@@ -12,11 +12,11 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/online-forex-course-uae";
 
 export const metadata = pageMetadata({
-  title: "Online Forex Course in the UAE | Live Mentorship, Free Demo",
+  title: "Online Trading Course in the UAE | Live Forex Mentorship",
   description:
-    "Online forex course in the UAE with Gopi Chandran: live private 1:1 or a small group on MetaTrader 5, not a recording library. Book your free demo on WhatsApp. From AED 2,000.",
+    "Online trading course in the UAE with Gopi Chandran: live private 1:1 or a small group on MetaTrader 5, not a recording library. Book your free demo on WhatsApp. From AED 2,000.",
   keywords:
-    "online forex course UAE, forex course online Dubai, learn forex trading online UAE, self paced forex course, Equity Global YouTube, forex classes remote UAE",
+    "online trading course in UAE, online forex course UAE, forex course online Dubai, learn forex trading online UAE, Equity Global YouTube, forex classes remote UAE",
   path,
 });
 

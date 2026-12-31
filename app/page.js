@@ -19,9 +19,9 @@ import EquitiCta from "./components/EquitiCta";
 import BookDemoWhatsApp from "./components/BookDemoWhatsApp";
 
 export const metadata = pageMetadata({
-  title: "Forex Training Academy in Dubai | Free Demo",
+  title: "Forex Trading Academy in Dubai | Free Demo Class",
   description:
-    "Forex training academy in Dubai, UAE, with mentor Gopi Chandran. Private 1:1 or a small group. Book your free demo on WhatsApp. Training from AED 2,000.",
+    "Forex trading academy in Dubai, UAE, with mentor Gopi Chandran. Private 1:1 or a small group. Book your free demo on WhatsApp. Training from AED 2,000.",
   keywords:
     "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
   path: "/",
@@ -38,11 +38,11 @@ export default function HomePage() {
       </head>
       <JsonLd
         data={webPageSchema({
-          name: "Forex Training Academy in Dubai",
+          name: "Forex Trading Academy in Dubai",
           description:
             "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
           path: "/",
-          dateModified: "2026-12-30",
+          dateModified: "2026-12-31",
         })}
       />
       <JsonLd data={organizationSchema()} />
@@ -55,7 +55,7 @@ export default function HomePage() {
           <div className="container hero-layout">
             <div className="hero-copy">
               <span className="eyebrow">Private mentorship · Dubai, UAE</span>
-              <h1 className="hero-display">Forex Training Academy in Dubai</h1>
+              <h1 className="hero-display">Forex Trading Academy in Dubai</h1>
               <p className="hero-sub">
                 Book a free demo class or request a free 1-on-1 Google Meet with mentor Gopi Chandran. Chat on WhatsApp
                 first. Gopi sends the Meet link himself after you confirm genuine interest. Private one-to-one or
@@ -65,7 +65,7 @@ export default function HomePage() {
                 <Link href="/gopi-chandran">Gopi Chandran</Link> is the founder and lead mentor. WhatsApp or call{" "}
                 <a href="tel:+971559047030">+971 55 904 7030</a>.
               </p>
-              <BookDemoWhatsApp message="Hi, I was on the Equity Fin Academy home page and would like to book a free demo class." />
+              <BookDemoWhatsApp message="Hi, I was on the Equity Fin Academy home page (/) and would like to book a free demo class for forex trading in Dubai." />
               <div className="cta-row">
                 <Link href="/book-meeting" className="btn btn-light">
                   Book Google Meet
@@ -477,7 +477,7 @@ export default function HomePage() {
                 <Link href="/blog-investing-classes-near-me-dubai">Investing classes near me in Dubai</Link> sorts a map search into forex, stocks, and gold. <Link href="/blog-forex-course-stocks-property-investors-dubai">A forex course when you already hold stocks and property</Link> is the path after that sort, with the flat kept out of the learning amount.
               </li>
               <li>
-                <Link href="/blog-stock-trading-classes-near-me-dubai">Stock trading classes near me in Dubai</Link> is the share, the index, or gold. <Link href="/stock-market-course-dubai">The stock market course</Link> is the same work written as a course page.
+                <Link href="/blog-stock-trading-classes-near-me-dubai">Stock trading classes near me in Dubai</Link> is the share, the index, or gold. <Link href="/stock-market-course-dubai">The stock market course</Link> is the same work written as a course page. <Link href="/blog-stock-market-courses-dubai-equities-or-forex-mentorship">Stock market courses in Dubai: equities class or forex mentorship</Link> is the decision if you are still choosing between those two searches.
               </li>
               <li>
                 <Link href="/blog-personal-finance-classes-near-me-dubai">Personal finance classes near me in Dubai</Link> covers budgeting classes near me and retirement planning classes near me. A chart class is a different room.

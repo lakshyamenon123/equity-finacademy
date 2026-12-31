@@ -19,9 +19,9 @@ const description =
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
 export const metadata = pageMetadata({
-  title: "How to Start Forex Trading in Dubai | Free Demo Class",
+  title: "How to Start Forex Trading in Dubai | Free Demo, from AED 2,000",
   description:
-    "How to start forex trading in Dubai: a first-month plan, a group class or a private lesson, and a free demo with Gopi Chandran. Training from AED 2,000.",
+    "How to start forex trading in Dubai: a first-month plan, a group class or a private lesson, and a free demo with Gopi Chandran. Book on WhatsApp. Training from AED 2,000.",
   keywords:
     "how to start forex trading in Dubai, forex course Dubai, private forex training Dubai, one to one forex classes, group forex classes Dubai, personal forex coaching UAE",
   path,
