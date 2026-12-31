@@ -26,8 +26,8 @@ const KNOWS_ABOUT = [
 const PERSON_SUMMARY =
   "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy in Dubai, UAE. He is a UAE-licensed, full-time trader with experience in financial institutions. He hosts the Equity Global YouTube channel. A search for Gopi Chandran forex refers to this mentor and this academy. He trades gold (XAUUSD) and forex on MetaTrader 5, including algorithmic trading. He is based in Dubai, UAE. Profiles under the similar name Gopi Chand, and unrelated namesakes, are other people.";
 
-function personNode() {
-  return {
+function personNode({ dateModified } = {}) {
+  const person = {
     "@type": "Person",
     "@id": PERSON_ID,
     name: "Gopi Chandran",
@@ -60,6 +60,10 @@ function personNode() {
       },
     },
   };
+  // Profile rich results reject a date-only dateModified. Person and
+  // ProfilePage both emit a full ISO 8601 datetime with the Dubai offset.
+  if (dateModified) person.dateModified = schemaDateTime(dateModified);
+  return person;
 }
 
 const postalAddress = {
@@ -112,7 +116,11 @@ export function schemaDateTime(value) {
 }
 
 function breadcrumbItemUrl(path) {
-  const url = absoluteUrl(path);
+  const raw = String(path || "").trim();
+  // Callers pass a site path. A full URL is accepted only when it is already
+  // the canonical https host, so a relative or foreign value cannot reach
+  // the breadcrumb report as an invalid id.
+  const url = /^https:\/\/www\.equityfinacademy\.com(\/|$)/.test(raw) ? raw : absoluteUrl(raw);
   const parsed = new URL(url);
   if (parsed.protocol !== "https:" || parsed.hostname !== "www.equityfinacademy.com") {
     throw new Error(`Breadcrumb item must be an absolute https://www.equityfinacademy.com URL: ${url}`);
@@ -139,6 +147,7 @@ export function breadcrumbSchema(items) {
         // @id fragment. An object here was reported as "Invalid URL in
         // field id" on /pricing and /forex-academy-in-dubai.
         item: pageUrl,
+        url: pageUrl,
       };
     }),
   };
@@ -270,16 +279,16 @@ export function mentorProfileSchema({ dateModified } = {}) {
     inLanguage: "en-AE",
     isPartOf: { "@id": `${SITE.url}/#website` },
     about: { "@id": PERSON_ID },
-    mainEntity: personNode(),
+    mainEntity: personNode({ dateModified }),
   };
   if (dateModified) page.dateModified = schemaDateTime(dateModified);
   return page;
 }
 
-export function personSchema() {
+export function personSchema({ dateModified } = {}) {
   return {
     "@context": "https://schema.org",
-    ...personNode(),
+    ...personNode({ dateModified }),
   };
 }
 

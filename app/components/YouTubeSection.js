@@ -1,8 +1,10 @@
-import JsonLd from "./JsonLd";
 import VideoLanguageTabs from "./VideoLanguageTabs";
-import { videoObjectGraph } from "../lib/schema";
-import { ENGLISH_VIDEOS, EQUITY_GLOBAL, EQUITY_GLOBAL_ENGLISH, VIDEO_INTRO } from "../lib/videos";
+import { ENGLISH_VIDEOS, VIDEO_INTRO } from "../lib/videos";
 
+// VideoObject belongs on a watch page, where the recording is the main
+// content. These embeds sit beside an article or a course page, so the
+// schema is omitted. Search Console reported "Video isn't on a watch page"
+// when the same markup was emitted on every page that showed a lesson.
 export default function YouTubeSection({
   videos,
   englishVideos = ENGLISH_VIDEOS,
@@ -13,8 +15,6 @@ export default function YouTubeSection({
 }) {
   return (
     <section className="tight video-band" id={id}>
-      <JsonLd data={videoObjectGraph(englishVideos, EQUITY_GLOBAL_ENGLISH)} />
-      <JsonLd data={videoObjectGraph(videos, EQUITY_GLOBAL)} />
       <div className="container">
         <div className="section-head reveal">
           <span className="eyebrow">{eyebrow}</span>

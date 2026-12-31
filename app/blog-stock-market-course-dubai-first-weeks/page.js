@@ -9,16 +9,17 @@ import { pageMetadata } from "../lib/seo";
 import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-stock-market-course-dubai-first-weeks";
 const headline = "What the First Weeks of a Stock Market Course in Dubai Should Cover";
 const description =
-  "A three-week study plan for a stock market course in Dubai: one share or index on MT5, the session clock in Gulf time, and when to book a class.";
+  "Stock market courses in Dubai: a three-week study plan, one share or index on MT5, the session clock in Gulf time, and a free demo with Gopi Chandran. From AED 2,000.";
 
 const stocksEnglish = ENGLISH_VIDEOS.find((video) => video.id === "bC097etTQeI");
 
 export const metadata = pageMetadata({
-  title: "Stock Market Courses in Dubai: First Weeks | Equity Fin",
+  title: "Stock Market Courses in Dubai | First Weeks, Free Demo",
   description,
   keywords:
     "stock market courses in Dubai, stock market course Dubai, stock trading course Dubai, private forex training Dubai, group forex classes Dubai, personal forex coaching UAE",
@@ -31,7 +32,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-04",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-31",
   type: "BlogPosting",
 });
 
@@ -78,7 +79,8 @@ export default function StockMarketCourseFirstWeeksPost() {
             <div className="blog-article">
               <span className="eyebrow">STOCKS</span>
               <h1>What the First Weeks of a Stock Market Course in Dubai Should Cover</h1>
-              <AuthorByline detail="4 Nov 2026 · 8 min read" />
+              <AuthorByline detail="4 Nov 2026 · updated 31 Dec 2026 · 8 min read" />
+              <BookDemoWhatsApp message="Hi Gopi, I read the stock market courses in Dubai first-weeks note (/blog-stock-market-course-dubai-first-weeks) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
                 A search for stock market courses in Dubai returns schools, chat rooms, and pages that never name the chart. The useful first weeks are smaller than that list. You learn what a share is, how it differs from an index and from gold, and you mark one symbol until you can point at a swing. Then you book an hour with someone who will correct the mark.
@@ -231,6 +233,7 @@ export default function StockMarketCourseFirstWeeksPost() {
               </div>
 
               <AcademyLinks lead="When the symbol is chosen, the live class is the" />
+              <BookDemoWhatsApp message="Hi Gopi, I finished the stock market courses in Dubai first-weeks note (/blog-stock-market-course-dubai-first-weeks) on equityfinacademy.com and would like to book a free demo class." />
               <PostCta path="/blog-stock-market-course-dubai-first-weeks" />
             </div>
           </div>

@@ -237,7 +237,9 @@ export default function AboutPage() {
             <p>
               A release that falls on the booked day is{" "}
               <Link href="/blog-forex-news-day-private-hour-dubai">a private hour on a news day</Link>. A spouse or CFO who will not attend can read{" "}
-              <Link href="/blog-forex-study-note-spouse-cfo-dubai">the one-page study note</Link>. The catalogue is the <Link href="/blog">blog</Link>.
+              <Link href="/blog-forex-study-note-spouse-cfo-dubai">the one-page study note</Link>. The path from a free demo into a paid month is{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              The catalogue is the <Link href="/blog">blog</Link>.
             </p>
           </div>
         </section>

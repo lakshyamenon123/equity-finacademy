@@ -2,34 +2,12 @@ import { NextResponse } from "next/server";
 
 const CANONICAL_ORIGIN = "https://www.equityfinacademy.com";
 
-// Non-Ads marketing parameters create a second URL for the same document.
-// Google reports that URL as an alternate with a canonical. Drop them in
-// one 301. Keep Google Ads click identifiers on the URL that renders so
-// the Google tag can store the ad click. The canonical tag still points
-// at the clean URL. Leave other parameters alone, and never touch /api.
-const ADS_CLICK_PARAMS = new Set([
-  "gclid",
-  "gbraid",
-  "wbraid",
-  "gad_source",
-  "gad_campaignid",
-]);
-
-const TRACKING_PARAMS = new Set([
-  "utm_source",
-  "utm_medium",
-  "utm_campaign",
-  "utm_content",
-  "utm_term",
-  "utm_id",
-  "fbclid",
-  "mc_cid",
-  "mc_eid",
-  "msclkid",
-  "yclid",
-  "_ga",
-  "_gl",
-]);
+// Query strings stay on the URL that renders. A 301 that stripped
+// utm_source and similar campaign parameters sent /?utm_source=x to /,
+// which dropped the campaign from the landing URL that Google Tag Manager
+// and WhatsApp attribution read. The canonical tag still points at the
+// clean URL. Google Ads click identifiers (gclid, gbraid, wbraid) stay
+// on the URL so the Google tag can store the ad click. Never touch /api.
 
 function canonicalUrl(pathname, params) {
   const url = new URL(pathname || "/", CANONICAL_ORIGIN);
@@ -252,6 +230,8 @@ const PAGES = new Set([
   "/blog-stock-trading-classes-near-me-dubai",
   "/blog-support-and-resistance-forex",
   "/blog-trading-classes-dubai-formats-fees",
+  "/blog-stock-market-courses-dubai-equities-or-forex-mentorship",
+  "/blog-best-forex-mentor-dubai-demo-script",
   "/blog-trading-journal-system-dubai",
   "/contact",
   "/courses",
@@ -320,7 +300,6 @@ export function middleware(request) {
 
   const stripped = pathname.length > 1 && pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
   const params = new URLSearchParams(request.nextUrl.searchParams);
-  let queryChanged = false;
 
   // /contact?course=... is an old enquiry URL for this same document. Do not
   // redirect it. Search Console listed those URLs as "Page with redirect" and
@@ -333,19 +312,10 @@ export function middleware(request) {
   // hop, and keeps the query so that hop is not a loop.
   const isContact = stripped.toLowerCase() === "/contact";
 
-  for (const key of [...params.keys()]) {
-    const lower = key.toLowerCase();
-    if (ADS_CLICK_PARAMS.has(lower)) continue;
-    if (TRACKING_PARAMS.has(lower)) {
-      params.delete(key);
-      queryChanged = true;
-    }
-  }
-
-  // "/" is the canonical homepage, not a trailing-slash URL. With no
-  // strippable tracking parameters there is nothing to change, so the
-  // request must pass through. Google Ads click identifiers stay on the URL.
-  if (pathname === "/" && !queryChanged) return NextResponse.next();
+  // "/" is the canonical homepage, not a trailing-slash URL. Campaign
+  // parameters and Google Ads click identifiers stay on the URL that
+  // renders. The canonical tag still names the clean homepage.
+  if (pathname === "/") return NextResponse.next();
 
   // Legacy paths are stored in lowercase. /About-Us was still a 404 because the
   // match was case-sensitive, so Google kept a second URL. Look up the lower
@@ -354,12 +324,12 @@ export function middleware(request) {
   if (!destination && isContact && stripped !== "/contact") destination = "/contact";
   if (!destination) destination = pageAlias(stripped);
   const target = destination || (stripped !== pathname ? stripped : null);
-  if (!target && !queryChanged) return NextResponse.next();
-  // One absolute 301, including when a trailing slash and a tracking
+  if (!target) return NextResponse.next();
+  // One absolute 301, including when a trailing slash and a query
   // parameter arrive together. A relative Location that keeps the slash
   // would send /blog/ back to /blog/. Remaining query parameters, including
-  // Google Ads click identifiers, stay on that hop.
-  return redirectAbsolute(target || stripped, params, request);
+  // campaign tags and Google Ads click identifiers, stay on that hop.
+  return redirectAbsolute(target, params, request);
 }
 
 export const config = {

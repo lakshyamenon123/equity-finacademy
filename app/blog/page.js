@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-stock-market-courses-dubai-equities-or-forex-mentorship",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "Stocks",
+    title: "Stock Market Courses in Dubai: Equities Class or Multi-Asset Private Mentorship?",
+    desc: "How a UAE professional decides between a stock market course in Dubai and forex or multi-asset private mentorship. Free demo. Training from AED 2,000.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-best-forex-mentor-dubai-demo-script",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+      </>
+    ),
+    cat: "Mentor",
+    title: "Best Forex Mentor in Dubai: A 20-Minute Demo Script Before Private 1:1",
+    desc: "A timed demo script for executives choosing a private forex mentor in Dubai. What to ask in the first 20 minutes. Free demo. Training from AED 2,000.",
+    time: "13 min read",
+  },
+  {
     href: "/blog-how-to-start-forex-trading-dubai-busy-professional",
     icon: (
       <>
@@ -1738,7 +1764,7 @@ export default function BlogIndexPage() {
               Forex class notes for Dubai and the UAE.
             </h1>
             <p style={{ maxWidth: "66ch", marginTop: 18 }}>
-              This page is the catalogue. Each article below is one question, written so you can read it before a live class in Dubai, UAE, or online across the UAE. Before the notes, <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">a mentorship guide to the best forex mentor in Dubai</Link> is how UAE professionals evaluate Gopi Chandran and a private hour. <Link href="/blog-executive-forex-course-dubai-2027-guide">a 2027 guide to a forex course in Dubai</Link> is how executives choose private training or a small group. <Link href="/blog-best-forex-training-academy-uae-executive-guide">a 2026–2027 executive guide to the best forex training academy in the UAE</Link> compares a structured live academy with a recorded-only course. <Link href="/blog-private-forex-classes-dubai-busy-business-owners">Private forex classes in Dubai for busy business owners</Link> is how a one-to-one hour fits a company week. <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link> is how a full working week compares private 1:1 mentor access with a large-group classroom. <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link> is the 2026–2027 fee guide. <Link href="/best-forex-academy-dubai">how to choose the best forex trading academy in Dubai</Link> is the checklist for the school. <Link href="/blog-best-forex-trading-course-abu-dhabi">How to judge the best forex trading course in Abu Dhabi</Link> is the note for executives and investors in the capital. <Link href="/blog-best-forex-institute-dubai">Questions to ask a forex institute in Dubai</Link> is what to ask before you enrol. The two tracks are on <Link href="/courses">forex courses</Link>. The school pages are the{" "}
+              This page is the catalogue. Each article below is one question, written so you can read it before a live class in Dubai, UAE, or online across the UAE. A professional choosing between a stock market course in Dubai and multi-asset private mentorship can read <Link href="/blog-stock-market-courses-dubai-equities-or-forex-mentorship">stock market courses in Dubai: equities class or forex mentorship</Link>. A timed script for a private mentor demo is <Link href="/blog-best-forex-mentor-dubai-demo-script">a 20-minute demo script before you choose a private forex mentor in Dubai</Link>. Before the notes, <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">a mentorship guide to the best forex mentor in Dubai</Link> is how UAE professionals evaluate Gopi Chandran and a private hour. <Link href="/blog-executive-forex-course-dubai-2027-guide">a 2027 guide to a forex course in Dubai</Link> is how executives choose private training or a small group. <Link href="/blog-best-forex-training-academy-uae-executive-guide">a 2026–2027 executive guide to the best forex training academy in the UAE</Link> compares a structured live academy with a recorded-only course. <Link href="/blog-private-forex-classes-dubai-busy-business-owners">Private forex classes in Dubai for busy business owners</Link> is how a one-to-one hour fits a company week. <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link> is how a full working week compares private 1:1 mentor access with a large-group classroom. <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link> is the 2026–2027 fee guide. <Link href="/best-forex-academy-dubai">how to choose the best forex trading academy in Dubai</Link> is the checklist for the school. <Link href="/blog-best-forex-trading-course-abu-dhabi">How to judge the best forex trading course in Abu Dhabi</Link> is the note for executives and investors in the capital. <Link href="/blog-best-forex-institute-dubai">Questions to ask a forex institute in Dubai</Link> is what to ask before you enrol. The two tracks are on <Link href="/courses">forex courses</Link>. The school pages are the{" "}
               <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link> and the{" "}
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link>. When the reading is done, the message goes to <Link href="/contact">contact</Link>.
             </p>

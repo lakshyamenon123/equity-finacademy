@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-12-30",
+  dateModified: "2026-12-31",
   type: "BlogPosting",
 });
 
@@ -84,7 +84,7 @@ export default function TradingClassesDubaiFormatsFeesPost() {
             <div className="blog-article">
               <span className="eyebrow">FORMATS AND FEES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="30 Nov 2026 · updated 30 Dec 2026 · 16 min read" />
+              <AuthorByline detail="30 Nov 2026 · updated 31 Dec 2026 · 17 min read" />
               <BookDemoWhatsApp message="Hi Gopi, I read the trading classes in Dubai formats and fees note (/blog-trading-classes-dubai-formats-fees) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>
@@ -229,6 +229,27 @@ export default function TradingClassesDubaiFormatsFeesPost() {
               <p>
                 Equity Fin Academy teaches these formats in Dubai, UAE, and online across the UAE. The mentor is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. Training starts from AED 2,000. The demo class is free. WhatsApp +971 55 904 7030.
+              </p>
+
+              <h2>What this page is, and what a thin result is not</h2>
+              <p>
+                This address is a published class note. It returns the comparison above in the page HTML: four
+                formats, a fee quote in AED, and a worked week for a Dubai professional. It is not a placeholder,
+                and it is not a redirect to another article. The live class sits on the{" "}
+                <Link href="/courses">courses page</Link>. The school checklist is{" "}
+                <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>.
+              </p>
+              <p>
+                A professional who searched for stock market courses in Dubai, rather than a forex format, can
+                read{" "}
+                <Link href="/blog-stock-market-courses-dubai-equities-or-forex-mentorship">
+                  whether an equities class or multi-asset private mentorship is the better fit
+                </Link>
+                . A professional who searched for the best forex mentor in Dubai can use{" "}
+                <Link href="/blog-best-forex-mentor-dubai-demo-script">
+                  a 20-minute demo script before choosing a private mentor
+                </Link>
+                .
               </p>
 
               <h2>The message that gets a comparable quote</h2>
