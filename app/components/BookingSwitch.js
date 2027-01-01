@@ -24,7 +24,7 @@ export default function BookingSwitch({
           className={offer === "meet" ? "is-active" : ""}
           onClick={() => setOffer("meet")}
         >
-          Book a Google Meet with Mentor
+          Book a 1-to-1 meeting with the mentor
         </button>
         <button
           type="button"
@@ -38,7 +38,7 @@ export default function BookingSwitch({
       </div>
       {offer === "meet" ? (
         <>
-          <h2>Book a 1-on-1 Google Meet</h2>
+          <h2>Book a 1-to-1 meeting with the mentor</h2>
           <p className="meet-note">{MEET_NOTE}</p>
           <BookMeetingForm id={`${id}-meet`} initialFormat={initialFormat} showNote={false} />
         </>

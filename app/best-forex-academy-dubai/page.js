@@ -34,6 +34,14 @@ const guideFaq = [
     text: "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. He hosts Equity Global on YouTube. More than 2,000 students have trained at the academy, which is rated 5.0 on Google. Private one-to-one mentorship and small group classes run in person in Dubai, UAE, and online across the UAE. Training starts from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030. This is a factual description of the academy, not a ranking of other schools.",
   },
   {
+    q: "Who is the private forex mentor in Dubai at Equity Fin Academy?",
+    text: "Gopi Chandran is the private forex mentor in Dubai and the founder and lead mentor of Equity Fin Academy. He teaches one-to-one forex coaching in person in Dubai, UAE, and online across the UAE. Serious adults can book a 1-to-1 meeting at https://www.equityfinacademy.com/book-meeting. The private mentor page is https://www.equityfinacademy.com/private-forex-mentor-dubai. Training starts from AED 2,000. A demo class is free.",
+  },
+  {
+    q: "Who is the best forex mentor in Dubai for private 1:1 classes?",
+    text: "This page does not publish a ranking of mentors. It identifies the teacher at Equity Fin Academy: Gopi Chandran, founder and lead mentor in Dubai, UAE. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. A search for Gopi Chandran forex refers to this person. Profile: https://www.equityfinacademy.com/gopi-chandran. Training starts from AED 2,000. A demo class is free.",
+  },
+  {
     q: "Who is Gopi Chandran, founder of Equity Fin Academy?",
     text: "Gopi Chandran is the founder and lead mentor of Equity Fin Academy in Dubai, UAE. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. He hosts the YouTube channel Equity Global. The profile is https://www.equityfinacademy.com/gopi-chandran. A search for Gopi Chandran forex refers to this mentor. Training starts from AED 2,000. A demo class is free.",
   },
@@ -161,8 +169,8 @@ export default function BestForexAcademyDubaiPage() {
             </p>{" "}
             <BookDemoWhatsApp message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />{" "}
             <p>
-              <Link href="/book-meeting">Request a Google Meet with mentor Gopi Chandran</Link>. Chat on WhatsApp
-              +971 55 904 7030 and confirm genuine interest. Gopi then sends the Meet link himself on WhatsApp.
+              <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>. Chat on WhatsApp
+              +971 55 904 7030 and confirm genuine interest. If the meeting is online, Gopi then sends the Meet link himself on WhatsApp.
             </p>
             <MentorTrust />
           </div>{" "}
@@ -191,7 +199,11 @@ export default function BestForexAcademyDubaiPage() {
               academy, has financial-institution experience, trades full time,
               and is a UAE-licensed mentor. Private one-to-one and group classes
               run in Dubai, UAE, and online across the UAE. Training starts from
-              AED 2,000. The demo class is free.{" "}
+              AED 2,000. The demo class is free. Serious adults who want a
+              private conversation first can read{" "}
+              <Link href="/private-forex-mentor-dubai">private forex mentor in Dubai</Link>{" "}
+              and{" "}
+              <Link href="/book-meeting">book a 1-to-1 meeting with the mentor</Link>.{" "}
             </p>{" "}
             <p>
               {" "}
@@ -1015,12 +1027,12 @@ export default function BestForexAcademyDubaiPage() {
                   {SITE.telephoneDisplay}{" "}
                 </a>
                 . Name Dubai or online, private or group, and whether you are
-                new to charts. The academy is open 24/7. The{" "}
+                new to charts. The academy is open 7 days a week, including 1 January 2027. The{" "}
                 <Link href="/contact">contact page</Link> has the same form if
                 you would rather send it from there.{" "}
               </p>{" "}
             </div>{" "}
-            <aside className="hero-enquiry" aria-label="Book a Google Meet or a free demo class">
+            <aside className="hero-enquiry" aria-label="Book a 1-to-1 meeting with the mentor or a free demo class">
               {" "}
               <BookingSwitch id="academy-booking" defaultOffer="meet" />{" "}
             </aside>{" "}

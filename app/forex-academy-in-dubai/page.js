@@ -161,7 +161,7 @@ export default function ForexAcademyDubaiPage() {
                 </p>
                 <BookDemoWhatsApp message="Hi, I was on the Dubai academy page (/forex-academy-in-dubai) at Equity Fin Academy and would like to book a free demo class." />
                 <p className="hero-sub" style={{ marginTop: 14 }}>
-                  <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>. WhatsApp or call{" "}
+                  <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>. WhatsApp or call{" "}
                   <a href="tel:+971559047030">+971 55 904 7030</a>.
                 </p>
                 <MentorTrust />
@@ -396,7 +396,7 @@ export default function ForexAcademyDubaiPage() {
           <div className="container prose-block">
             <h2>Forex classes near you in Dubai</h2>
             <p>
-              Classes are held in Dubai, UAE, and online across the UAE. The academy is open 24/7. Classes run as group
+              Classes are held in Dubai, UAE, and online across the UAE. The academy is open 7 days a week, including 1 January 2027. Classes run as group
               cohorts, and private one-to-one lessons are available as well, including live trading sessions and
               training. <Link href="/private-group-forex-training-dubai">Private and group forex training</Link>{" "}
               compares the two. The syllabus is on <Link href="/courses">Courses</Link>. Fees are quoted in AED on the{" "}
@@ -459,7 +459,7 @@ export default function ForexAcademyDubaiPage() {
               </div>
               <div className="cta-row">
                 <Link href="/book-meeting" className="btn btn-primary">
-                  Book Google Meet
+                  Book a 1-to-1 meeting with the mentor
                 </Link>
                 <a
                   href="https://wa.me/971559047030?text=Hi%2C%20I%20was%20on%20the%20Dubai%20academy%20page%20(%2Fforex-academy-in-dubai)%20at%20Equity%20Fin%20Academy%20and%20would%20like%20to%20book%20a%20free%20demo%20class."

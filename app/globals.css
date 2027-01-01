@@ -267,6 +267,9 @@ body.assist-chat-open{overflow:hidden}
 .meet-chip.is-selected{border-color:var(--green);background:var(--green-tint);color:var(--green-dark)}
 .meet-confirm .cta-row{margin-top:12px}
 .meet-confirm .btn{width:100%}
+.meet-optional{margin:4px 0 8px}
+.meet-optional summary{cursor:pointer;font-size:.9rem;color:var(--text-faint)}
+.meet-optional label{display:block;margin-top:10px}
 .path-guide,.syllabus-card{background:#fff;border:1px solid var(--border);border-radius:28px;padding:32px 28px;box-shadow:var(--shadow-sm)}
 .path-guide h2,.syllabus-card h2{font-size:clamp(1.5rem,3vw,2rem)}
 .path-step{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--green)}
@@ -293,6 +296,9 @@ body.assist-chat-open{overflow:hidden}
 }
 @media (max-width:600px){
   .path-guide,.syllabus-card{padding:22px 18px}
+  .btn{white-space:normal;max-width:100%;height:auto;line-height:1.3;padding-left:16px;padding-right:16px;text-align:center}
+  .booking-tabs{grid-template-columns:1fr}
+  .hero-enquiry,.offer-card,.info-card{max-width:100%;overflow-wrap:anywhere}
 }
 @media (max-width:860px){
   .nav{flex-wrap:nowrap}

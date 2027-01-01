@@ -72,7 +72,8 @@ const PAGE_LABELS = {
   "/about": "the about page",
   "/faq": "the FAQ",
   "/gopi-chandran": "the mentor page",
-  "/book-meeting": "the Google Meet booking page",
+  "/book-meeting": "the 1-to-1 mentor meeting page",
+  "/private-forex-mentor-dubai": "the private forex mentor Dubai page",
   "/executive-market-briefing": "the Executive Market Briefing page",
   "/private-group-forex-training-dubai": "the private and group classes page",
   "/weekend-forex-classes-dubai": "the weekend classes page",
@@ -91,7 +92,7 @@ export function pageLabel(pathname) {
 }
 
 export function pageWhatsappMessage(pathname) {
-  return `Hi, I was on ${pageLabel(pathname)} at Equity Fin Academy and would like to book a free demo class.`;
+  return `Hi, I was on ${pageLabel(pathname)} at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor.`;
 }
 
 export function pageWhatsappHref(pathname) {

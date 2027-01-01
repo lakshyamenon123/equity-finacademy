@@ -39,8 +39,8 @@ export default function BookMeetingForm({
   const [email, setEmail] = useState("");
   const [topic, setTopic] = useState("");
   const [format, setFormat] = useState(initialFormat === "in-person" ? "in-person" : "online");
-  const [dayIso, setDayIso] = useState("");
-  const [slot, setSlot] = useState("");
+  const [dayIso, setDayIso] = useState(days[0]?.iso || "");
+  const [slot, setSlot] = useState("evening");
   const [status, setStatus] = useState("");
   const [pending, setPending] = useState(false);
   const [done, setDone] = useState(null);
@@ -117,10 +117,10 @@ export default function BookMeetingForm({
           <strong>{done.unsaved ? "Please confirm on WhatsApp." : `Thank you, ${done.name}.`}</strong>{" "}
           {done.unsaved
             ? "The academy could not store the request just now."
-            : "Your free 1-on-1 request is saved."}{" "}
+            : "Your 1-to-1 meeting request is saved."}{" "}
           {formatLabel(done.format)} · {done.dayLabel} · {done.slotLabel}. Chat on WhatsApp and confirm genuine interest.
-          Gopi Chandran then sends the Google Meet link himself on WhatsApp +971 55 904 7030. This website does not
-          generate or display a Meet link.
+          Gopi Chandran then confirms the time. If the meeting is online, he sends the Google Meet link himself on
+          WhatsApp +971 55 904 7030. This website does not generate or display a Meet link.
         </p>
         <div className="cta-row">
           <a className="btn btn-primary" href={done.whatsapp} target="_blank" rel="noopener noreferrer">
@@ -172,50 +172,39 @@ export default function BookMeetingForm({
           onChange={(event) => setPhone(event.target.value)}
         />
       </label>
-      <fieldset className="meet-choice">
-        <legend>Preferred day</legend>
-        <div className="meet-chip-row" role="radiogroup" aria-label="Preferred day">
+      <label>
+        Preferred day
+        <select name="day" required value={dayIso} onChange={(event) => setDayIso(event.target.value)}>
           {days.map((item) => (
-            <label key={item.iso} className={`meet-chip${dayIso === item.iso ? " is-selected" : ""}`}>
-              <input
-                type="radio"
-                name={`${id}-day`}
-                value={item.iso}
-                checked={dayIso === item.iso}
-                onChange={() => setDayIso(item.iso)}
-              />
-              {item.label}
-            </label>
+            <option key={item.iso} value={item.iso}>
+              {item.longLabel}
+            </option>
           ))}
-        </div>
-      </fieldset>
-      <fieldset className="meet-choice">
-        <legend>Preferred Dubai time</legend>
-        <div className="meet-chip-row" role="radiogroup" aria-label="Preferred Dubai time">
+        </select>
+      </label>
+      <label>
+        Preferred Dubai time
+        <select name="slot" required value={slot} onChange={(event) => setSlot(event.target.value)}>
           {MEET_SLOTS.map((item) => (
-            <label key={item.value} className={`meet-chip${slot === item.value ? " is-selected" : ""}`}>
-              <input
-                type="radio"
-                name={`${id}-slot`}
-                value={item.value}
-                checked={slot === item.value}
-                onChange={() => setSlot(item.value)}
-              />
+            <option key={item.value} value={item.value}>
               {item.label}
-            </label>
+            </option>
           ))}
-        </div>
-      </fieldset>
-      <label>
-        Email (optional)
-        <input name="email" type="email" autoComplete="email" maxLength={80} value={email} onChange={(event) => setEmail(event.target.value)} />
+        </select>
       </label>
-      <label>
-        Topic (optional)
-        <input name="topic" maxLength={80} value={topic} onChange={(event) => setTopic(event.target.value)} placeholder="Gold, a first chart, fees…" />
-      </label>
+      <details className="meet-optional">
+        <summary>Email or topic (optional)</summary>
+        <label>
+          Email
+          <input name="email" type="email" autoComplete="email" maxLength={80} value={email} onChange={(event) => setEmail(event.target.value)} />
+        </label>
+        <label>
+          Topic
+          <input name="topic" maxLength={80} value={topic} onChange={(event) => setTopic(event.target.value)} placeholder="Gold, a first chart, fees…" />
+        </label>
+      </details>
       <button className="btn btn-primary" type="submit" disabled={pending}>
-        {pending ? "Saving…" : "Book a Google Meet with Mentor"}
+        {pending ? "Saving…" : "Book a 1-to-1 meeting with the mentor"}
       </button>
       {status ? (
         <p className="lead-status" role="status">

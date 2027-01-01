@@ -28,7 +28,7 @@ export const metadata = pageMetadata({
 const contactFaq = [
   {
     q: "Do I need an appointment to visit?",
-    text: "The academy is open 24/7. Calling ahead means someone can walk you through the forex course tracks, including private one-to-one lessons, in person in Dubai.",
+    text: "The academy is open 7 days a week, including 1 January 2027. Calling ahead means someone can walk you through the forex course tracks, including private one-to-one lessons, in person in Dubai.",
   },
   {
     q: "How quickly do you respond to enquiries?",
@@ -95,7 +95,7 @@ export default function ContactPage() {
               </p>
               <div className="cta-row">
                 <Link href="/book-meeting" className="btn btn-primary">
-                  Book Google Meet
+                  Book a 1-to-1 meeting with the mentor
                 </Link>
                 <Link href="/free-demo" className="btn btn-outline">
                   Book a free demo class
@@ -203,6 +203,11 @@ export default function ContactPage() {
             </div>
             <p style={{ marginTop: 24 }}>
               Useful before a first class: <Link href="/courses">the course tracks</Link>,{" "}
+              <Link href="/private-forex-mentor-dubai">private forex mentor in Dubai</Link>,{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>,{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group when the numbers stay private</Link>,{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>,{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from a free demo to live trading</Link>,{" "}
               <Link href="/private-group-forex-training-dubai">private versus group</Link>,{" "}
               <Link href="/free-trading-plan">the free one-page trading plan</Link>,{" "}
               <Link href="/executive-market-briefing">the monthly Executive Market Briefing</Link>,{" "}

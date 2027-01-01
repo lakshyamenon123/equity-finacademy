@@ -8,12 +8,12 @@ export default function Footer() {
       <div className="container">
         <div className="footer-cta">
           <div>
-            <p className="footer-cta-kicker">Dubai, UAE · Open 24/7</p>
-            <p className="footer-cta-title">Talk to the academy about a group cohort or a private lesson.</p>
+            <p className="footer-cta-kicker">Dubai, UAE · Open 7 days a week</p>
+            <p className="footer-cta-title">Book a private 1-to-1 meeting with mentor Gopi Chandran.</p>
           </div>
           <div className="cta-row">
             <Link href="/book-meeting" className="btn btn-light">
-              Book Google Meet
+              Book a 1-to-1 meeting with the mentor
             </Link>
             <Link href="/free-demo" className="btn btn-light">
               Free demo class
@@ -91,7 +91,8 @@ export default function Footer() {
               <h3>Explore</h3>
               <Link href="/">Home</Link>
               <Link href="/free-demo">Free Demo Class</Link>
-              <Link href="/book-meeting">Book Google Meet</Link>
+              <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>
+              <Link href="/private-forex-mentor-dubai">Private Forex Mentor Dubai</Link>
               <Link href="/free-trading-plan">Free Trading Plan</Link>
               <Link href="/executive-market-briefing">Executive Market Briefing</Link>
               <Link href="/about">About Us</Link>
@@ -142,6 +143,9 @@ export default function Footer() {
               <Link href="/blog-forex-risk-framework-business-owners-dubai">Risk Framework for Business Owners</Link>
               <Link href="/blog-executive-forex-study-schedule-dubai">Executive Forex Study Schedule</Link>
               <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency Exposure in Abu Dhabi</Link>
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">Free Demo to Live Trading</Link>
+              <Link href="/blog-private-forex-mentor-dubai-one-to-one-meeting">Private Forex Mentor: 1-to-1 Meeting</Link>
+              <Link href="/blog-forex-trading-course-dubai-serious-adults">Forex Trading Course for Serious Adults</Link>
               <Link href="/blog-private-forex-mentorship-hour-dubai">One Private Mentorship Hour</Link>
               <Link href="/blog-forex-position-sizing-high-capital-uae">Position Size for a Large Account</Link>
               <Link href="/blog-forex-broker-due-diligence-uae">Forex Broker Checklist</Link>

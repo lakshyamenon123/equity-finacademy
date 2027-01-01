@@ -238,7 +238,7 @@ export function organizationSchema() {
       longitude: SITE.geo.longitude,
     },
     hasMap: SITE.mapsUrl,
-    // Open 24/7. reviewCount is omitted: 30+ is a lower bound, not an exact total.
+    // Open 7 days a week. reviewCount is omitted: 30+ is a lower bound, not an exact total.
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

@@ -13,7 +13,7 @@ const QUESTIONS = [
   {
     key: "format",
     title: "Preferred format",
-    options: ["Private 1-on-1 in Dubai", "Private 1-on-1 on Google Meet", "Small group"],
+    options: ["Private 1-on-1 in Dubai", "Private 1-on-1 online", "Small group"],
   },
   {
     key: "goal",
@@ -28,14 +28,14 @@ function recommendation(answers) {
   if (answers.experience === "Complete beginner") {
     return {
       title: "Start with Basic to Intermediate, then a private hour if you want your own chart.",
-      body: `A free Google Meet with Gopi Chandran is the first step. Training starts from AED 2,000. ${format || "Private or group"} can be confirmed on that call.`,
+      body: `A free 1-to-1 meeting with Gopi Chandran is the first step. Training starts from AED 2,000. ${format || "Private or group"} can be confirmed in that meeting.`,
       meetFormat,
     };
   }
   if (answers.experience === "Experienced trader refining strategy") {
     return {
       title: "Advanced Institutional Strategies, taught privately or in a small group.",
-      body: "Use the free 1-on-1 Google Meet to review the chart you already trade. Training starts from AED 2,000.",
+      body: "Use the free 1-to-1 meeting with the mentor to review the chart you already trade. Training starts from AED 2,000.",
       meetFormat,
     };
   }
@@ -94,7 +94,7 @@ export default function TradingPathGuide() {
                   })}
                   className="btn btn-primary"
                 >
-                  Book Free Google Meet with Gopi
+                  Book a 1-to-1 meeting with the mentor
                 </Link>
                 <a
                   className="btn btn-outline"

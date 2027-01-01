@@ -17,11 +17,12 @@ import { SITE } from "./lib/site";
 import { VIDEOS } from "./lib/videos";
 import EquitiCta from "./components/EquitiCta";
 import BookDemoWhatsApp from "./components/BookDemoWhatsApp";
+import MentorMeetingCta from "./components/MentorMeetingCta";
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Academy in Dubai | Free Demo Class",
+  title: "Forex Trading Academy in Dubai | Private 1-to-1 Mentorship",
   description:
-    "Forex trading academy in Dubai, UAE, with mentor Gopi Chandran. Private 1:1 or a small group. Book your free demo on WhatsApp. Training from AED 2,000.",
+    "Forex trading academy in Dubai, UAE, with mentor Gopi Chandran. Book a 1-to-1 meeting for private mentorship, or a free demo. Training from AED 2,000.",
   keywords:
     "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
   path: "/",
@@ -42,7 +43,7 @@ export default function HomePage() {
           description:
             "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
           path: "/",
-          dateModified: "2026-12-31",
+          dateModified: "2027-01-01",
         })}
       />
       <JsonLd data={organizationSchema()} />
@@ -57,9 +58,10 @@ export default function HomePage() {
               <span className="eyebrow">Private mentorship · Dubai, UAE</span>
               <h1 className="hero-display">Forex Trading Academy in Dubai</h1>
               <p className="hero-sub">
-                Book a free demo class or request a free 1-on-1 Google Meet with mentor Gopi Chandran. Chat on WhatsApp
-                first. Gopi sends the Meet link himself after you confirm genuine interest. Private one-to-one or
-                small group classes, in Dubai or online. Courses from AED 2,000.
+                Book a 1-to-1 meeting with mentor Gopi Chandran, or a free demo class. Chat on WhatsApp first. If the
+                meeting is online, Gopi sends the Meet link himself after you confirm genuine interest. Private
+                one-to-one or small group classes, in Dubai or online. Courses from AED 2,000. The academy is open 7
+                days a week, including 1 January 2027.
               </p>
               <p className="hero-sub">
                 <Link href="/gopi-chandran">Gopi Chandran</Link> is the founder and lead mentor. WhatsApp or call{" "}
@@ -67,9 +69,7 @@ export default function HomePage() {
               </p>
               <BookDemoWhatsApp message="Hi, I was on the Equity Fin Academy home page (/) and would like to book a free demo class for forex trading in Dubai." />
               <div className="cta-row">
-                <Link href="/book-meeting" className="btn btn-light">
-                  Book Google Meet
-                </Link>
+                <MentorMeetingCta className="btn btn-light" />
                 <Link href="/free-demo" className="btn btn-ghost">
                   Free demo class
                 </Link>
@@ -77,7 +77,7 @@ export default function HomePage() {
               <MentorTrust />
             </div>
 
-            <aside className="hero-enquiry" aria-label="Book a Google Meet or a free demo class">
+            <aside className="hero-enquiry" aria-label="Book a 1-to-1 meeting with the mentor or a free demo class">
               <BookingSwitch id="home-booking" defaultOffer="meet" showTrust={false} />
             </aside>
           </div>
@@ -238,6 +238,12 @@ export default function HomePage() {
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}
               <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              A private forex mentor in Dubai, for a one-to-one meeting, is{" "}
+              <Link href="/private-forex-mentor-dubai">private forex mentor Dubai</Link>.
+              How that meeting is booked is{" "}
+              <Link href="/blog-private-forex-mentor-dubai-one-to-one-meeting">a 1-to-1 meeting before you enrol</Link>.
+              What serious adults confirm before a forex trading course is{" "}
+              <Link href="/blog-forex-trading-course-dubai-serious-adults">a forex trading course in Dubai</Link>.
               A busy professional starting around a working week can read{" "}
               <Link href="/blog-how-to-start-forex-trading-dubai-busy-professional">how to start forex trading in Dubai as a busy professional</Link>.
               An online trading course in the UAE, compared with a recording library, is{" "}
