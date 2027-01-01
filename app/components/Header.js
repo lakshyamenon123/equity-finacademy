@@ -87,6 +87,9 @@ export default function Header({ active }) {
               <Link href="/forex-course-fees-dubai" aria-current={current(active, "fees-dubai")}>
                 Forex Course Fees
               </Link>
+              <Link href="/private-forex-mentor-dubai" aria-current={current(active, "private-mentor")}>
+                Private Forex Mentor Dubai
+              </Link>
               <Link href="/forex-mentorship-dubai" aria-current={current(active, "mentorship-dubai")}>
                 Forex Mentorship Dubai
               </Link>
@@ -114,7 +117,7 @@ export default function Header({ active }) {
             Free Demo
           </Link>
           <Link href="/book-meeting" className="nav-extra" aria-current={current(active, "book-meeting")}>
-            Google Meet
+            1-to-1 meeting
           </Link>
           <Link href="/contact" aria-current={current(active, "contact")}>
             Contact
@@ -126,7 +129,7 @@ export default function Header({ active }) {
             Call
           </a>
           <Link href="/book-meeting" className="btn btn-primary">
-            Book Google Meet
+            Book 1-to-1 meeting
           </Link>
           <button
             className="nav-toggle"
@@ -191,6 +194,9 @@ export default function Header({ active }) {
           <Link href="/forex-course-fees-dubai" aria-current={current(active, "fees-dubai")}>
             Forex Course Fees
           </Link>
+          <Link href="/private-forex-mentor-dubai" aria-current={current(active, "private-mentor")}>
+            Private Forex Mentor Dubai
+          </Link>
           <Link href="/forex-mentorship-dubai" aria-current={current(active, "mentorship-dubai")}>
             Forex Mentorship Dubai
           </Link>
@@ -217,7 +223,7 @@ export default function Header({ active }) {
             Free Demo Class
           </Link>
           <Link href="/book-meeting" aria-current={current(active, "book-meeting")}>
-            Book Google Meet
+            Book a 1-to-1 meeting with the mentor
           </Link>
           <Link href="/free-trading-plan" aria-current={current(active, "free-trading-plan")}>
             Free Trading Plan
@@ -233,7 +239,7 @@ export default function Header({ active }) {
               Call +971 55 904 7030
             </a>
             <Link href="/book-meeting" className="btn btn-primary">
-              Book Google Meet
+              Book a 1-to-1 meeting with the mentor
             </Link>
           </div>
         </nav>

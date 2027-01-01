@@ -1,11 +1,11 @@
 import { whatsappHref } from "./whatsapp";
 
-export const INTEREST_MEET = "Google Meet with Mentor";
+export const INTEREST_MEET = "1-to-1 meeting with the mentor";
 export const INTEREST_SYLLABUS = "Syllabus Request";
 
 export const MEET_FORMATS = [
-  { value: "online", label: "Google Meet (Online)" },
-  { value: "in-person", label: "Private In-Person, Dubai" },
+  { value: "online", label: "Online meeting" },
+  { value: "in-person", label: "Private in-person, Dubai" },
 ];
 
 export const MEET_SLOTS = [
@@ -15,7 +15,7 @@ export const MEET_SLOTS = [
 ];
 
 export const MEET_NOTE =
-  "Free, private, no obligation. Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. Gopi Chandran then sends the Google Meet link himself on WhatsApp. This website does not generate or display a Meet link.";
+  "Free, private, no obligation. Send this form, then chat on WhatsApp +971 55 904 7030. Gopi Chandran confirms the time and, if the meeting is online, sends the Google Meet link himself. This website does not generate or display a Meet link.";
 
 function dubaiYmd(offsetDays = 0) {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -70,8 +70,8 @@ export function meetSummary({ format, dayLabel, slotLabel, email, topic, experie
 
 export function meetWhatsappText({ name, dayLabel, slotLabel, format }) {
   const when = [dayLabel, slotLabel].filter(Boolean).join(" ");
-  const place = format === "in-person" ? "a private in-person meeting in Dubai" : "a free 1-on-1 Google Meet";
-  return `Hi Gopi, I would like to request ${place} for ${when} Dubai time. Name: ${name}. I confirm genuine interest and will wait for you to send the Google Meet link on WhatsApp.`;
+  const place = format === "in-person" ? "a private in-person meeting in Dubai" : "an online 1-to-1 meeting";
+  return `Hi Gopi, I would like to book a 1-to-1 meeting with the mentor for ${when} Dubai time. Format: ${place}. Name: ${name}. I confirm genuine interest. If the meeting is online, I will wait for you to send the Google Meet link on WhatsApp.`;
 }
 
 export function meetWhatsappHref(details) {
@@ -80,11 +80,11 @@ export function meetWhatsappHref(details) {
 
 export function googleCalendarHref({ dayStamp, slot, format }) {
   const chosen = slotByValue(slot) || MEET_SLOTS[0];
-  const title = "1-on-1 Forex Mentorship Call — Equity Fin Academy (Gopi Chandran)";
-  const place = format === "in-person" ? "Private in-person meeting, Dubai, UAE" : "Google Meet (Online)";
+  const title = "1-to-1 meeting with Gopi Chandran — Equity Fin Academy";
+  const place = format === "in-person" ? "Private in-person meeting, Dubai, UAE" : "Online 1-to-1 meeting";
   const details = [
     `${place} with mentor Gopi Chandran.`,
-    "Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. Gopi Chandran then sends the Google Meet link himself on WhatsApp.",
+    "Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. If the meeting is online, Gopi Chandran then sends the Google Meet link himself on WhatsApp.",
     "This website does not generate or display a Meet link.",
     "Free, private, no obligation.",
   ].join(" ");

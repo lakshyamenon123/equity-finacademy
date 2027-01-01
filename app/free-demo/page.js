@@ -115,7 +115,25 @@ export default function FreeDemoPage() {
               tracks on <Link href="/courses">forex courses in Dubai</Link>, or take the free{" "}
               <Link href="/free-trading-plan">executive&apos;s one-page trading plan</Link> first. The next{" "}
               <Link href="/executive-market-briefing">Executive Market Briefing</Link>. The next date is confirmed on WhatsApp. You can also{" "}
-              <Link href="/book-meeting">book a Google Meet with mentor Gopi Chandran</Link>.
+              <Link href="/book-meeting">book a 1-to-1 meeting with the mentor</Link>.
+            </p>
+            <p>
+              Before a first sitting, four notes answer the questions that usually come first.{" "}
+              <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is
+              the agenda after you sit down.{" "}
+              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">
+                Private or group, when the numbers stay private
+              </Link>{" "}
+              is the room if a balance cannot be said aloud.{" "}
+              <Link href="/blog-currency-exposure-abu-dhabi-professionals">
+                Currency exposure for Abu Dhabi professionals
+              </Link>{" "}
+              separates money you already live with from a learning account.{" "}
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">
+                From your free demo class to live trading
+              </Link>{" "}
+              is the path after this demo. Private one-to-one mentorship is{" "}
+              <Link href="/private-forex-mentor-dubai">the private forex mentor page</Link>.
             </p>
           </div>
         </section>

@@ -11,13 +11,14 @@ export default function ClosingCtaFaq({ heading = "Ask about the next class." })
           <div>
             <h2>{heading}</h2>
             <p>
-              Request a free 1-on-1 Google Meet with Gopi Chandran, or a free demo class. Training starts from AED 2,000.
-              Chat on WhatsApp +971 55 904 7030. Gopi sends the Meet link himself after you confirm genuine interest.
+              Book a free 1-to-1 meeting with mentor Gopi Chandran, or a free demo class. Training starts from AED 2,000.
+              Chat on WhatsApp +971 55 904 7030. If the meeting is online, Gopi sends the Meet link himself after you
+              confirm genuine interest.
             </p>
           </div>
           <div className="cta-row">
             <Link href="/book-meeting" className="btn btn-light">
-              Book Google Meet
+              Book a 1-to-1 meeting with the mentor
             </Link>
             <Link href="/free-demo" className="btn btn-light">
               Free demo class

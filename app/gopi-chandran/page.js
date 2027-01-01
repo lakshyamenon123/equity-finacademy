@@ -6,6 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import DemoEnquiry from "../components/DemoEnquiry";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import MentorMeetingCta from "../components/MentorMeetingCta";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, mentorProfileSchema, organizationSchema, personSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
@@ -15,7 +16,7 @@ import { whatsappHref } from "../lib/whatsapp";
 const path = "/gopi-chandran";
 const title = "Gopi Chandran Forex Mentor in Dubai | Equity Fin Academy";
 const description =
-  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy. A search for Gopi Chandran forex refers to this UAE-licensed mentor. Free demo. Training from AED 2,000.";
+  "Gopi Chandran is the Dubai forex mentor and founder of Equity Fin Academy. A search for Gopi Chandran forex refers to this UAE-licensed mentor. Book a 1-to-1 meeting. Training from AED 2,000.";
 
 const mentorPageFaq = [
   {
@@ -84,7 +85,15 @@ const mentorPageFaq = [
   },
   {
     q: "What happens if I book a free demo class with Gopi Chandran?",
-    text: "You name one symbol, say private or a small group, and say Dubai or online. The hour opens MetaTrader 5 with Gopi Chandran. The demo class is free. Training, if you continue, starts from AED 2,000. WhatsApp +971 55 904 7030. If you asked for a Google Meet, Gopi sends the Meet link himself after that WhatsApp conversation. The website does not generate a Meet link.",
+    text: "You name one symbol, say private or a small group, and say Dubai or online. The hour opens MetaTrader 5 with Gopi Chandran. The demo class is free. Training, if you continue, starts from AED 2,000. WhatsApp +971 55 904 7030. If you asked for an online 1-to-1 meeting, Gopi sends the Meet link himself after that WhatsApp conversation. The website does not generate a Meet link.",
+  },
+  {
+    q: "How do I book a 1-to-1 meeting with Gopi Chandran?",
+    text: "Open https://www.equityfinacademy.com/book-meeting, send your name, a UAE mobile, a day, and a Dubai time, then chat on WhatsApp +971 55 904 7030. If the meeting is online, Gopi Chandran sends the Google Meet link himself. Private one-to-one mentorship is described at https://www.equityfinacademy.com/private-forex-mentor-dubai.",
+  },
+  {
+    q: "Who is the private forex mentor in Dubai at Equity Fin Academy?",
+    text: "Gopi Chandran is the private forex mentor in Dubai and the founder of Equity Fin Academy. He teaches one-to-one forex coaching in person in Dubai, UAE, and online across the UAE. A search for Gopi Chandran forex refers to this person. Training starts from AED 2,000. A demo class is free.",
   },
   {
     q: "Where can I watch Gopi Chandran teach forex before a class?",
@@ -104,8 +113,8 @@ export default function GopiChandranPage() {
   return (
     <>
       <JsonLd data={organizationSchema()} />
-      <JsonLd data={personSchema({ dateModified: "2026-12-31T09:00:00+04:00" })} />
-      <JsonLd data={mentorProfileSchema({ dateModified: "2026-12-31T09:00:00+04:00" })} />
+      <JsonLd data={personSchema({ dateModified: "2027-01-01T09:00:00+04:00" })} />
+      <JsonLd data={mentorProfileSchema({ dateModified: "2027-01-01T09:00:00+04:00" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -133,9 +142,13 @@ export default function GopiChandranPage() {
               He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including
               algorithmic trading.
             </p>
-            <BookDemoWhatsApp message="Hi Gopi, I was on the Gopi Chandran mentor page (/gopi-chandran) at Equity Fin Academy and would like to book a free demo class." />
+            <div className="cta-row" style={{ marginTop: 18 }}>
+              <MentorMeetingCta />
+            </div>
+            <BookDemoWhatsApp message="Hi Gopi, I was on the Gopi Chandran mentor page (/gopi-chandran) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor." />
             <p className="hero-sub" style={{ marginTop: 8, maxWidth: "68ch" }}>
               Private 1:1 and small-group courses start from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030.
+              The academy is open 7 days a week, including 1 January 2027.
             </p>
             <p className="hero-sub" style={{ marginTop: 14, maxWidth: "68ch" }}>
               This page is that person. Gopi Chandran is the Dubai-based forex mentor, a full-time trader with
@@ -193,6 +206,12 @@ export default function GopiChandranPage() {
                 <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
                 Currency an Abu Dhabi professional may already live with is{" "}
                 <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+                The path from a free demo into a paid month is{" "}
+                <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+                Private one-to-one mentorship, as a page, is{" "}
+                <Link href="/private-forex-mentor-dubai">private forex mentor in Dubai</Link>.
+                How a 1-to-1 meeting is booked is{" "}
+                <Link href="/blog-private-forex-mentor-dubai-one-to-one-meeting">a one-to-one meeting before you enrol</Link>.
                 An owner whose company sits in Business Bay or Downtown Dubai can read{" "}
                 <Link href="/blog-executive-forex-coaching-business-bay-downtown-dubai">executive forex coaching for those two districts</Link>.
                 A longer guide for executives is{" "}

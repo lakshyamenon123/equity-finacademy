@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-private-forex-mentor-dubai-one-to-one-meeting",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+      </>
+    ),
+    cat: "Mentor",
+    title: "Private Forex Mentor in Dubai: How a One-to-One Meeting Works Before You Enrol",
+    desc: "How serious UAE adults book a private forex mentor in Dubai: the 1-to-1 meeting, WhatsApp, and training from AED 2,000.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-forex-trading-course-dubai-serious-adults",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "Course",
+    title: "Forex Trading Course in Dubai: What Serious UAE Adults Confirm Before They Enrol",
+    desc: "The named mentor, private or group, a free demo, and a 1-to-1 meeting before you pay. Training from AED 2,000.",
+    time: "14 min read",
+  },
+  {
     href: "/blog-stock-market-courses-dubai-equities-or-forex-mentorship",
     icon: (
       <>

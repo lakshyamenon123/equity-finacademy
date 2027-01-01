@@ -22,7 +22,7 @@ const pageDescription =
   "Stock market course and stock market courses in Dubai, UAE: shares, indices, and gold on MetaTrader 5 with Gopi Chandran. Private 1:1 or a group. Free demo on WhatsApp. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai | Classes from AED 2,000",
+  title: "Stock Market Course in Dubai | Private Classes, Free Demo",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",

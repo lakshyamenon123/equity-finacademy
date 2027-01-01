@@ -24,7 +24,7 @@ const coursesDescription =
   "Forex trading course in Dubai with Gopi Chandran: private 1:1 mentorship or a small group. Book your free demo on WhatsApp. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Course in Dubai | Private 1:1, Free Demo",
+  title: "Forex Course Dubai | Private 1:1 Mentorship, Free Demo",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -113,7 +113,7 @@ export default function CoursesPage() {
                 Forex trading courses in Dubai
               </h1>
               <p style={{ maxWidth: "46ch", marginTop: 18 }}>
-                A forex course in Dubai at Equity Fin Academy is taught by{" "}
+                A forex trading course in Dubai at Equity Fin Academy is taught by{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. Book a free demo class. Private one-to-one or small
                 group classes, in Dubai or online. Courses from AED 2,000, with the programme tailored to your
                 experience, schedule and goals.
@@ -124,7 +124,7 @@ export default function CoursesPage() {
               </p>
               <p style={{ maxWidth: "46ch" }}>
                 WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.{" "}
-                <Link href="/book-meeting">Book a Google Meet with mentor Gopi Chandran</Link>.
+                <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>.
               </p>
               <MentorTrust />
             </div>
@@ -197,7 +197,7 @@ export default function CoursesPage() {
             </p>
             <div className="cta-row">
               <Link href="/book-meeting" className="btn btn-primary">
-                Book Google Meet
+                Book a 1-to-1 meeting with the mentor
               </Link>
               <Link href="/free-demo" className="btn btn-outline">
                 Free demo class

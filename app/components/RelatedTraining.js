@@ -1,6 +1,9 @@
 import Link from "next/link";
 
 const LINKS = [
+  { href: "/private-forex-mentor-dubai", label: "Private forex mentor in Dubai" },
+  { href: "/blog-private-forex-mentor-dubai-one-to-one-meeting", label: "Private mentor: 1-to-1 meeting" },
+  { href: "/blog-forex-trading-course-dubai-serious-adults", label: "Forex trading course for serious adults" },
   { href: "/blog-january-2027-first-forex-class-dubai", label: "January 2027 first forex class in Dubai" },
   { href: "/blog-forex-mentorship-dubai-traders-already-live-mt5", label: "Mentorship if you already trade on MT5" },
   { href: "/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide", label: "Best forex mentor in Dubai: mentorship guide" },

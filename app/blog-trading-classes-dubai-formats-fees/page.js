@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2026-12-31",
+  dateModified: "2027-01-01",
   type: "BlogPosting",
 });
 
@@ -248,6 +248,26 @@ export default function TradingClassesDubaiFormatsFeesPost() {
                 . A professional who searched for the best forex mentor in Dubai can use{" "}
                 <Link href="/blog-best-forex-mentor-dubai-demo-script">
                   a 20-minute demo script before choosing a private mentor
+                </Link>
+                .
+              </p>
+
+              <h2>A January 2027 sitting, including 1 January</h2>
+              <p>
+                The academy is open 7 days a week, including 1 January 2027. A public holiday does not invent a
+                fifth format. The useful next step is still a named format, a Dubai or online sitting, and a fee
+                quoted in AED. Serious adults who want to speak privately before they choose a format can{" "}
+                <Link href="/book-meeting">book a 1-to-1 meeting with the mentor</Link>. The private-mentor page
+                is <Link href="/private-forex-mentor-dubai">private forex mentor in Dubai</Link>.
+              </p>
+              <p>
+                How that meeting is booked is{" "}
+                <Link href="/blog-private-forex-mentor-dubai-one-to-one-meeting">
+                  a one-to-one meeting with a private forex mentor in Dubai
+                </Link>
+                . What serious adults confirm before a forex trading course is{" "}
+                <Link href="/blog-forex-trading-course-dubai-serious-adults">
+                  a forex trading course in Dubai
                 </Link>
                 .
               </p>

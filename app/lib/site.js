@@ -31,7 +31,7 @@ export const SITE = {
   telephoneDisplay: "+971 55 904 7030",
   telephoneTel: "+971559047030",
   description:
-    "Forex training academy in Dubai and the UAE. Private one-to-one lessons and group classes with live trading sessions, in person in Dubai and online across the UAE. Open 24/7.",
+    "Forex training academy in Dubai and the UAE. Private one-to-one lessons and group classes with live trading sessions, in person in Dubai and online across the UAE. Open 7 days a week, including 1 January 2027.",
   address: {
     addressLocality: "Dubai",
     addressRegion: "Dubai",

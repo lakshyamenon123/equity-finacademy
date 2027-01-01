@@ -12,7 +12,7 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/online-forex-course-uae";
 
 export const metadata = pageMetadata({
-  title: "Online Trading Course in the UAE | Live Forex Mentorship",
+  title: "Online Trading Course in UAE | Live Private Mentorship",
   description:
     "Online trading course in the UAE with Gopi Chandran: live private 1:1 or a small group on MetaTrader 5, not a recording library. Book your free demo on WhatsApp. From AED 2,000.",
   keywords:
