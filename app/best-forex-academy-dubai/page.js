@@ -15,13 +15,10 @@ import {
   webPageSchema,
 } from "../lib/schema";
 import { SITE } from "../lib/site";
-import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
-import PageLeadCta from "../components/PageLeadCta";
 const path = "/best-forex-academy-dubai";
-const title =
-  "Best Forex Academy in Dubai | Gopi Chandran, Free Demo";
+const title = "Best Forex Academy in Dubai | 1-to-1 or Small Group";
 const description =
-  "Best forex academy in Dubai checklist: mentor Gopi Chandran, private 1:1 or a group, live MetaTrader 5 sessions, and a free demo. Equity Fin Academy, Dubai, UAE. From AED 2,000.";
+  "Best forex academy in Dubai: Equity Fin Academy. Private 1-to-1 or a small group, in person in Dubai or online across the UAE. From AED 2,000.";
 export const metadata = pageMetadata({
   title,
   description,
@@ -165,24 +162,45 @@ export default function BestForexAcademyDubaiPage() {
             </h1>{" "}
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               {" "}
-              Equity Fin Academy is a forex training academy in Dubai, UAE, led
-              by mentor Gopi Chandran. He has financial-institution experience,
-              trades full time, and is a UAE-licensed mentor. Private one-to-one
-              mentorship and small group classes run in person in Dubai, UAE,
-              and online across the UAE. Training starts from AED 2,000. A demo
-              class is free. The checklist below is how a professional can
-              compare that offer with any other school.{" "}
+              If you searched for the best forex academy in Dubai, this is
+              Equity Fin Academy. Gopi Chandran leads the academy. He has
+              financial-institution experience, trades full time, and is a
+              UAE-licensed mentor. Classes are private 1-to-1 or a small group,
+              in person in Dubai, UAE, or online across the UAE. Fees start from
+              AED 2,000.{" "}
             </p>{" "}
-            <PageLeadCta
-              path={path}
-              pageName="the best forex academy Dubai page"
-              message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
-            />
-            <BookDemoWhatsApp message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />{" "}
-            <p>
-              Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. If the meeting is online, Gopi then sends the Meet link himself on WhatsApp.
-            </p>
+            <div className="cta-row" style={{ marginTop: 18 }}>
+              <a
+                href="https://wa.me/971559047030"
+                className="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
+              </a>
+              <Link href="/book-meeting" className="btn btn-outline">
+                Book a 1-to-1 meeting with the mentor
+              </Link>
+            </div>
             <MentorTrust />
+          </div>{" "}
+        </section>{" "}
+        <section className="tight">
+          {" "}
+          <div className="container prose-block">
+            {" "}
+            <span className="eyebrow">HOW TO CHOOSE</span>{" "}
+            <h2>How to choose a forex academy in Dubai</h2>{" "}
+            <p>
+              {" "}
+              A useful choice is a short list you can check before you pay.
+              Name the teacher who will sit with you. Ask for a syllabus you
+              can read first. Confirm that private 1-to-1 and a small group are
+              both real bookings. Check that the hour can be in person in
+              Dubai, UAE, or online across the UAE. Ask for the fee in AED.
+              Equity Fin Academy publishes those facts. Training starts from
+              AED 2,000.{" "}
+            </p>{" "}
           </div>{" "}
         </section>{" "}
         <section className="tight">

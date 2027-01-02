@@ -4,25 +4,23 @@ import JsonLd from "../components/JsonLd";
 import RelatedTraining from "../components/RelatedTraining";
 import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
-import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, localAcademySchema, webPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
-import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/forex-course-abu-dhabi";
 const mt5English = ENGLISH_VIDEOS.find((video) => video.id === "ssUPlUHnDLo");
 
-const pageTitle = "Best Forex Trading Course in Abu Dhabi";
+const pageTitle = "Forex Trading Classes in Abu Dhabi";
 const pageDescription =
-  "Best forex trading course in Abu Dhabi for professionals: online, private 1:1, or a group with Gopi Chandran. Classroom in Dubai, UAE. Free demo. From AED 2,000.";
+  "Forex trading classes in Abu Dhabi: live online classes, or in-person sessions in Dubai. Private 1-to-1 or a small group. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Best Forex Trading Course in Abu Dhabi | Online or Private",
+  title: "Forex Trading Classes in Abu Dhabi | Online or Dubai",
   description: pageDescription,
   keywords:
-    "forex course Abu Dhabi, currency trading course Abu Dhabi, forex training Abu Dhabi, online forex course Abu Dhabi, forex classes Abu Dhabi to Dubai, learn forex trading Abu Dhabi, United Arab Emirates",
+    "forex trading classes Abu Dhabi, forex classes Abu Dhabi, forex course Abu Dhabi, online forex classes Abu Dhabi, forex training Abu Dhabi, United Arab Emirates",
   path,
 });
 
@@ -60,12 +58,12 @@ const pageFaq = [
 export default function ForexCourseAbuDhabiPage() {
   return (
     <>
-      <JsonLd data={webPageSchema({ name: pageTitle, description: pageDescription, path, dateModified: "2026-12-24" })} />
+      <JsonLd data={webPageSchema({ name: pageTitle, description: pageDescription, path, dateModified: "2027-01-02" })} />
       <JsonLd data={localAcademySchema({ description: pageDescription, path })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Course in Abu Dhabi", path },
+          { name: "Forex Trading Classes in Abu Dhabi", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -77,26 +75,27 @@ export default function ForexCourseAbuDhabiPage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Forex Course in Abu Dhabi</span>
+              <span className="current">Forex Trading Classes in Abu Dhabi</span>
             </nav>
-            <span className="eyebrow">ABU DHABI STUDENTS · CLASSROOM IN DUBAI</span>
+            <span className="eyebrow">ABU DHABI · ONLINE OR DUBAI</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              A forex trading course for Abu Dhabi: study online, or come to Dubai.
+              Forex trading classes in Abu Dhabi
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "64ch" }}>
-              Equity Fin Academy does not run a classroom in Abu Dhabi. Classes are in person in Dubai, UAE, and online across the UAE. If you searched for a currency trading course in Abu Dhabi, the market taught is forex. There is no separate classroom in the capital. This page is for people comparing that course from Abu Dhabi: what the
-              trip is for, what you will actually learn, and what you can study before you travel. The note that separates currency exposure you may already have from a trading account is{" "}
-              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
+              Equity Fin Academy runs forex trading classes for Abu Dhabi learners. Live online classes use the same mentor, Gopi Chandran, and the same two tracks, on Gulf Standard Time. In-person sessions are in Dubai, UAE. Classes are private 1-to-1 or a small group. Fees start from AED 2,000. There is no classroom in Abu Dhabi.
             </p>
-            <BookDemoWhatsApp message="Hi, I was on the forex course Abu Dhabi page (/forex-course-abu-dhabi) and would like to book a free demo of private 1:1 or group classes for Abu Dhabi." />
-            <div className="cta-row" style={{ marginTop: 12 }}>
-              <Link href="/free-demo" className="btn btn-outline">
-                Free demo class
-              </Link>
-              <a href="tel:+971559047030" className="btn btn-outline">
-                Call +971 55 904 7030
+            <div className="cta-row" style={{ marginTop: 18 }}>
+              <a
+                href="https://wa.me/971559047030"
+                className="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
               </a>
-              <OpenChatLink className="btn btn-outline">Book a Seat</OpenChatLink>
+              <Link href="/book-meeting" className="btn btn-outline">
+                Book a 1-to-1 meeting with the mentor
+              </Link>
             </div>
           </div>
         </section>
@@ -104,7 +103,7 @@ export default function ForexCourseAbuDhabiPage() {
         <section>
           <div className="container prose-block">
             <span className="eyebrow">LOCATION, STATED PLAINLY</span>
-            <h2>What people mean by the best forex trading course in Abu Dhabi</h2>
+            <h2>What forex trading classes in Abu Dhabi mean on this page</h2>
             <p>
               A search for the best forex trading course in Abu Dhabi is a comparison, not a campus. Equity Fin Academy does not run a classroom in the capital, and this page does not call the academy the single choice in the UAE. Four checks are enough before you enquire. The teacher is named. Here that is Gopi Chandran. The syllabus is written, and it is the same two tracks as in Dubai. The place is honest: in person in Dubai, UAE, or live online on Gulf Standard Time. The fee is quoted in AED as the course, with any broker balance left out. Training starts from AED 2,000. A <Link href="/free-demo">free demo</Link> is the way to see the hour before you compare a quote. How to judge a course with the same checks, written from Dubai, is <Link href="/best-forex-course-dubai">how to judge a forex course in Dubai</Link>. The topic lists are on <Link href="/courses">forex trading courses in Dubai</Link>.
             </p>
@@ -301,12 +300,10 @@ export default function ForexCourseAbuDhabiPage() {
               <li>If you need a guaranteed return, this is the wrong course and the wrong market.</li>
             </ul>
             <p>
-              Fees are not printed, because they move with the cohort. <Link href="/pricing">Pricing</Link> lists what
-              each track includes. Call <a href="tel:+971559047030">+971 55 904 7030</a> for the current number and the
+              Training starts from AED 2,000. <Link href="/pricing">Pricing</Link> lists what
+              each track includes. Call <a href="tel:+971559047030">+971 55 904 7030</a> for the
               next dates. Private one-to-one lessons, with live trading sessions, are available as well as the group
-              cohorts. The instructor is <Link href="/about">Gopi Chandran</Link>. The academy is rated 5.0 on Google
-              from 30+ reviews, and more than 2,000 students have been trained through Equity Global and live
-              mentorship — read the reviews on Google rather than a testimonial we wrote. A comparison checklist is on the{" "}
+              cohorts. The instructor is <Link href="/about">Gopi Chandran</Link>. A comparison checklist is on the{" "}
               <Link href="/best-forex-course-dubai">best forex course in Dubai</Link> guide.
             </p>
           </div>
