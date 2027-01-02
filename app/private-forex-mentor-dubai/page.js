@@ -8,7 +8,6 @@ import MentorMeetingCta from "../components/MentorMeetingCta";
 import YouTubeSection from "../components/YouTubeSection";
 import RelatedTraining from "../components/RelatedTraining";
 import Link from "next/link";
-import OfferFacts from "../components/OfferFacts";
 import { pageMetadata } from "../lib/seo";
 import {
   breadcrumbSchema,
@@ -20,9 +19,9 @@ import {
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 
 const path = "/private-forex-mentor-dubai";
-const title = "Forex Mentor Dubai | Best Forex Mentor, Private 1-to-1";
+const title = "Best Forex Mentor in Dubai | Private 1-to-1";
 const description =
-  "Forex mentor in Dubai and private forex mentor for UAE adults. One-to-one coaching with Gopi Chandran at Equity Fin Academy, in Dubai or online. Book a 1-to-1 meeting.";
+  "Best forex mentor in Dubai: Gopi Chandran, Equity Fin Academy. Private 1-to-1 or a small group, in Dubai or online across the UAE. From AED 2,000.";
 
 export const metadata = pageMetadata({
   title,
@@ -93,15 +92,27 @@ export default function PrivateForexMentorDubaiPage() {
               </nav>
               <span className="eyebrow">PRIVATE 1-TO-1 · DUBAI, UAE</span>
               <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-                Best forex mentor in Dubai
+                Best Forex Mentor in Dubai
               </h1>
               <p className="hero-sub" style={{ marginTop: 18, maxWidth: "62ch" }}>
-                This is the forex mentor page for Dubai. At Equity Fin Academy the private forex mentor is{" "}
+                If you searched for the best forex mentor in Dubai, the mentor at Equity Fin Academy is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>. He has financial-institution experience, trades
-                full time, and is a UAE-licensed mentor. Sessions are in person in Dubai, UAE, or online across the
-                UAE.
+                full time, and is a UAE-licensed mentor. Sessions are private 1-to-1 or a small group, in person in
+                Dubai, UAE, or online across the UAE. Fees start from AED 2,000.
               </p>
-              <OfferFacts kind="mentor" path={path} />
+              <div className="cta-row" style={{ marginTop: 18 }}>
+                <a
+                  href="https://wa.me/971559047030"
+                  className="btn btn-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+                <Link href="/book-meeting" className="btn btn-outline">
+                  Book a 1-to-1 meeting with the mentor
+                </Link>
+              </div>
               <MentorTrust />
             </div>
             <div className="info-card offer-card">
@@ -198,13 +209,14 @@ export default function PrivateForexMentorDubaiPage() {
               <Link href="/forex-course-abu-dhabi">the forex course for Abu Dhabi</Link>.
             </p>
 
-            <h2>How to judge a private mentor before you pay</h2>
+            <h2>How to choose a forex mentor in Dubai</h2>
             <p>
-              Name the teacher. Open a live MetaTrader 5 chart. Confirm that private one-to-one and a small group
-              are real bookings. Fit the hour to a UAE working week. Ask for the fee in AED. Sit a free demo, or
-              a 1-to-1 meeting, before you pay. The school checklist is{" "}
-              <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>. The
-              mentor profile is <Link href="/gopi-chandran">Gopi Chandran</Link>.
+              Choose the person who will sit the hour. Name the teacher. Ask to see a live MetaTrader 5 chart.
+              Confirm that private 1-to-1 and a small group are both real bookings. Check that the hour can be in
+              person in Dubai, UAE, or online across the UAE. Ask for the fee in AED. At Equity Fin Academy that
+              mentor is <Link href="/gopi-chandran">Gopi Chandran</Link>. Training starts from AED 2,000. The
+              school checklist is{" "}
+              <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>.
             </p>
             <p>
               Questions to ask one mentor, rather than a ranking of schools, are in{" "}

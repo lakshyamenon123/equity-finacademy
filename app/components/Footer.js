@@ -106,7 +106,7 @@ export default function Footer() {
               <Link href="/private-group-forex-training-dubai">Private vs Group Classes</Link>
               <Link href="/best-forex-course-dubai">How to Choose a Forex Course</Link>
               <Link href="/best-forex-academy-dubai">Choose a Forex Academy in Dubai</Link>
-              <Link href="/forex-course-abu-dhabi">Forex Course in Abu Dhabi</Link>
+              <Link href="/forex-course-abu-dhabi">Forex trading classes in Abu Dhabi</Link>
               <Link href="/forex-course-sharjah">Forex Course in Sharjah</Link>
               <Link href="/online-forex-course-uae">Online Forex Course UAE</Link>
               <Link href="/stock-market-course-dubai">Stock Market Course Dubai</Link>

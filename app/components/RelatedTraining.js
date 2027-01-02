@@ -76,7 +76,7 @@ const LINKS = [
   { href: "/forex-mentorship-dubai", label: "Forex mentorship in Dubai" },
   { href: "/smc-ict-trading-course-dubai", label: "SMC and ICT course in Dubai" },
   { href: "/weekend-forex-classes-dubai", label: "Weekend forex classes in Dubai" },
-  { href: "/forex-course-abu-dhabi", label: "Forex course in Abu Dhabi" },
+  { href: "/forex-course-abu-dhabi", label: "Forex trading classes in Abu Dhabi" },
   { href: "/forex-course-sharjah", label: "Forex course in Sharjah" },
   { href: "/online-forex-course-uae", label: "Online forex course in the UAE" },
   { href: "/courses", label: "Course tracks" },
