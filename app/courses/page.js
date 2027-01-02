@@ -18,13 +18,14 @@ import { VIDEOS } from "../lib/videos";
 import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 
 const coursesTitle = "Forex Course Dubai | Private 1:1 and Group";
 const coursesDescription =
-  "Forex trading course in Dubai with Gopi Chandran: private 1:1 mentorship or a small group. Book your free demo on WhatsApp. Training from AED 2,000.";
+  "Forex course in Dubai with mentor Gopi Chandran. Private one-to-one or a small group, in person or online. Book a 1-to-1 meeting. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course Dubai | Private 1:1 Mentorship, Free Demo",
+  title: "Forex Course in Dubai | Private 1-to-1 with Gopi Chandran",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
@@ -58,7 +59,7 @@ const courseFaq = [
   },
   {
     q: "What time is the forex trading course in Dubai?",
-    text: "Classes use Gulf Standard Time, UTC+4, the same clock in every emirate. Evening group classes are often after 7pm so a Sunday-to-Thursday workday can finish first. The hour is agreed when you enquire. The academy is open 24/7. From Saturday morning until Monday morning, UAE time, the forex market is shut, so a weekend hour can review a chart.",
+    text: "Classes use Gulf Standard Time, UTC+4, the same clock in every emirate. Evening group classes are often after 7pm so a Sunday-to-Thursday workday can finish first. The hour is agreed when you enquire. The academy is open 7 days a week. From Saturday morning until Monday morning, UAE time, the forex market is shut, so a weekend hour can review a chart.",
   },
   {
     q: "Can I take the forex trading course online from Abu Dhabi or Sharjah?",
@@ -118,13 +119,14 @@ export default function CoursesPage() {
                 group classes, in Dubai or online. Courses from AED 2,000, with the programme tailored to your
                 experience, schedule and goals.
               </p>
+              <PageLeadCta
+                path="/courses"
+                pageName="the courses page"
+                message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+              />
               <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
               <p style={{ maxWidth: "46ch", marginTop: 8 }}>
                 Private 1:1 and group forex training starts from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030.
-              </p>
-              <p style={{ maxWidth: "46ch" }}>
-                WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.{" "}
-                <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>.
               </p>
               <MentorTrust />
             </div>
@@ -137,7 +139,7 @@ export default function CoursesPage() {
         <section className="tight">
           <div className="container">
             <p style={{ maxWidth: "66ch", marginTop: 0 }}>
-              Two live tracks for a group class or a private lesson, in Dubai, UAE, and online across the UAE. Start at the level that matches the chart you can already read. Practical sessions run on a regulated broker. The academy is open 24/7 and rated 5.0 on Google from 30+ reviews. Compare the rooms on{" "}
+              Two live tracks for a group class or a private lesson, in Dubai, UAE, and online across the UAE. Start at the level that matches the chart you can already read. Practical sessions run on a regulated broker. The academy is open 7 days a week and rated 5.0 on Google from 30+ reviews. Compare the rooms on{" "}
               <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Gold, indices, and stocks on the same platform are the{" "}
               <Link href="/stock-market-course-dubai">stock market course</Link>. A map search that mixes those subjects is explained in{" "}
               <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>.
@@ -177,6 +179,10 @@ export default function CoursesPage() {
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}
               <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              One-to-one forex coaching in the UAE, written as a personal trainer plan, is{" "}
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">how a personal forex trainer runs a private hour</Link>.
+              A first-month plan for a forex trading course across the UAE is{" "}
+              <Link href="/blog-forex-trading-course-uae-professionals">a forex trading course for UAE professionals</Link>.
               A practical evaluation guide is{" "}
               <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
               Private coaching for DIFC and Business Bay professionals is{" "}

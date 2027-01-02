@@ -8,13 +8,14 @@ import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 
 const path = "/online-forex-course-uae";
 
 export const metadata = pageMetadata({
-  title: "Online Trading Course in UAE | Live Private Mentorship",
+  title: "Online Trading Course in the UAE | Live 1-to-1 Mentorship",
   description:
-    "Online trading course in the UAE with Gopi Chandran: live private 1:1 or a small group on MetaTrader 5, not a recording library. Book your free demo on WhatsApp. From AED 2,000.",
+    "Online trading course in the UAE with Gopi Chandran: live private mentorship, not a recording library. Book a 1-to-1 meeting. Training from AED 2,000.",
   keywords:
     "online trading course in UAE, online forex course UAE, forex course online Dubai, learn forex trading online UAE, Equity Global YouTube, forex classes remote UAE",
   path,
@@ -63,6 +64,11 @@ export default function OnlineForexCourseUaePage() {
               Learn in person in Dubai, UAE, or online across the UAE. Free lessons are also on this site and on the Equity Global channel. This page explains both, then
               shows how to judge any online forex course sold into the UAE before you pay someone else.
             </p>
+            <PageLeadCta
+              path={path}
+              pageName="the online forex course UAE page"
+              message="Hi Gopi, I was on the online forex course UAE page (/online-forex-course-uae) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+            />
             <BookDemoWhatsApp message="Hi Gopi, I was on the online forex course UAE page (/online-forex-course-uae) at Equity Fin Academy and would like to book a free demo class." />
           </div>
         </section>
@@ -75,7 +81,7 @@ export default function OnlineForexCourseUaePage() {
               <a href="tel:+971559047030">+971 55 904 7030</a> and we will tell you which format is running.
             </p>
             <p>
-              If your only free time is Saturday or Sunday, say so when you enquire. The academy is open 24/7, and weekend seats are arranged rather than printed on a calendar. Details are on{" "}
+              If your only free time is Saturday or Sunday, say so when you enquire. The academy is open 7 days a week, and weekend seats are arranged rather than printed on a calendar. Details are on{" "}
               <Link href="/weekend-forex-classes-dubai">weekend forex classes in Dubai</Link>, including online study across the UAE.
             </p>
             <p>

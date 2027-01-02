@@ -6,7 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import DemoEnquiry from "../components/DemoEnquiry";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
-import MentorMeetingCta from "../components/MentorMeetingCta";
+import PageLeadCta from "../components/PageLeadCta";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, mentorProfileSchema, organizationSchema, personSchema } from "../lib/schema";
 import { SITE } from "../lib/site";
@@ -142,10 +142,12 @@ export default function GopiChandranPage() {
               He hosts the Equity Global YouTube channel. He trades gold (XAUUSD) and forex on MetaTrader 5, including
               algorithmic trading.
             </p>
-            <div className="cta-row" style={{ marginTop: 18 }}>
-              <MentorMeetingCta />
-            </div>
-            <BookDemoWhatsApp message="Hi Gopi, I was on the Gopi Chandran mentor page (/gopi-chandran) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor." />
+            <PageLeadCta
+              path={path}
+              pageName="the Gopi Chandran mentor page"
+              message="Hi Gopi, I was on the Gopi Chandran mentor page (/gopi-chandran) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+            />
+            <BookDemoWhatsApp message="Hi Gopi, I was on the Gopi Chandran mentor page (/gopi-chandran) at Equity Fin Academy and would like to book a free demo class." />
             <p className="hero-sub" style={{ marginTop: 8, maxWidth: "68ch" }}>
               Private 1:1 and small-group courses start from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030.
               The academy is open 7 days a week, including 1 January 2027.
@@ -247,6 +249,14 @@ export default function GopiChandranPage() {
                 . An online trading course in the UAE, compared with a recording library, is{" "}
                 <Link href="/blog-online-forex-trading-course-uae-live-vs-recorded">
                   private live mentorship versus recorded courses
+                </Link>
+                . One-to-one forex coaching in the UAE, written as a personal trainer plan, is{" "}
+                <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">
+                  how a personal forex trainer runs a private hour
+                </Link>
+                . A first-month plan for a forex trading course across the UAE is{" "}
+                <Link href="/blog-forex-trading-course-uae-professionals">
+                  a forex trading course for UAE professionals
                 </Link>
                 . If the account is already live, the sitting is{" "}
                 <Link href="/blog-forex-mentorship-dubai-traders-already-live-mt5">

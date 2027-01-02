@@ -11,14 +11,15 @@ import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, localAcademySchema, personSchema, webPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 
 const path = "/forex-academy-in-dubai";
 const pageTitle = "Forex Courses in Dubai";
 const pageDescription =
-  "Forex academy in Dubai, UAE, led by Gopi Chandran. Private 1:1 or a small group, in person or online. Book your free demo on WhatsApp. Training from AED 2,000.";
+  "Forex academy in Dubai led by Gopi Chandran. Private 1-to-1 mentorship or a small group, in person or online. Book a meeting with the mentor. Training from AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Academy in Dubai | Gopi Chandran, Free Demo",
+  title: "Forex Academy in Dubai | Private Mentorship, 1-to-1 Meeting",
   description: pageDescription,
   keywords:
     "forex course Dubai, forex courses in Dubai, forex training academy Dubai, trading classes in Dubai, forex classes near me Dubai, forex academy in Dubai",
@@ -159,10 +160,14 @@ export default function ForexAcademyDubaiPage() {
                   <Link href="/gopi-chandran">Gopi Chandran</Link>. Book a free demo class. Private one-to-one or small
                   group classes, in Dubai or online. Courses from AED 2,000.
                 </p>
+                <PageLeadCta
+                  path={path}
+                  pageName="the Dubai academy page"
+                  message="Hi, I was on the Dubai academy page (/forex-academy-in-dubai) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+                />
                 <BookDemoWhatsApp message="Hi, I was on the Dubai academy page (/forex-academy-in-dubai) at Equity Fin Academy and would like to book a free demo class." />
                 <p className="hero-sub" style={{ marginTop: 14 }}>
-                  <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>. WhatsApp or call{" "}
-                  <a href="tel:+971559047030">+971 55 904 7030</a>.
+                  WhatsApp or call <a href="tel:+971559047030">+971 55 904 7030</a>.
                 </p>
                 <MentorTrust />
               </div>
@@ -234,6 +239,12 @@ export default function ForexAcademyDubaiPage() {
               <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
               The walkthrough from a free demo to a live ticket is{" "}
               <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
+              One-to-one forex coaching in the UAE is{" "}
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">how a personal forex trainer runs a private hour</Link>.
+              A first-month plan for a forex trading course across the UAE is{" "}
+              <Link href="/blog-forex-trading-course-uae-professionals">a forex trading course for UAE professionals</Link>.
+              How formats and a fee quote compare is{" "}
+              <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai</Link>.
               A practical guide to choosing a mentor in the UAE is{" "}
               <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
               Private coaching for DIFC and Business Bay professionals is{" "}

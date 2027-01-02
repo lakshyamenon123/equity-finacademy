@@ -33,7 +33,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-21",
-  dateModified: "2026-12-31",
+  dateModified: "2027-01-02",
   type: "BlogPosting",
 });
 
@@ -253,6 +253,8 @@ export default function ForexCourseDemoToLivePost() {
                 and the <Link href="/gopi-chandran">mentor profile</Link>. The first 90 days, if you are still new
                 to a candle, are{" "}
                 <Link href="/blog-forex-course-beginners-first-90-days-dubai">a beginner forex course as a 90-day calendar</Link>.
+                A first-month plan for a forex trading course across the UAE is{" "}
+                <Link href="/blog-forex-trading-course-uae-professionals">a forex trading course for UAE professionals</Link>.
               </p>
 
               <h2>Questions before you book the demo</h2>

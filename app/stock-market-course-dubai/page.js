@@ -11,6 +11,7 @@ import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
 import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 
 const stockWhatsapp = whatsappHref(
   "Hi, I was on the stock market course page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class."
@@ -19,10 +20,10 @@ const stockWhatsapp = whatsappHref(
 const path = "/stock-market-course-dubai";
 
 const pageDescription =
-  "Stock market course and stock market courses in Dubai, UAE: shares, indices, and gold on MetaTrader 5 with Gopi Chandran. Private 1:1 or a group. Free demo on WhatsApp. From AED 2,000.";
+  "Stock market course in Dubai with Gopi Chandran: shares, indices, and gold on MetaTrader 5. Book a 1-to-1 meeting or a free demo. Private 1:1 or a group. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Stock Market Course in Dubai | Private Classes, Free Demo",
+  title: "Stock Market Course in Dubai | Book a 1-to-1 Meeting",
   description: pageDescription,
   keywords:
     "stock market course dubai, stock trading course dubai, stock market classes Dubai, learn stocks Dubai, gold trading course Dubai, indices trading course UAE, MT5 stock trading Dubai",
@@ -48,7 +49,7 @@ const pageFaq = [
   },
   {
     q: "Can I take the stock market classes online if I am outside Dubai?",
-    text: "Yes. In-person classes are in Dubai. Online study covers the rest of the UAE, and Dubai students who would rather stay at their desk. The academy is open 24/7. Classes use Gulf Standard Time. Evening hours are often after 7pm. Dates are agreed when you enquire.",
+    text: "Yes. In-person classes are in Dubai. Online study covers the rest of the UAE, and Dubai students who would rather stay at their desk. The academy is open 7 days a week. Classes use Gulf Standard Time. Evening hours are often after 7pm. Dates are agreed when you enquire.",
   },
   {
     q: "Are these stock market and investing classes in Dubai?",
@@ -101,8 +102,13 @@ export default function StockMarketCourseDubaiPage() {
                 5.0 on Google from 30+ reviews
               </a>
               <span className="topic-chip">2,000+ students trained</span>
-              <span className="topic-chip">Open 24/7</span>
+              <span className="topic-chip">Open 7 days a week</span>
             </div>
+            <PageLeadCta
+              path={path}
+              pageName="the stock market course Dubai page"
+              message="Hi, I was on the stock market course Dubai page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+            />
             <BookDemoWhatsApp message="Hi, I was on the stock market course Dubai page (/stock-market-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 22 }}>
               <Link href="/free-demo" className="btn btn-outline">
@@ -120,7 +126,7 @@ export default function StockMarketCourseDubaiPage() {
           <div className="container prose-block">
             <h2>What a stock trading course in Dubai covers here</h2>
             <p>
-              People search for a stock market course in Dubai because they already watch a share, an index, or gold, and they are tired of videos that never look at their chart. Equity Fin Academy is built for that conversation. Gopi Chandran teaches the classes. The academy is open 24/7. You do not have to guess whether a stock is allowed in the room. You name it, and the reply tells you the next dates and the fee.
+              People search for a stock market course in Dubai because they already watch a share, an index, or gold, and they are tired of videos that never look at their chart. Equity Fin Academy is built for that conversation. Gopi Chandran teaches the classes. The academy is open 7 days a week. You do not have to guess whether a stock is allowed in the room. You name it, and the reply tells you the next dates and the fee.
             </p>
             <p>
               The published topic lists are the two tracks on the <Link href="/courses">courses page</Link>. There is no third syllabus hidden under a different name. Basic to Intermediate starts from the beginning: the basics of forex, candlestick patterns, the HA pattern strategy, market structure, orders placed by smart money, imbalance, indicators, and the G.C. strategy. Advanced Institutional Strategies is for people who already have that base. It covers fundamental analysis, tools used by institutions, market profile, volume with smart money concepts, Fibonacci, risk and psychology, bot-trading concepts, and lifetime WhatsApp after the course.
@@ -177,7 +183,7 @@ export default function StockMarketCourseDubaiPage() {
               <Link href="/forex-training-academy-uae">forex training academy UAE</Link> page.
             </p>
             <p>
-              If your working week already fills the daytime, a weekend seat is something you ask for rather than something this page pretends is printed on a calendar. The academy is open Saturday and Sunday because it is open 24/7. How that is arranged is on{" "}
+              If your working week already fills the daytime, a weekend seat is something you ask for rather than something this page pretends is printed on a calendar. The academy is open Saturday and Sunday because it is open 7 days a week. How that is arranged is on{" "}
               <Link href="/weekend-forex-classes-dubai">weekend forex classes in Dubai</Link>. The forex market itself is shut from Saturday morning until Monday morning, UAE time, so a Saturday meeting can still teach. It will not show new candles. That clock is explained in{" "}
               <Link href="/blog-forex-market-hours-dubai">forex market hours in Dubai</Link>.
             </p>

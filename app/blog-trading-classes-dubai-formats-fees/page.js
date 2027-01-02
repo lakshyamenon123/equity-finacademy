@@ -11,6 +11,7 @@ import { articleSchema, breadcrumbSchema, faqPageSchema } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
 import PostCta from "../components/PostCta";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 
 const path = "/blog-trading-classes-dubai-formats-fees";
 const headline = "Trading Classes in Dubai: How to Compare Formats and Fees Honestly";
@@ -52,7 +53,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-30",
-  dateModified: "2027-01-01",
+  dateModified: "2027-01-02",
   type: "BlogPosting",
 });
 
@@ -84,7 +85,12 @@ export default function TradingClassesDubaiFormatsFeesPost() {
             <div className="blog-article">
               <span className="eyebrow">FORMATS AND FEES</span>
               <h1>{headline}</h1>
-              <AuthorByline detail="30 Nov 2026 · updated 31 Dec 2026 · 17 min read" />
+              <AuthorByline detail="30 Nov 2026 · updated 2 Jan 2027 · 17 min read" />
+              <PageLeadCta
+                path={path}
+                pageName="the trading classes in Dubai formats and fees note"
+                message="Hi Gopi, I read the trading classes in Dubai formats and fees note (/blog-trading-classes-dubai-formats-fees) on equityfinacademy.com and would like to book a 1-to-1 meeting with the mentor."
+              />
               <BookDemoWhatsApp message="Hi Gopi, I read the trading classes in Dubai formats and fees note (/blog-trading-classes-dubai-formats-fees) on equityfinacademy.com and would like to book a free demo class." />
 
               <p>

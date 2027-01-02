@@ -16,6 +16,7 @@ import {
 } from "../lib/schema";
 import { SITE } from "../lib/site";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 const path = "/best-forex-academy-dubai";
 const title =
   "Best Forex Academy in Dubai | Gopi Chandran, Free Demo";
@@ -110,6 +111,10 @@ const guideFaq = [
     text: "Choose the mentor with the same care as the school. Name the teacher, ask to see a live MetaTrader 5 chart, confirm private one-to-one and a small group are both real bookings, check that the hour fits a UAE working week, ask for the fee in AED, and sit a free demo before you pay. At Equity Fin Academy the mentor is Gopi Chandran, founder and lead mentor in Dubai, UAE. Training starts from AED 2,000. This is a checklist, not a ranking of other mentors.",
   },
   {
+    q: "Who offers one-to-one forex coaching in the UAE at Equity Fin Academy?",
+    text: "Gopi Chandran offers one-to-one forex coaching in the UAE at Equity Fin Academy. He is the founder and lead mentor in Dubai, UAE. The hour can be in person in Dubai or live online across the UAE, including Abu Dhabi and Sharjah. Book a 1-to-1 meeting at https://www.equityfinacademy.com/book-meeting. Training starts from AED 2,000. A demo class is free.",
+  },
+  {
     q: "How do UAE professionals evaluate the best forex training academy in Dubai?",
     text: "UAE professionals compare private 1:1 mentor access directly with Gopi Chandran against a generic large-group classroom, live-market chart execution on MetaTrader 5, flexible scheduling for DIFC, Downtown Dubai, and Abu Dhabi, transparent fees from AED 2,000, and a free demo before enrolling. Equity Fin Academy publishes those facts. In-person classes are in Dubai, UAE. The same hour is online across the UAE.",
   },
@@ -123,7 +128,7 @@ export default function BestForexAcademyDubaiPage() {
           name: "How to Choose the Best Forex Academy in Dubai",
           description,
           path,
-          dateModified: "2026-12-31",
+          dateModified: "2027-01-02",
         })}
       />{" "}
       <JsonLd
@@ -167,10 +172,14 @@ export default function BestForexAcademyDubaiPage() {
               finance colleague. This page is the checklist for that
               conversation. Use it on any academy, including Equity Fin Academy.{" "}
             </p>{" "}
+            <PageLeadCta
+              path={path}
+              pageName="the best forex academy Dubai page"
+              message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+            />
             <BookDemoWhatsApp message="Hi, I was on the best forex academy Dubai page (/best-forex-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />{" "}
             <p>
-              <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>. Chat on WhatsApp
-              +971 55 904 7030 and confirm genuine interest. If the meeting is online, Gopi then sends the Meet link himself on WhatsApp.
+              Chat on WhatsApp +971 55 904 7030 and confirm genuine interest. If the meeting is online, Gopi then sends the Meet link himself on WhatsApp.
             </p>
             <MentorTrust />
           </div>{" "}
@@ -266,6 +275,14 @@ export default function BestForexAcademyDubaiPage() {
               recorded course is{" "}
               <Link href="/blog-online-forex-trading-course-uae-live-vs-recorded">
                 private live mentorship versus a recorded course
+              </Link>
+              . One-to-one forex coaching in the UAE, written as a personal trainer plan, is{" "}
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">
+                how a personal forex trainer runs a private hour
+              </Link>
+              . A first-month plan for a forex trading course across the UAE is{" "}
+              <Link href="/blog-forex-trading-course-uae-professionals">
+                a forex trading course for UAE professionals
               </Link>
               . If the MetaTrader 5 account is already live, the hour is{" "}
               <Link href="/blog-forex-mentorship-dubai-traders-already-live-mt5">
