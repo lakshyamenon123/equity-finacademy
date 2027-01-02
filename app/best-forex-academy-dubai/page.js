@@ -125,7 +125,7 @@ export default function BestForexAcademyDubaiPage() {
       {" "}
       <JsonLd
         data={webPageSchema({
-          name: "How to Choose the Best Forex Academy in Dubai",
+          name: "Best Forex Academy in Dubai",
           description,
           path,
           dateModified: "2027-01-02",
@@ -155,22 +155,23 @@ export default function BestForexAcademyDubaiPage() {
               <Link href="/">Home</Link> <span className="sep">/</span>{" "}
               <span className="current">Best Forex Academy in Dubai</span>{" "}
             </nav>{" "}
-            <span className="eyebrow">A CHECKLIST · DUBAI, UAE</span>{" "}
+            <span className="eyebrow">DUBAI, UAE · FOREX ACADEMY</span>{" "}
             <h1
               className="hero-display"
               style={{ fontSize: "clamp(1.8rem,5vw,3.2rem)", maxWidth: "18ch" }}
             >
               {" "}
-              How to Choose the Best Forex Academy in Dubai{" "}
+              Best Forex Academy in Dubai{" "}
             </h1>{" "}
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
               {" "}
-              People who search for the best forex academy in Dubai, the best
-              forex trading academy in Dubai, the best forex course in Dubai, or
-              a top forex academy in the UAE are usually trying to spend time
-              and money once, on a school they can describe to a partner or a
-              finance colleague. This page is the checklist for that
-              conversation. Use it on any academy, including Equity Fin Academy.{" "}
+              Equity Fin Academy is a forex training academy in Dubai, UAE, led
+              by mentor Gopi Chandran. He has financial-institution experience,
+              trades full time, and is a UAE-licensed mentor. Private one-to-one
+              mentorship and small group classes run in person in Dubai, UAE,
+              and online across the UAE. Training starts from AED 2,000. A demo
+              class is free. The checklist below is how a professional can
+              compare that offer with any other school.{" "}
             </p>{" "}
             <PageLeadCta
               path={path}
