@@ -64,7 +64,7 @@ export default function Header({ active }) {
                 Private vs Group Classes
               </Link>
               <Link href="/best-forex-course-dubai" aria-current={current(active, "best-dubai")}>
-                Best Forex Course in Dubai
+                How to Choose a Forex Course
               </Link>
               <Link href="/forex-course-abu-dhabi" aria-current={current(active, "abu-dhabi")}>
                 Forex Course in Abu Dhabi
@@ -76,10 +76,10 @@ export default function Header({ active }) {
                 Online Forex Course UAE
               </Link>
               <Link href="/forex-training-academy-dubai" aria-current={current(active, "academy-dubai")}>
-                Forex training academy Dubai
+                In-person forex training Dubai
               </Link>
               <Link href="/forex-training-academy-uae" aria-current={current(active, "academy-uae")}>
-                Forex training academy UAE
+                Forex training across the UAE
               </Link>
               <Link href="/stock-market-course-dubai" aria-current={current(active, "stock-dubai")}>
                 Stock Market Course Dubai
@@ -88,7 +88,7 @@ export default function Header({ active }) {
                 Forex Course Fees
               </Link>
               <Link href="/private-forex-mentor-dubai" aria-current={current(active, "private-mentor")}>
-                Private Forex Mentor Dubai
+                Forex Mentor in Dubai
               </Link>
               <Link href="/forex-mentorship-dubai" aria-current={current(active, "mentorship-dubai")}>
                 Forex Mentorship Dubai
@@ -102,7 +102,7 @@ export default function Header({ active }) {
             </div>
           </div>
           <Link href="/forex-academy-in-dubai" aria-current={current(active, "forex-dubai")}>
-            Forex in Dubai
+            Learning forex in Dubai
           </Link>
           <Link href="/blog" aria-current={current(active, "blog")}>
             Blog
@@ -171,7 +171,7 @@ export default function Header({ active }) {
             Private vs Group Classes
           </Link>
           <Link href="/best-forex-course-dubai" aria-current={current(active, "best-dubai")}>
-            Best Forex Course in Dubai
+            How to Choose a Forex Course
           </Link>
           <Link href="/forex-course-abu-dhabi" aria-current={current(active, "abu-dhabi")}>
             Forex Course in Abu Dhabi
@@ -183,10 +183,10 @@ export default function Header({ active }) {
             Online Forex Course UAE
           </Link>
           <Link href="/forex-training-academy-dubai" aria-current={current(active, "academy-dubai")}>
-            Forex training academy Dubai
+            In-person forex training Dubai
           </Link>
           <Link href="/forex-training-academy-uae" aria-current={current(active, "academy-uae")}>
-            Forex training academy UAE
+            Forex training across the UAE
           </Link>
           <Link href="/stock-market-course-dubai" aria-current={current(active, "stock-dubai")}>
             Stock Market Course Dubai
@@ -195,7 +195,7 @@ export default function Header({ active }) {
             Forex Course Fees
           </Link>
           <Link href="/private-forex-mentor-dubai" aria-current={current(active, "private-mentor")}>
-            Private Forex Mentor Dubai
+            Forex Mentor in Dubai
           </Link>
           <Link href="/forex-mentorship-dubai" aria-current={current(active, "mentorship-dubai")}>
             Forex Mentorship Dubai
@@ -207,7 +207,7 @@ export default function Header({ active }) {
             Weekend Forex Classes
           </Link>
           <Link href="/forex-academy-in-dubai" aria-current={current(active, "forex-dubai")}>
-            Forex in Dubai
+            Learning forex in Dubai
           </Link>
           <div className="nav-mobile-label">More</div>
           <Link href="/blog" aria-current={current(active, "blog")}>

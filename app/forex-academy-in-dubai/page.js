@@ -14,15 +14,15 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 import PageLeadCta from "../components/PageLeadCta";
 
 const path = "/forex-academy-in-dubai";
-const pageTitle = "Forex Courses in Dubai";
+const pageTitle = "Learning Forex in Dubai";
 const pageDescription =
-  "Forex academy in Dubai led by Gopi Chandran. Private 1-to-1 mentorship or a small group, in person or online. Book a meeting with the mentor. Training from AED 2,000.";
+  "Why students learn forex in Dubai: GMT+4 sessions, an in-person classroom, and SCA-regulated brokers. The academy is Equity Fin Academy. The course is on the courses page.";
 
 export const metadata = pageMetadata({
-  title: "Forex Academy in Dubai | Private Mentorship, 1-to-1 Meeting",
+  title: "Learning Forex in Dubai | City Guide for UAE Students",
   description: pageDescription,
   keywords:
-    "forex course Dubai, forex courses in Dubai, forex training academy Dubai, trading classes in Dubai, forex classes near me Dubai, forex academy in Dubai",
+    "learning forex in Dubai, forex trading Dubai timezone, in-person forex classes Dubai, SCA regulated brokers UAE",
   path,
 });
 
@@ -131,7 +131,7 @@ export default function ForexAcademyDubaiPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Academy in Dubai", path },
+          { name: "Learning Forex in Dubai", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -145,20 +145,19 @@ export default function ForexAcademyDubaiPage() {
                 <nav className="breadcrumb" aria-label="Breadcrumb">
                   <Link href="/">Home</Link>
                   <span className="sep">/</span>
-                  <span className="current">Forex Academy in Dubai</span>
+                  <span className="current">Learning Forex in Dubai</span>
                 </nav>
-                <span className="eyebrow">DUBAI, UAE · FOREX ACADEMY</span>
+                <span className="eyebrow">DUBAI, UAE · CITY GUIDE</span>
                 <h1 className="hero-display">
-                  Forex{" "}
-                  <span className="inline-pill">
-                    <span className="dot-live"></span>courses
-                  </span>{" "}
-                  in Dubai, from complete beginner onward.
+                  Learning forex in Dubai: timezone, classroom, and brokers
                 </h1>
                 <p className="hero-sub" style={{ marginTop: 22 }}>
-                  Equity Fin Academy is a forex training academy in Dubai, UAE. The mentor is{" "}
-                  <Link href="/gopi-chandran">Gopi Chandran</Link>. Book a free demo class. Private one-to-one or small
-                  group classes, in Dubai or online. Courses from AED 2,000.
+                  Dubai sits on Gulf Standard Time, with an in-person classroom and access to SCA-regulated brokers.
+                  The mentor is <Link href="/gopi-chandran">Gopi Chandran</Link>.
+                </p>
+                <p className="primary-page-link">
+                  The academy is <Link href="/">Equity Fin Academy, forex academy in Dubai</Link>. The syllabus is the{" "}
+                  <Link href="/courses">forex course and forex classes in Dubai</Link>.
                 </p>
                 <PageLeadCta
                   path={path}

@@ -16,11 +16,11 @@ const path = "/forex-training-academy-dubai";
 const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
 
 export const metadata = pageMetadata({
-  title: "Forex Training Academy in Dubai | Free Demo, from AED 2,000",
+  title: "In-Person Forex Training in Dubai | How a Class Runs",
   description:
-    "Forex training academy in Dubai, UAE, led by Gopi Chandran. Private one-to-one or a small group, in the room or online. Book your free demo on WhatsApp. From AED 2,000.",
+    "How an in-person forex class runs in Dubai: a named teacher, a live chart, and a correction before the session ends. The academy is Equity Fin Academy.",
   keywords:
-    "forex training academy Dubai, forex academy Dubai, forex training Dubai, forex classes Dubai, private forex training Dubai, group forex classes Dubai",
+    "in-person forex training Dubai, forex class Dubai classroom, live forex lesson Dubai, private forex lesson Dubai",
   path,
 });
 
@@ -62,7 +62,7 @@ export default function ForexTrainingAcademyDubaiPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Training Academy in Dubai", path },
+          { name: "In-Person Forex Training in Dubai", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -73,15 +73,19 @@ export default function ForexTrainingAcademyDubaiPage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Forex Training Academy in Dubai</span>
+              <span className="current">In-Person Forex Training in Dubai</span>
             </nav>
-            <span className="eyebrow">DUBAI · IN PERSON AND ONLINE</span>
+            <span className="eyebrow">DUBAI · IN THE ROOM</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              Forex Training Academy in Dubai
+              How in-person forex training runs in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "66ch" }}>
-              Equity Fin Academy is a forex training academy in Dubai for people who want a teacher in the room, not another playlist. Private one-to-one lessons and group classes both include live trading sessions. If you live in another emirate, the{" "}
-              <Link href="/forex-training-academy-uae">forex training academy UAE</Link> page explains the online seat.
+              This page is the in-person class: a teacher in the room, a chart on the screen, and a correction before the session ends. If you live in another emirate, the{" "}
+              <Link href="/forex-training-academy-uae">UAE-wide training page</Link> explains the online seat.
+            </p>
+            <p className="primary-page-link">
+              The academy is <Link href="/">Equity Fin Academy, forex academy in Dubai</Link>. Enrol on the{" "}
+              <Link href="/courses">forex course and forex classes in Dubai</Link>.
             </p>
             <BookDemoWhatsApp message="Hi Gopi, I was on the forex training academy Dubai page (/forex-training-academy-dubai) at Equity Fin Academy and would like to book a free demo class." />
             <div className="topics-row" style={{ marginTop: 22 }}>

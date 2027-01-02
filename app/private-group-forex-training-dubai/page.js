@@ -20,11 +20,11 @@ import { VIDEOS } from "../lib/videos";
 const path = "/private-group-forex-training-dubai";
 
 export const metadata = pageMetadata({
-  title: "Private & Group Forex Training Dubai | Equity Fin Academy",
+  title: "Private vs Group Forex Classes in Dubai",
   description:
-    "Private one-to-one forex classes and group classes in Dubai, plus live online study across the UAE. Live trading sessions. Training from AED 2,000.",
+    "Compare private one-to-one forex lessons with a small group class in Dubai. Same mentor, different room. Enrol on the forex course page.",
   keywords:
-    "private forex training Dubai, one to one forex classes Dubai, personal forex coaching UAE, group forex training classes Dubai, live trading sessions Dubai, forex classes near me Dubai",
+    "private vs group forex classes Dubai, one to one forex classes Dubai, group forex classes Dubai, class format Dubai",
   path,
 });
 
@@ -53,12 +53,12 @@ export default function PrivateGroupForexTrainingPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Private and Group Forex Training", path },
+          { name: "Private vs Group Forex Classes in Dubai", path },
         ])}
       />
       <JsonLd
         data={webPageSchema({
-          name: "Private and Group Forex Training in Dubai",
+          name: "Private vs Group Forex Classes in Dubai",
           description:
             "Private one-to-one forex classes and group forex classes in Dubai, UAE, with Gopi Chandran. Training from AED 2,000.",
           path,
@@ -80,14 +80,17 @@ export default function PrivateGroupForexTrainingPage() {
               <span className="current">Private and Group Training</span>
             </nav>
             <span className="eyebrow">CLASS FORMAT · DUBAI, UAE</span>
-            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "16ch" }}>
-              Private one-to-one lessons and group forex classes in Dubai.
+            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
+              Private or group forex classes in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "66ch" }}>
-              Equity Fin Academy offers both. Private one-to-one forex classes in Dubai and group forex classes in
-              Dubai are taught by <Link href="/gopi-chandran">Gopi Chandran</Link>. A private hour is a booked lesson
-              on your chart. A group class follows the shared syllabus. Both include live trading sessions in Dubai,
-              UAE, or online across the UAE. Training starts from AED 2,000.
+              This page compares the two rooms. A private hour is a booked lesson on your chart. A group class follows
+              the shared syllabus. Both are taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in Dubai, UAE,
+              or online across the UAE.
+            </p>
+            <p className="primary-page-link">
+              Enrol on the <Link href="/courses">forex course and forex classes in Dubai</Link>. The academy is{" "}
+              <Link href="/">Equity Fin Academy</Link>.
             </p>
           </div>
         </section>

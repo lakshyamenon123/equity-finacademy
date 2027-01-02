@@ -8,7 +8,6 @@ import MentorTrust from "../components/MentorTrust";
 import TradingPathGuide from "../components/TradingPathGuide";
 import SyllabusRequest from "../components/SyllabusRequest";
 import ClosingCtaFaq from "../components/ClosingCtaFaq";
-import OpenChatLink from "../components/OpenChatLink";
 import { advancedTopics, basicTopics } from "../lib/curriculum";
 import { pageMetadata } from "../lib/seo";
 import RelatedTraining from "../components/RelatedTraining";
@@ -16,19 +15,19 @@ import FaqList from "../components/FaqList";
 import { breadcrumbSchema, courseSchemas, faqPageSchema, localAcademySchema, personSchema, webPageSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
 import { ADVANCED_COURSE, BASIC_COURSE, contactCourseHref } from "../lib/courseChoice";
-import { STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
-import PageLeadCta from "../components/PageLeadCta";
+import OfferFacts from "../components/OfferFacts";
 
-const coursesTitle = "Forex Course Dubai | Private 1:1 and Group";
+const coursesTitle = "Forex Course Dubai | Forex Classes and Trading Course";
 const coursesDescription =
-  "Forex course in Dubai with mentor Gopi Chandran. Private one-to-one or a small group, in person or online. Book a 1-to-1 meeting. Training from AED 2,000.";
+  "Forex course in Dubai, including forex classes and a forex trading course with Gopi Chandran. Private 1-to-1 or a small group, in person or online. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Dubai | Private 1-to-1 with Gopi Chandran",
+  title: "Forex Course Dubai | Forex Classes and Trading Course",
   description: coursesDescription,
   keywords:
-    "forex course Dubai, forex trading courses in Dubai, forex education UAE, private forex classes Dubai, group forex classes Dubai, stock trading classes near me Dubai, investing classes near me Dubai",
+    "forex course Dubai, forex classes Dubai, forex trading course Dubai, forex trading courses in Dubai, private forex classes Dubai, group forex classes Dubai",
   path: "/courses",
 });
 
@@ -93,7 +92,7 @@ export default function CoursesPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Courses", path: "/courses" },
+          { name: "Forex Course and Forex Classes in Dubai", path: "/courses" },
         ])}
       />
       <JsonLd data={courseSchemas()} />
@@ -111,23 +110,14 @@ export default function CoursesPage() {
               </nav>
               <span className="eyebrow">CURRICULUM</span>
               <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3rem)", maxWidth: "18ch" }}>
-                Forex trading courses in Dubai
+                Forex course and forex classes in Dubai
               </h1>
               <p style={{ maxWidth: "46ch", marginTop: 18 }}>
-                A forex trading course in Dubai at Equity Fin Academy is taught by{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>. Book a free demo class. Private one-to-one or small
-                group classes, in Dubai or online. Courses from AED 2,000, with the programme tailored to your
-                experience, schedule and goals.
+                This is the forex course, forex classes, and forex trading course page at Equity Fin Academy.{" "}
+                <Link href="/gopi-chandran">Gopi Chandran</Link> teaches. Private one-to-one or a small group, in
+                Dubai or online. From AED 2,000.
               </p>
-              <PageLeadCta
-                path="/courses"
-                pageName="the courses page"
-                message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
-              />
-              <BookDemoWhatsApp message="Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class." />
-              <p style={{ maxWidth: "46ch", marginTop: 8 }}>
-                Private 1:1 and group forex training starts from AED 2,000. A demo class is free. WhatsApp +971 55 904 7030.
-              </p>
+              <OfferFacts kind="course" path="/courses" />
               <MentorTrust />
             </div>
             <div className="info-card offer-card">
@@ -139,83 +129,17 @@ export default function CoursesPage() {
         <section className="tight">
           <div className="container">
             <p style={{ maxWidth: "66ch", marginTop: 0 }}>
-              Two live tracks for a group class or a private lesson, in Dubai, UAE, and online across the UAE. Start at the level that matches the chart you can already read. Practical sessions run on a regulated broker. The academy is open 7 days a week and rated 5.0 on Google from 30+ reviews. Compare the rooms on{" "}
-              <Link href="/private-group-forex-training-dubai">private and group forex training</Link>. Gold, indices, and stocks on the same platform are the{" "}
-              <Link href="/stock-market-course-dubai">stock market course</Link>. A map search that mixes those subjects is explained in{" "}
-              <Link href="/blog-investing-classes-near-me-dubai">investing classes near me in Dubai</Link>.
+              Two live tracks, taught in Dubai, UAE, and online across the UAE. Start at the level that matches the
+              chart you can already read. Compare the rooms on{" "}
+              <Link href="/private-group-forex-training-dubai">private versus group forex classes</Link>. Weekend or
+              evening hours are on{" "}
+              <Link href="/weekend-forex-classes-dubai">weekend and evening forex classes</Link>. Online study from
+              another emirate is the{" "}
+              <Link href="/online-forex-course-uae">online forex course for UAE learners</Link>. How to choose a
+              course is the{" "}
+              <Link href="/best-forex-course-dubai">forex course checklist</Link>. The academy itself is{" "}
+              <Link href="/">Equity Fin Academy</Link>.
             </p>
-            <p style={{ maxWidth: "66ch" }}>
-              If you searched for forex trading courses in Dubai, or trading classes in Dubai, this page is the topic order. People comparing from Abu Dhabi, including a search for the best forex trading course in Abu Dhabi, start from the{" "}
-              <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>: the classroom is in Dubai, or the hour is online. A share, an index, or gold on the same platform is the{" "}
-              <Link href="/stock-market-course-dubai">stock market course in Dubai</Link>. Which dirhams a private hour may see is{" "}
-              <Link href="/blog-personal-capital-map-before-forex-dubai">a personal capital map</Link>. When those numbers cannot be said in a group, the room is{" "}
-              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private rather than group</Link>. How the formats and the fee quote compare is in{" "}
-              <Link href="/blog-trading-classes-dubai-formats-fees">trading classes in Dubai: formats and fees</Link>. What a fuller programme should contain before you pay is in{" "}
-              <Link href="/blog-premium-forex-programme-dubai">what a premium forex programme in Dubai should include</Link>. Read <Link href="/blog-currency-pairs-uae">how a pair is quoted</Link>, <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin on MT5</Link>, and <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link> before the first ticket. A month that books a private hour and a group seat is <Link href="/blog-private-and-group-forex-classes-dubai">how to use both</Link>. The choice between them is <Link href="/blog-private-vs-group-forex-classes-dubai">private versus group</Link>. The first month in the city is{" "}
-              <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link>. What the fee includes is on{" "}
-              <Link href="/pricing">pricing</Link>. The city page is{" "}
-              <Link href="/forex-academy-in-dubai">forex courses in Dubai</Link>.
-              Executives choosing a teacher can read{" "}
-              <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>.
-              An executive forex course, written as a private syllabus rather than a 2027 calendar, is{" "}
-              <Link href="/blog-executive-forex-course-dubai-private-syllabus">the executive forex course in Dubai</Link>.
-              Investing classes for a professional who already holds a portfolio are{" "}
-              <Link href="/blog-investing-classes-dubai-professionals">investing classes in Dubai for professionals</Link>.
-              Investors comparing private and group study can read{" "}
-              <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
-              The agenda of one private sitting is{" "}
-              <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>.
-              When a balance cannot be said in a group, read{" "}
-              <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>.
-              Currency an Abu Dhabi professional may already live with is{" "}
-              <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
-              If the chart is already gold, the mentor questions are in{" "}
-              <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>.
-              Executives comparing academies can read{" "}
-              <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
-              The fee guide for a private hour beside a group seat is{" "}
-              <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
-              Private one-to-one training for DIFC and business leaders is{" "}
-              <Link href="/blog-private-one-to-one-forex-training-difc-dubai">private 1:1 forex training in Dubai</Link>.
-              The walkthrough from a free demo to a live ticket is{" "}
-              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>.
-              One-to-one forex coaching in the UAE, written as a personal trainer plan, is{" "}
-              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">how a personal forex trainer runs a private hour</Link>.
-              A first-month plan for a forex trading course across the UAE is{" "}
-              <Link href="/blog-forex-trading-course-uae-professionals">a forex trading course for UAE professionals</Link>.
-              A practical evaluation guide is{" "}
-              <Link href="/blog-best-forex-mentor-dubai-how-to-choose">how to choose the best forex mentor in Dubai</Link>.
-              Private coaching for DIFC and Business Bay professionals is{" "}
-              <Link href="/blog-private-forex-coaching-difc-business-bay-professionals">a disciplined trading routine for those districts</Link>.
-              A 2027 plan for a forex course in Dubai is{" "}
-              <Link href="/blog-executive-forex-course-dubai-2027-guide">the executive forex course Dubai 2027 guide</Link>.
-              How UAE professionals evaluate the mentor is{" "}
-              <Link href="/blog-best-forex-mentor-dubai-gopi-chandran-mentorship-guide">the best forex mentor in Dubai mentorship guide</Link>.
-              Yesterday&apos;s executive comparison is{" "}
-              <Link href="/blog-best-forex-training-academy-uae-executive-guide">the best forex training academy in the UAE</Link>.
-            </p>
-            <p style={{ maxWidth: "66ch" }}>
-              <Link href="/blog-forex-mentorship-vs-self-study-dubai">Mentorship, self-study, and a live online course</Link> are three different jobs. <Link href="/blog-forex-expats-uae-residency-banking">Forex for expats in the UAE</Link> keeps a visa question and a bank question off the chart. Two notes help before you choose the hour. <Link href="/blog-forex-chart-timeframes-dubai">Which chart timeframe to open</Link> is the button to have ready. <Link href="/blog-mt5-order-ticket-dubai">The MT5 order ticket</Link> names the fields a live hour will point at. After a few demo fills, <Link href="/blog-forex-performance-review-dubai">a weekly performance review</Link> is how a busy week looks at those rows. Choose the first hour before you ask for a price. A shared evening after a UAE workday is{" "}
-              <Link href="/blog-evening-group-forex-classes-dubai">evening group classes on Gulf Standard Time</Link>. A private hour on your own chart is{" "}
-              <Link href="/blog-first-private-forex-lesson-dubai">what to bring and ask in a first private lesson</Link>. The catalogue of notes is the <Link href="/blog">blog</Link>. Abu Dhabi students start with the{" "}
-              <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link>. The advanced vocabulary, after you can mark a swing, is{" "}
-              <Link href="/blog-smart-money-concepts">smart money concepts</Link>. Professionals in Abu Dhabi who want a private mentor, rather than a note about the drive, can read <Link href="/blog-private-forex-mentorship-abu-dhabi">private forex mentorship in Abu Dhabi</Link>. The exposure they may already have, before a trading account, is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>. Doctors, engineers, and bankers with a rota can read <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for those careers</Link>. A private hour once a fortnight is <Link href="/blog-private-one-to-one-forex-training-dubai">private one-to-one forex training in Dubai</Link>. The agenda of one sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what a private mentorship hour contains</Link>. Questions for one private mentor are in <Link href="/blog-evaluate-private-forex-mentor-dubai">how to evaluate a private forex mentor in Dubai</Link>. The sheet for two calls is <Link href="/blog-compare-one-to-one-forex-mentors-dubai">how to compare mentors on a first call</Link>. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. An executive who already holds capital should read <Link href="/blog-premium-executive-forex-mentorship-dubai">the mentorship brief</Link> before the first paid hour. Google reviews stay on Google. The <Link href="/success-stories">reviews page</Link> explains the 5.0 listing. The message itself is <Link href="/contact">contact</Link>. The booking rules are on the <Link href="/terms">terms page</Link>.
-            </p>
-            <div className="cta-row">
-              <Link href="/book-meeting" className="btn btn-primary">
-                Book a 1-to-1 meeting with the mentor
-              </Link>
-              <Link href="/free-demo" className="btn btn-outline">
-                Free demo class
-              </Link>
-              <a href={whatsappHref("Hi, I was on the courses page (/courses) at Equity Fin Academy and would like to book a free demo class.")} className="btn btn-outline" target="_blank" rel="noopener noreferrer" data-wa-label="Book your free demo on WhatsApp">
-                WhatsApp +971 55 904 7030
-              </a>
-              <a href="tel:+971559047030" className="btn btn-outline">
-                Call +971 55 904 7030
-              </a>
-              <OpenChatLink className="btn btn-outline">Enquire</OpenChatLink>
-            </div>
           </div>
         </section>
 

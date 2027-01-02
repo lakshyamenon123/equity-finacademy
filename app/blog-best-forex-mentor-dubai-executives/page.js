@@ -100,7 +100,7 @@ export default function BestForexMentorExecutivesPost() {
               <p>
                 This note is that test. It is written for private one-to-one forex classes and for executive forex coaching in the UAE. It is not a ranking of schools. The checklist for the academy itself is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The mentor this site describes is{" "}
-                <Link href="/gopi-chandran">Gopi Chandran</Link>, founder of Equity Fin Academy. He teaches in Dubai, UAE, and live online across the UAE. Training starts from AED 2,000. A demo class is free.
+                <Link href="/gopi-chandran">Gopi Chandran</Link>, founder of Equity Fin Academy. He teaches in Dubai, UAE, and live online across the UAE. The mentor page is the <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>. Training starts from AED 2,000. A demo class is free.
               </p>
 
               <h2>What to look for in a live-trading mentor</h2>

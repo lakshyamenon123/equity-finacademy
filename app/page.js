@@ -20,11 +20,11 @@ import BookDemoWhatsApp from "./components/BookDemoWhatsApp";
 import MentorMeetingCta from "./components/MentorMeetingCta";
 
 export const metadata = pageMetadata({
-  title: "Forex Trading Academy in Dubai | Private 1-to-1 Mentorship",
+  title: "Forex Academy Dubai | Equity Fin Academy",
   description:
-    "Forex trading academy in Dubai, UAE, with mentor Gopi Chandran. Book a 1-to-1 meeting for private mentorship, or a free demo. Training from AED 2,000.",
+    "Equity Fin Academy is a forex academy in Dubai, UAE, led by mentor Gopi Chandran. Private 1-to-1 mentorship and group classes. Book a meeting or a free demo.",
   keywords:
-    "forex training academy Dubai, forex training academy UAE, forex trading courses in Dubai, forex courses in Dubai, investing classes near me Dubai, dubai trading courses, forex education UAE",
+    "forex academy Dubai, Equity Fin Academy, forex academy in Dubai, forex training academy Dubai, forex education UAE",
   path: "/",
 });
 
@@ -39,9 +39,9 @@ export default function HomePage() {
       </head>
       <JsonLd
         data={webPageSchema({
-          name: "Forex Trading Academy in Dubai",
+          name: "Forex Academy Dubai | Equity Fin Academy",
           description:
-            "Equity Fin Academy is a forex training academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
+            "Equity Fin Academy is a forex academy in Dubai, UAE, founded and led by Gopi Chandran. Private one-to-one and group classes. Training from AED 2,000.",
           path: "/",
           dateModified: "2027-01-01",
         })}
@@ -56,7 +56,7 @@ export default function HomePage() {
           <div className="container hero-layout">
             <div className="hero-copy">
               <span className="eyebrow">Private mentorship · Dubai, UAE</span>
-              <h1 className="hero-display">Forex Trading Academy in Dubai</h1>
+              <h1 className="hero-display">Forex Academy in Dubai</h1>
               <p className="hero-sub">
                 Book a 1-to-1 meeting with mentor Gopi Chandran, or a free demo class. Chat on WhatsApp first. If the
                 meeting is online, Gopi sends the Meet link himself after you confirm genuine interest. Private
@@ -141,7 +141,7 @@ export default function HomePage() {
               mentor in Dubai, the teacher here is <Link href="/gopi-chandran">Gopi Chandran</Link>. The two tracks are
               on <Link href="/courses">forex courses in Dubai</Link>. Private and group seats are on{" "}
               <Link href="/private-group-forex-training-dubai">private and group forex classes</Link>. The mentor page
-              is <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>.
+              is <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>.
             </p>
           </div>
         </section>
@@ -615,11 +615,11 @@ export default function HomePage() {
               <Link href="/blog-choose-forex-mentor-dubai" className="topic-chip">Choose a forex mentor</Link>
               <Link href="/blog-forex-chart-timeframes-dubai" className="topic-chip">Chart timeframes for class</Link>
               <Link href="/blog-mt5-order-ticket-dubai" className="topic-chip">MT5 order ticket</Link>
-              <Link href="/forex-training-academy-dubai" className="topic-chip">forex academy Dubai</Link>
-              <Link href="/courses" className="topic-chip">forex trading courses in Dubai</Link>
-              <Link href="/forex-training-academy-uae" className="topic-chip">forex course UAE</Link>
-              <Link href="/forex-academy-in-dubai" className="topic-chip">Forex Academy in Dubai</Link>
-              <Link href="/best-forex-course-dubai" className="topic-chip">Best Forex Course in Dubai</Link>
+              <Link href="/forex-training-academy-dubai" className="topic-chip">In-person training in Dubai</Link>
+              <Link href="/courses" className="topic-chip">forex course and forex classes in Dubai</Link>
+              <Link href="/forex-training-academy-uae" className="topic-chip">Forex training across the UAE</Link>
+              <Link href="/forex-academy-in-dubai" className="topic-chip">Learning forex in Dubai</Link>
+              <Link href="/best-forex-course-dubai" className="topic-chip">How to choose a forex course</Link>
               <Link href="/private-group-forex-training-dubai" className="topic-chip">Private and Group Classes</Link>
               <Link href="/blog-forex-course-dubai-beginners" className="topic-chip">Beginner Course: What to Expect</Link>
               <Link href="/blog-private-vs-group-forex-classes-dubai" className="topic-chip">Private vs Group Classes</Link>
@@ -636,6 +636,7 @@ export default function HomePage() {
               <Link href="/blog-one-to-one-forex-classes-dubai" className="topic-chip">Prepare for a one-to-one class</Link>
               <Link href="/stock-market-course-dubai" className="topic-chip">Stock Market Course Dubai</Link>
               <Link href="/forex-course-fees-dubai" className="topic-chip">Forex Course Fees Dubai</Link>
+              <Link href="/private-forex-mentor-dubai" className="topic-chip">Forex mentor in Dubai</Link>
               <Link href="/forex-mentorship-dubai" className="topic-chip">Forex Mentorship Dubai</Link>
               <Link href="/smc-ict-trading-course-dubai" className="topic-chip">SMC and ICT Course</Link>
               <Link href="/weekend-forex-classes-dubai" className="topic-chip">Weekend Forex Classes</Link>

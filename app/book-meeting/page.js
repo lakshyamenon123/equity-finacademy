@@ -26,7 +26,7 @@ export const metadata = pageMetadata({
 export default function BookMeetingPage() {
   return (
     <>
-      <JsonLd data={webPageSchema({ name: title, description, path, dateModified: "2027-01-01" })} />
+      <JsonLd data={webPageSchema({ name: title, description, path, dateModified: "2027-01-02" })} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -37,8 +37,11 @@ export default function BookMeetingPage() {
       <Header active="book-meeting" />
       <main>
         <section className="tight page-intro">
-          <div className="container offer-grid">
-            <div>
+          <div className="container offer-grid offer-grid-book">
+            <div className="info-card offer-card">
+              <BookingSwitch id="book-meeting" defaultOffer="meet" showTrust={false} />
+            </div>
+            <div className="offer-copy">
               <nav className="breadcrumb" aria-label="Breadcrumb">
                 <Link href="/">Home</Link>
                 <span className="sep">/</span>
@@ -49,14 +52,8 @@ export default function BookMeetingPage() {
                 Book a 1-to-1 meeting with the mentor
               </h1>
               <p style={{ maxWidth: "52ch", marginTop: 18 }}>
-                Serious UAE adults who want private one-to-one mentorship start here. Name, WhatsApp number, a day, and
-                a Dubai time. Choose an online meeting or a private in-person hour in Dubai. Chat on WhatsApp +971 55
-                904 7030 and confirm genuine interest. If the meeting is online, Gopi Chandran then sends the Google
-                Meet link himself on WhatsApp. This website does not generate or display a Meet link.
-              </p>
-              <p style={{ maxWidth: "52ch" }}>
-                The academy is open 7 days a week, including 1 January 2027. Training, if you continue, starts from AED
-                2,000. The demo class is free.
+                Send the form, then chat on WhatsApp. If online, Gopi sends the Meet link himself. This site never shows
+                an auto-generated Meet link.
               </p>
               <MentorTrust />
               <p style={{ marginTop: 18 }}>
@@ -74,12 +71,9 @@ export default function BookMeetingPage() {
               </p>
               <p>
                 Private one-to-one mentorship in Dubai is described on{" "}
-                <Link href="/private-forex-mentor-dubai">the private forex mentor page</Link>. The mentor is{" "}
+                <Link href="/private-forex-mentor-dubai">the forex mentor in Dubai page</Link>. The mentor is{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link>.
               </p>
-            </div>
-            <div className="info-card offer-card">
-              <BookingSwitch id="book-meeting" defaultOffer="meet" showTrust={false} />
             </div>
           </div>
         </section>

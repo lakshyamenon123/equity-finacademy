@@ -18,11 +18,11 @@ const whatsapp = whatsappHref(
 );
 
 export const metadata = pageMetadata({
-  title: "Best Forex Mentor in Dubai: How to Judge | Gopi Chandran",
+  title: "What Forex Mentorship Means in Dubai | Coaching Relationship",
   description:
-    "How to judge the best forex mentor in Dubai. Gopi Chandran teaches private 1:1 and group classes at Equity Fin Academy, in Dubai or online. Free demo. From AED 2,000.",
+    "What forex mentorship means in Dubai: a private hour, a group track, and WhatsApp after the advanced course. Book the mentor on the private forex mentor page.",
   keywords:
-    "forex mentorship dubai, trading coach dubai, forex coach Dubai, forex mentor UAE, live mentorship Dubai, private forex coach Dubai, Equity Fin Academy mentor",
+    "forex mentorship dubai, trading coach dubai, forex coach Dubai, live mentorship Dubai, Equity Fin Academy mentor",
   path,
 });
 
@@ -52,7 +52,7 @@ const pageFaq = [
     text: "Gopi Chandran, founder and lead mentor of Equity Fin Academy in Dubai, UAE. A private hour is one student, one chart, and a live session on MetaTrader 5, in Dubai or online across the UAE. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 2,000. The demo class is free. WhatsApp +971 55 904 7030.",
   },
   {
-    q: "How do I judge the best forex mentor in Dubai?",
+    q: "How do I judge a forex mentor in Dubai before I book?",
     text: "Judge whether you will sit with a named person, whether private one-to-one and a group are both real bookings, whether the hour is a live chart on MetaTrader 5, whether the time can move for a working week, and whether a free demo exists before a fee. At Equity Fin Academy that person is Gopi Chandran, founder and lead mentor. He holds a UAE trading licence. He worked in financial institutions, and now trades full time and teaches students. Training starts from AED 2,000. The demo class is free. Classes are in Dubai, UAE, and online across the UAE.",
   },
 ];
@@ -63,14 +63,14 @@ export default function ForexMentorshipDubaiPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Mentorship in Dubai", path },
+          { name: "What Forex Mentorship Means in Dubai", path },
         ])}
       />
       <JsonLd
         data={webPageSchema({
-          name: "Forex Mentorship in Dubai",
+          name: "What Forex Mentorship Means in Dubai",
           description:
-            "Gopi Chandran is the forex mentor at Equity Fin Academy in Dubai, UAE. Private one-to-one and group classes. Training from AED 2,000.",
+            "Forex mentorship in Dubai at Equity Fin Academy: a private hour, a group track, and support after the advanced course.",
           path,
           dateModified: "2026-12-24",
         })}
@@ -85,14 +85,18 @@ export default function ForexMentorshipDubaiPage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Forex Mentorship in Dubai</span>
+              <span className="current">What Forex Mentorship Means</span>
             </nav>
             <span className="eyebrow">DUBAI · TRADING COACH · LIVE MENTORSHIP</span>
-            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "16ch" }}>
-              Forex Mentorship in Dubai
+            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
+              What forex mentorship means in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
-              Forex mentorship in Dubai, at this academy, means a trading coach who will look at your chart and say what was early. The coach is <Link href="/gopi-chandran">Gopi Chandran</Link>, founder and lead mentor of Equity Fin Academy. He has financial-institution experience, trades full time, and is a UAE-licensed mentor. This page is about that coaching. The comparison of a private hour and a group cohort lives on a different page, so you are not reading the same article twice.
+              Mentorship here is the coaching relationship: a private hour, a group track, or WhatsApp after the advanced course. The coach is <Link href="/gopi-chandran">Gopi Chandran</Link>. He has financial-institution experience, trades full time, and is a UAE-licensed mentor.
+            </p>
+            <p className="primary-page-link">
+              To book the teacher, go to the{" "}
+              <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <span className="topic-chip">Trading coach in Dubai</span>
@@ -231,9 +235,10 @@ export default function ForexMentorshipDubaiPage() {
               If the chart is already gold, the questions for that symbol are in <Link href="/blog-choose-forex-mentor-gold-xauusd-dubai">how to choose a forex mentor in Dubai for gold</Link>. If you want January to March 2027 written as a quarter rather than as one sitting, read <Link href="/blog-q1-2027-forex-learning-roadmap-dubai-executives">a Q1 2027 roadmap for Dubai executives</Link>. The file those hours write into is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. Currency an Abu Dhabi professional may already live with, before any of this is a trading account, is <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure for Abu Dhabi professionals</Link>.
             </p>
 
-            <h2>How to judge the best forex mentor in Dubai</h2>
+            <h2>How to judge a forex mentor before you book</h2>
             <p>
-              A search for the best forex mentor in Dubai is a comparison of access, not a trophy. Write five lines before you pay anyone, including this academy. If a line stays blank, you are still reading a brand.
+              Judging a mentor is a comparison of access, not a trophy. Write five lines before you pay anyone, including this academy. If a line stays blank, you are still reading a brand. The booking page for that person is the{" "}
+              <Link href="/private-forex-mentor-dubai">private forex mentor in Dubai</Link>.
             </p>
             <ol className="guide-list">
               <li>

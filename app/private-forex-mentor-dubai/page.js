@@ -8,7 +8,7 @@ import MentorMeetingCta from "../components/MentorMeetingCta";
 import YouTubeSection from "../components/YouTubeSection";
 import RelatedTraining from "../components/RelatedTraining";
 import Link from "next/link";
-import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import OfferFacts from "../components/OfferFacts";
 import { pageMetadata } from "../lib/seo";
 import {
   breadcrumbSchema,
@@ -18,18 +18,17 @@ import {
   webPageSchema,
 } from "../lib/schema";
 import { ENGLISH_VIDEOS, VIDEOS } from "../lib/videos";
-import { whatsappHref } from "../lib/whatsapp";
 
 const path = "/private-forex-mentor-dubai";
-const title = "Private Forex Mentor in Dubai | One-to-One with Gopi Chandran";
+const title = "Forex Mentor Dubai | Best Forex Mentor, Private 1-to-1";
 const description =
-  "Private forex mentor in Dubai for serious UAE adults. One-to-one mentorship with Gopi Chandran at Equity Fin Academy, in Dubai or online. Book a 1-to-1 meeting. From AED 2,000.";
+  "Forex mentor in Dubai and private forex mentor for UAE adults. One-to-one coaching with Gopi Chandran at Equity Fin Academy, in Dubai or online. Book a 1-to-1 meeting.";
 
 export const metadata = pageMetadata({
-  title: "Private Forex Mentor Dubai | One-to-One Coaching UAE",
+  title,
   description,
   keywords:
-    "private forex mentor Dubai, one to one forex coaching UAE, personal forex trainer Dubai, forex mentorship online UAE, 1 on 1 trading coach Dubai, Gopi Chandran",
+    "forex mentor Dubai, best forex mentor in Dubai, private forex mentor Dubai, one to one forex coaching UAE, Gopi Chandran",
   path,
 });
 
@@ -94,33 +93,15 @@ export default function PrivateForexMentorDubaiPage() {
               </nav>
               <span className="eyebrow">PRIVATE 1-TO-1 · DUBAI, UAE</span>
               <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-                Private forex mentor in Dubai
+                Best forex mentor in Dubai
               </h1>
               <p className="hero-sub" style={{ marginTop: 18, maxWidth: "62ch" }}>
-                Serious UAE adults who want one-to-one forex coaching sit with a named mentor, on their own chart.
-                At Equity Fin Academy that mentor is <Link href="/gopi-chandran">Gopi Chandran</Link>. He has
-                experience in financial institutions, now trades full time, and is a UAE-licensed mentor. Classes
-                are in person in Dubai, UAE, or online across the UAE.
+                This is the forex mentor page for Dubai. At Equity Fin Academy the private forex mentor is{" "}
+                <Link href="/gopi-chandran">Gopi Chandran</Link>. He has financial-institution experience, trades
+                full time, and is a UAE-licensed mentor. Sessions are in person in Dubai, UAE, or online across the
+                UAE.
               </p>
-              <div className="cta-row" style={{ marginTop: 18 }}>
-                <MentorMeetingCta />
-                <a
-                  className="btn btn-outline"
-                  href={whatsappHref(
-                    "Hi Gopi, I was on the private forex mentor Dubai page (/private-forex-mentor-dubai) and would like to book a 1-to-1 meeting with the mentor."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  WhatsApp +971 55 904 7030
-                </a>
-              </div>
-              <BookDemoWhatsApp message="Hi Gopi, I was on the private forex mentor Dubai page (/private-forex-mentor-dubai) and would like to book a free demo class." />
-              <p className="hero-sub" style={{ marginTop: 8, maxWidth: "62ch" }}>
-                Training starts from AED 2,000. The demo class is free. The academy is open 7 days a week,
-                including 1 January 2027. More than 2,000 students have trained here. The academy is rated 5.0 on
-                Google.
-              </p>
+              <OfferFacts kind="mentor" path={path} />
               <MentorTrust />
             </div>
             <div className="info-card offer-card">
@@ -131,18 +112,11 @@ export default function PrivateForexMentorDubaiPage() {
 
         <section className="tight">
           <div className="container prose-block">
-            <h2>What a private forex mentor in Dubai actually does</h2>
+            <h2>What a forex mentor in Dubai actually does</h2>
             <p>
-              A search for a private forex mentor Dubai, a personal forex trainer Dubai, or a 1-on-1 trading coach
-              Dubai is usually a search for a person who will look at one chart and correct one decision. It is
-              not a search for a larger classroom. The hour belongs to one student. The mentor watches the level
-              that was marked, the order that is about to be placed, and the sentence the student can write
-              afterwards.
-            </p>
-            <p>
-              Gopi Chandran teaches that hour at Equity Fin Academy. He hosts the YouTube channel Equity Global.
-              Public recordings are a preview. The live hour is booked separately. A search for Gopi Chandran
-              forex refers to this mentor and this academy in Dubai, UAE.
+              A forex mentor looks at one chart and corrects one decision. The hour belongs to one student. The
+              course tracks themselves are on the <Link href="/courses">forex course page</Link>. The academy is{" "}
+              <Link href="/">Equity Fin Academy</Link>.
             </p>
 
             <h2>Who this page is for</h2>

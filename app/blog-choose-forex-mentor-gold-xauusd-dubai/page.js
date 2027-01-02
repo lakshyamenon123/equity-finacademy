@@ -114,7 +114,8 @@ export default function ChooseForexMentorGoldPost() {
                 The longer school comparison, written for the academy rather than for the metal, is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>. The
                 coaching relationship around the room is{" "}
-                <Link href="/forex-mentorship-dubai">forex mentorship in Dubai</Link>. An executive comparison of
+                <Link href="/forex-mentorship-dubai">what forex mentorship means in Dubai</Link>. The teacher page is the{" "}
+                <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>. An executive comparison of
                 private 1:1 mentor access and a large-group classroom is{" "}
                 <Link href="/blog-best-forex-academy-dubai-executive-checklist">
                   an executive checklist for the best forex academy in Dubai

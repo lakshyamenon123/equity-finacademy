@@ -100,6 +100,7 @@ export default function BestForexMentorDubaiDemoScriptPost() {
                 founder and lead mentor in Dubai, UAE. He has experience in financial institutions, now
                 trades full time, and is a UAE-licensed mentor. He hosts Equity Global on YouTube. A{" "}
                 <Link href="/free-demo">free demo class</Link> is the sitting this script is written for.
+                Book that teacher on the <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link> page.
                 Training starts from AED 2,000. WhatsApp +971 55 904 7030.
               </p>
 

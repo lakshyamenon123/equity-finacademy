@@ -104,7 +104,8 @@ export default function BestForexMentorHowToChoosePost() {
                 school checklist is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The mentor this
                 site describes is <Link href="/gopi-chandran">Gopi Chandran</Link>, founder of Equity Fin Academy. The
-                two tracks are on the <Link href="/courses">courses page</Link>. To enquire, use{" "}
+                two tracks are on the <Link href="/courses">courses page</Link>. The booking page for that teacher is
+                the <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>. To enquire, use{" "}
                 <Link href="/contact">contact</Link>. Training starts from AED 2,000. A demo class is free.
               </p>
 

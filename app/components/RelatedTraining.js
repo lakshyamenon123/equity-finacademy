@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const LINKS = [
-  { href: "/private-forex-mentor-dubai", label: "Private forex mentor in Dubai" },
+  { href: "/private-forex-mentor-dubai", label: "Forex mentor in Dubai" },
   { href: "/blog-private-forex-mentor-dubai-one-to-one-meeting", label: "Private mentor: 1-to-1 meeting" },
   { href: "/blog-forex-trading-course-dubai-serious-adults", label: "Forex trading course for serious adults" },
   { href: "/blog-january-2027-first-forex-class-dubai", label: "January 2027 first forex class in Dubai" },
@@ -69,8 +69,8 @@ const LINKS = [
   { href: "/blog-stock-market-course-dubai-first-weeks", label: "Stock market course: first weeks" },
   { href: "/forex-training-academy-dubai", label: "Forex training academy Dubai" },
   { href: "/forex-training-academy-uae", label: "Forex training academy UAE" },
-  { href: "/forex-academy-in-dubai", label: "Forex academy in Dubai" },
-  { href: "/best-forex-course-dubai", label: "Best forex course in Dubai" },
+  { href: "/forex-academy-in-dubai", label: "Learning forex in Dubai" },
+  { href: "/best-forex-course-dubai", label: "How to choose a forex course" },
   { href: "/stock-market-course-dubai", label: "Stock market course in Dubai" },
   { href: "/forex-course-fees-dubai", label: "Forex course fees in Dubai" },
   { href: "/forex-mentorship-dubai", label: "Forex mentorship in Dubai" },
