@@ -16,11 +16,11 @@ const path = "/forex-training-academy-uae";
 const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
 
 export const metadata = pageMetadata({
-  title: "Forex Training Academy UAE | Free Demo",
+  title: "Forex Training Across the UAE | Online from Every Emirate",
   description:
-    "Forex training academy in the UAE, led by Gopi Chandran. Private 1:1 or a group in Dubai or online. Book your free demo on WhatsApp. Training from AED 2,000.",
+    "UAE-wide forex training from Equity Fin Academy. Same mentor and tracks, online from Abu Dhabi, Sharjah, and other emirates, or in person in Dubai.",
   keywords:
-    "forex training academy UAE, forex course UAE, forex academy UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah",
+    "forex training UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah, forex classes other emirates",
   path,
 });
 
@@ -76,9 +76,9 @@ export default function ForexTrainingAcademyUaePage() {
     <>
       <JsonLd
         data={webPageSchema({
-          name: "Forex Training Academy in the UAE",
+          name: "Forex Training Across the UAE",
           description:
-            "Forex training academy in the UAE, led by Gopi Chandran. Private 1:1 or a group in Dubai or online. Book your free demo on WhatsApp. Training from AED 2,000.",
+            "UAE-wide forex training from Equity Fin Academy. Same mentor and tracks, online from every emirate, or in person in Dubai.",
           path,
           dateModified: "2026-12-29",
         })}
@@ -88,7 +88,7 @@ export default function ForexTrainingAcademyUaePage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Training Academy in the UAE", path },
+          { name: "Forex Training Across the UAE", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -99,14 +99,18 @@ export default function ForexTrainingAcademyUaePage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Forex Training Academy in the UAE</span>
+              <span className="current">Forex Training Across the UAE</span>
             </nav>
-            <span className="eyebrow">UAE · DUBAI CLASSROOM AND ONLINE</span>
+            <span className="eyebrow">UAE · EVERY EMIRATE</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              Forex Training Academy in the UAE
+              Forex training across the UAE, online or in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "66ch" }}>
-              Equity Fin Academy is a forex training academy in the UAE for students who cannot treat Dubai traffic as part of the syllabus. The same private lessons and group classes run online across the emirates, and in person in Dubai when you want the room. Live trading sessions are included either way.
+              This page is the UAE-wide offer. The same private lessons and group classes run online across the emirates, and in person in Dubai when you want the room. Live trading sessions are included either way.
+            </p>
+            <p className="primary-page-link">
+              The academy is <Link href="/">Equity Fin Academy, forex academy in Dubai</Link>. The syllabus is the{" "}
+              <Link href="/courses">forex course and forex classes in Dubai</Link>.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <a className="topic-chip" href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">

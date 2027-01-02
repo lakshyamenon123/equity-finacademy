@@ -92,7 +92,7 @@ export default function Footer() {
               <Link href="/">Home</Link>
               <Link href="/free-demo">Free Demo Class</Link>
               <Link href="/book-meeting">Book a 1-to-1 meeting with the mentor</Link>
-              <Link href="/private-forex-mentor-dubai">Private Forex Mentor Dubai</Link>
+              <Link href="/private-forex-mentor-dubai">Forex Mentor in Dubai</Link>
               <Link href="/free-trading-plan">Free Trading Plan</Link>
               <Link href="/executive-market-briefing">Executive Market Briefing</Link>
               <Link href="/about">About Us</Link>
@@ -100,11 +100,11 @@ export default function Footer() {
               <Link href="/why-choose-us">Why Choose Us</Link>
               <Link href="/courses">Forex Courses</Link>
               <Link href="/pricing">Pricing</Link>
-              <Link href="/forex-academy-in-dubai">Forex in Dubai</Link>
-              <Link href="/forex-training-academy-dubai">Forex training academy Dubai</Link>
-              <Link href="/forex-training-academy-uae">Forex training academy UAE</Link>
+              <Link href="/forex-academy-in-dubai">Learning Forex in Dubai</Link>
+              <Link href="/forex-training-academy-dubai">In-Person Forex Training Dubai</Link>
+              <Link href="/forex-training-academy-uae">Forex Training Across the UAE</Link>
               <Link href="/private-group-forex-training-dubai">Private vs Group Classes</Link>
-              <Link href="/best-forex-course-dubai">Best Forex Course in Dubai</Link>
+              <Link href="/best-forex-course-dubai">How to Choose a Forex Course</Link>
               <Link href="/best-forex-academy-dubai">Choose a Forex Academy in Dubai</Link>
               <Link href="/forex-course-abu-dhabi">Forex Course in Abu Dhabi</Link>
               <Link href="/forex-course-sharjah">Forex Course in Sharjah</Link>

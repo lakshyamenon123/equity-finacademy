@@ -13,11 +13,11 @@ import PageLeadCta from "../components/PageLeadCta";
 const path = "/online-forex-course-uae";
 
 export const metadata = pageMetadata({
-  title: "Online Trading Course in the UAE | Live 1-to-1 Mentorship",
+  title: "Online Forex Course for UAE Learners | Live Classes",
   description:
-    "Online trading course in the UAE with Gopi Chandran: live private mentorship, not a recording library. Book a 1-to-1 meeting. Training from AED 2,000.",
+    "Live online forex course for learners across the UAE. Private or group, Gulf Standard Time, not a recording library. The full course is on the courses page.",
   keywords:
-    "online trading course in UAE, online forex course UAE, forex course online Dubai, learn forex trading online UAE, Equity Global YouTube, forex classes remote UAE",
+    "online forex course UAE, live online forex classes UAE, learn forex online UAE, remote forex classes UAE",
   path,
 });
 
@@ -42,7 +42,7 @@ export default function OnlineForexCourseUaePage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Online Forex Course UAE", path },
+          { name: "Online Forex Course for UAE Learners", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -54,15 +54,19 @@ export default function OnlineForexCourseUaePage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Online Forex Course UAE</span>
+              <span className="current">Online Forex Course for UAE Learners</span>
             </nav>
-            <span className="eyebrow">UAE · SELF-PACED AND CLASSROOM</span>
-            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "16ch" }}>
-              Looking for an online forex course in the UAE?
+            <span className="eyebrow">UAE · LIVE ONLINE</span>
+            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
+              Online forex course for UAE learners
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "64ch" }}>
-              Learn in person in Dubai, UAE, or online across the UAE. Free lessons are also on this site and on the Equity Global channel. This page explains both, then
-              shows how to judge any online forex course sold into the UAE before you pay someone else.
+              This page is live online study across the UAE, on Gulf Standard Time. Free lessons stay on this site and
+              on the Equity Global channel. A recording library is not the class.
+            </p>
+            <p className="primary-page-link">
+              The full syllabus is the <Link href="/courses">forex course and forex classes in Dubai</Link>. The academy
+              is <Link href="/">Equity Fin Academy</Link>.
             </p>
             <PageLeadCta
               path={path}

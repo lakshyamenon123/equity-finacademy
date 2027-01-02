@@ -14,11 +14,11 @@ import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 const path = "/best-forex-course-dubai";
 
 export const metadata = pageMetadata({
-  title: "How to Choose a Forex Course in Dubai | Equity Fin Academy",
+  title: "How to Choose a Forex Course in Dubai | Checklist",
   description:
-    "How to compare a forex course in Dubai before you pay: the syllabus, the mentor, private or group, and what the 5.0 Google listing does and does not say.",
+    "A checklist for choosing a forex course in Dubai: named mentor, sequenced syllabus, private or group, live practice, and a free demo before you pay.",
   keywords:
-    "forex trading courses in Dubai, how to choose a forex course Dubai, forex training Dubai, forex education UAE, trading classes in Dubai",
+    "how to choose a forex course Dubai, forex course checklist Dubai, compare forex classes Dubai, forex syllabus checklist",
   path,
 });
 
@@ -47,7 +47,7 @@ export default function BestForexCourseDubaiPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Best Forex Course in Dubai", path },
+          { name: "How to Choose a Forex Course in Dubai", path },
         ])}
       />
       <JsonLd data={faqPageSchema(guideFaq)} />
@@ -59,15 +59,20 @@ export default function BestForexCourseDubaiPage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Best Forex Course in Dubai</span>
+              <span className="current">How to Choose a Forex Course</span>
             </nav>
             <span className="eyebrow">A COMPARISON GUIDE · DUBAI</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.2rem)", maxWidth: "18ch" }}>
-              How to judge the best forex course in Dubai.
+              How to choose a forex course in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "62ch" }}>
-              “Best” is a fit question. This page is the checklist we would want you to use on any academy in Dubai,
-              including ours. Equity Fin Academy is rated 5.0 on Google from 30+ reviews and has trained 2,000+ students.
+              Choosing a course is a fit question. This page is the checklist to use on any school in Dubai, including
+              ours: named mentor, sequenced syllabus, private or group, and a free demo before you pay.
+            </p>
+            <p className="primary-page-link">
+              After the checklist, enrol on the{" "}
+              <Link href="/courses">forex course and forex classes in Dubai</Link>. The academy is{" "}
+              <Link href="/">Equity Fin Academy</Link>.
             </p>
             <BookDemoWhatsApp message="Hi, I was on the best forex course Dubai page (/best-forex-course-dubai) at Equity Fin Academy and would like to book a free demo class." />
           </div>

@@ -15,11 +15,11 @@ const path = "/weekend-forex-classes-dubai";
 const whatsapp = whatsappHref("Hi, I'd like weekend forex classes in Dubai");
 
 export const metadata = pageMetadata({
-  title: "Weekend Forex Classes in Dubai | Equity Fin Academy",
+  title: "Weekend and Evening Forex Classes in Dubai",
   description:
-    "Weekend forex classes in Dubai and online across the UAE. Open Saturday and Sunday. No timetable is published. Ask for the next seat.",
+    "Fit forex classes around a working week: weekend review hours and evening seats in Dubai or online across the UAE. Same course tracks.",
   keywords:
-    "weekend forex classes Dubai, Saturday forex course Dubai, Sunday forex class UAE, weekend trading course Dubai, part time forex course Dubai, online weekend forex class UAE",
+    "weekend forex classes Dubai, evening forex classes Dubai, Saturday forex class UAE, part time forex schedule Dubai",
   path,
 });
 
@@ -52,7 +52,7 @@ export default function WeekendForexClassesDubaiPage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Weekend Forex Classes in Dubai", path },
+          { name: "Weekend and Evening Forex Classes in Dubai", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -63,14 +63,18 @@ export default function WeekendForexClassesDubaiPage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Weekend Forex Classes in Dubai</span>
+              <span className="current">Weekend and Evening Forex Classes</span>
             </nav>
-            <span className="eyebrow">DUBAI · SATURDAY AND SUNDAY · ALSO ONLINE</span>
-            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "16ch" }}>
-              Weekend Forex Classes in Dubai
+            <span className="eyebrow">DUBAI · WEEKEND AND EVENING · ALSO ONLINE</span>
+            <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
+              Weekend and evening forex classes in Dubai
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "68ch" }}>
-              Weekend forex classes in Dubai are for people whose working week already owns the daytime. Equity Fin Academy is open 24/7, Saturday and Sunday included, in person in Dubai and online across the UAE. There is no printed timetable on this page. You name the hour you can keep, and the next seat is quoted with the fee.
+              This page is the schedule: weekend review hours and evening seats for a working week. Equity Fin Academy is open 7 days a week, in person in Dubai and online across the UAE. There is no printed timetable. You name the hour you can keep.
+            </p>
+            <p className="primary-page-link">
+              The syllabus is the <Link href="/courses">forex course and forex classes in Dubai</Link>. The academy is{" "}
+              <Link href="/">Equity Fin Academy</Link>.
             </p>
             <div className="topics-row" style={{ marginTop: 22 }}>
               <span className="topic-chip">Open Saturday and Sunday</span>

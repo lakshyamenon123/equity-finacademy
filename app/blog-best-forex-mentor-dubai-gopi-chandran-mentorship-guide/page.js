@@ -100,7 +100,8 @@ export default function BestForexMentorDubaiGopiChandranMentorshipGuidePost() {
                 experience in financial institutions, now trades full time, and is a UAE-licensed mentor. The school
                 checklist is{" "}
                 <Link href="/best-forex-academy-dubai">how to choose the best forex academy in Dubai</Link>. The two
-                tracks are on the <Link href="/courses">courses page</Link>. Training starts from AED 2,000. A{" "}
+                tracks are on the <Link href="/courses">courses page</Link>. The booking page is the{" "}
+                <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>. Training starts from AED 2,000. A{" "}
                 <Link href="/free-demo">free demo class</Link> is how you see the hour before you enrol. The message
                 itself goes to <Link href="/contact">contact</Link> or WhatsApp +971 55 904 7030.
               </p>
