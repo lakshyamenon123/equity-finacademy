@@ -19,12 +19,12 @@ import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 import OfferFacts from "../components/OfferFacts";
 
-const coursesTitle = "Forex Course Dubai | Forex Classes and Trading Course";
+const coursesTitle = "Forex Course Dubai | Forex Classes and Forex Trading Course";
 const coursesDescription =
-  "Forex course in Dubai, including forex classes and a forex trading course with Gopi Chandran. Private 1-to-1 or a small group, in person or online. From AED 2,000.";
+  "Forex course in Dubai and forex classes, plus a forex trading course in Dubai with Gopi Chandran. Private 1-to-1 or a small group. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course Dubai | Forex Classes and Trading Course",
+  title: "Forex Course Dubai | Forex Classes and Forex Trading Course",
   description: coursesDescription,
   keywords:
     "forex course Dubai, forex classes Dubai, forex trading course Dubai, forex trading courses in Dubai, private forex classes Dubai, group forex classes Dubai",
@@ -84,7 +84,7 @@ export default function CoursesPage() {
           name: coursesTitle,
           description: coursesDescription,
           path: "/courses",
-          dateModified: "2026-12-31",
+          dateModified: "2027-01-02",
         })}
       />
       <JsonLd data={localAcademySchema()} />
@@ -109,11 +109,11 @@ export default function CoursesPage() {
                 <span className="current">Forex Courses</span>
               </nav>
               <span className="eyebrow">CURRICULUM</span>
-              <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3rem)", maxWidth: "18ch" }}>
-                Forex course and forex classes in Dubai
+              <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3rem)", maxWidth: "22ch" }}>
+                Forex course, forex classes, and forex trading course in Dubai
               </h1>
-              <p style={{ maxWidth: "46ch", marginTop: 18 }}>
-                This is the forex course, forex classes, and forex trading course page at Equity Fin Academy.{" "}
+              <p style={{ maxWidth: "52ch", marginTop: 18 }}>
+                This is the forex course, forex classes, and forex trading course in Dubai at Equity Fin Academy.{" "}
                 <Link href="/gopi-chandran">Gopi Chandran</Link> teaches. Private one-to-one or a small group, in
                 Dubai or online. From AED 2,000.
               </p>
@@ -135,7 +135,9 @@ export default function CoursesPage() {
               evening hours are on{" "}
               <Link href="/weekend-forex-classes-dubai">weekend and evening forex classes</Link>. Online study from
               another emirate is the{" "}
-              <Link href="/online-forex-course-uae">online forex course for UAE learners</Link>. How to choose a
+              <Link href="/online-forex-course-uae">online forex course for UAE learners</Link>. To learn forex
+              trading in the UAE, including in person in Dubai or online from another emirate, read{" "}
+              <Link href="/forex-training-academy-uae">learn forex trading in the UAE</Link>. How to choose a
               course is the{" "}
               <Link href="/best-forex-course-dubai">forex course checklist</Link>. The academy itself is{" "}
               <Link href="/">Equity Fin Academy</Link>. If you are comparing schools as well as tracks, read the{" "}
@@ -147,7 +149,7 @@ export default function CoursesPage() {
         <section className="tight">
           <div className="container prose-block">
             <span className="eyebrow">WHO THE COURSES ARE FOR</span>
-            <h2>Forex trading courses in Dubai, for a week that is already full.</h2>
+            <h2>Forex trading course in Dubai, for a week that is already full.</h2>
             <p>
               On this page the phrase means two live tracks, taught by <Link href="/gopi-chandran">Gopi Chandran</Link>, in person in Dubai, UAE, or online across the UAE on Gulf Standard Time. Private one-to-one or a small group. Training starts from AED 2,000. The fee for the format you name is quoted in AED when you enquire. It is not a broker deposit. The agenda of a private sitting is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. If a balance cannot be said in the group, read <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Abu Dhabi professionals who already live with more than one currency should read <Link href="/blog-currency-exposure-abu-dhabi-professionals">currency exposure before a forex course</Link>. The file a short evening can finish is <Link href="/blog-trading-journal-system-dubai">a trading journal system for busy professionals</Link>. The path from a free demo into a paid month is <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">from your free demo class to live trading</Link>. A timed script for a private mentor demo is <Link href="/blog-best-forex-mentor-dubai-demo-script">a 20-minute demo script before you choose a private forex mentor in Dubai</Link>.
             </p>
@@ -388,7 +390,7 @@ export default function CoursesPage() {
               Read the concepts before you sit the hour. <Link href="/blog-currency-pairs-uae">Currency pairs</Link> is the quote the first candles sit on. <Link href="/blog-smart-money-concepts">Smart money concepts</Link> explains liquidity, imbalance, and order blocks in plain language. <Link href="/blog-forex-economic-calendar-dubai">The economic calendar in Dubai time</Link> is the diary for scheduled releases, which the advanced track picks up after structure. <Link href="/blog-forex-classes-working-professionals-dubai">Forex classes for working professionals</Link> is for people fitting that hour around a job in Dubai. <Link href="/blog-demo-vs-live-mt5-uae">Demo versus live on MT5</Link> is what to do on the platform between classes. The full article list is the <Link href="/blog">blog</Link>. What happens once you are in the hour is <Link href="/blog-live-forex-trading-session-dubai">a live forex session in Dubai</Link>. Students in Ajman, Ras Al Khaimah, Fujairah, or Umm Al Quwain can read <Link href="/blog-forex-classes-ajman-ras-al-khaimah">forex classes in the northern emirates</Link> before they choose online or a Dubai visit.
             </p>
             <p>
-              Abu Dhabi students use the same two tracks. Live online classes, and in-person sessions in Dubai, are on <Link href="/forex-course-abu-dhabi">forex trading classes in Abu Dhabi</Link>. Google reviews stay on Google. The <Link href="/success-stories">reviews page</Link> says how to read them, and it does not invent quotes. The in-person school page is <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link>. Study from another emirate is <Link href="/forex-training-academy-uae">forex training academy UAE</Link>.
+              Abu Dhabi students use the same two tracks. Live online classes, and in-person sessions in Dubai, are on <Link href="/forex-course-abu-dhabi">forex trading classes in Abu Dhabi</Link>. Google reviews stay on Google. The <Link href="/success-stories">reviews page</Link> says how to read them, and it does not invent quotes. The in-person school page is <Link href="/forex-training-academy-dubai">forex training academy Dubai</Link>. Study from another emirate is <Link href="/forex-training-academy-uae">learn forex trading in the UAE</Link>.
             </p>
 
             <h2>What the basic track is teaching, line by line</h2>

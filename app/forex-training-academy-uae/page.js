@@ -4,23 +4,22 @@ import JsonLd from "../components/JsonLd";
 import RelatedTraining from "../components/RelatedTraining";
 import YouTubeSection from "../components/YouTubeSection";
 import Link from "next/link";
-import OpenChatLink from "../components/OpenChatLink";
 import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, organizationSchema, personSchema, webPageSchema } from "../lib/schema";
-import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 import { SITE } from "../lib/site";
 import { VIDEOS } from "../lib/videos";
-import { COURSE_WHATSAPP_TEXT, STARTRADER_LIVE_URL, whatsappHref } from "../lib/whatsapp";
+import { STARTRADER_LIVE_URL } from "../lib/whatsapp";
 
 const path = "/forex-training-academy-uae";
-const whatsapp = whatsappHref(COURSE_WHATSAPP_TEXT);
+const pageTitle = "Learn Forex Trading in the UAE | Dubai or Online";
+const pageDescription =
+  "Learn forex trading in the UAE. In person in Dubai or online from Abu Dhabi, Sharjah, Ajman, and Ras Al Khaimah. Private 1-to-1 or a small group. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Training Across the UAE | Online from Every Emirate",
-  description:
-    "UAE-wide forex training from Equity Fin Academy. Same mentor and tracks, online from Abu Dhabi, Sharjah, and other emirates, or in person in Dubai.",
+  title: pageTitle,
+  description: pageDescription,
   keywords:
-    "forex training UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah, forex classes other emirates",
+    "learn forex trading UAE, learn forex trading in the UAE, forex trading UAE, online forex training UAE, forex classes Abu Dhabi, forex classes Sharjah",
   path,
 });
 
@@ -76,11 +75,10 @@ export default function ForexTrainingAcademyUaePage() {
     <>
       <JsonLd
         data={webPageSchema({
-          name: "Forex Training Across the UAE",
-          description:
-            "UAE-wide forex training from Equity Fin Academy. Same mentor and tracks, online from every emirate, or in person in Dubai.",
+          name: "Learn Forex Trading in the UAE",
+          description: pageDescription,
           path,
-          dateModified: "2026-12-29",
+          dateModified: "2027-01-02",
         })}
       />
       <JsonLd data={organizationSchema()} />
@@ -88,7 +86,7 @@ export default function ForexTrainingAcademyUaePage() {
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
-          { name: "Forex Training Across the UAE", path },
+          { name: "Learn Forex Trading in the UAE", path },
         ])}
       />
       <JsonLd data={faqPageSchema(pageFaq)} />
@@ -99,36 +97,47 @@ export default function ForexTrainingAcademyUaePage() {
             <nav className="breadcrumb" aria-label="Breadcrumb">
               <Link href="/">Home</Link>
               <span className="sep">/</span>
-              <span className="current">Forex Training Across the UAE</span>
+              <span className="current">Learn Forex Trading in the UAE</span>
             </nav>
-            <span className="eyebrow">UAE · EVERY EMIRATE</span>
+            <span className="eyebrow">UAE · DUBAI OR ONLINE</span>
             <h1 className="hero-display" style={{ fontSize: "clamp(1.8rem,5vw,3.1rem)", maxWidth: "18ch" }}>
-              Forex training across the UAE, online or in Dubai
+              Learn forex trading in the UAE
             </h1>
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "66ch" }}>
-              This page is the UAE-wide offer. The same private lessons and group classes run online across the emirates, and in person in Dubai when you want the room. Live trading sessions are included either way.
+              Equity Fin Academy teaches forex trading in the UAE. Classes are in person in Dubai, UAE, or live online
+              across the UAE, including Abu Dhabi, Sharjah, Ajman, and Ras Al Khaimah. Private 1-to-1 or a small group.
+              Courses from AED 2,000.
             </p>
             <p className="primary-page-link">
               The academy is <Link href="/">Equity Fin Academy, forex academy in Dubai</Link>. The syllabus is the{" "}
               <Link href="/courses">forex course and forex classes in Dubai</Link>.
             </p>
-            <div className="topics-row" style={{ marginTop: 22 }}>
-              <a className="topic-chip" href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
-                5.0 on Google from 30+ reviews
-              </a>
-              <span className="topic-chip">2,000+ students trained</span>
-              <span className="topic-chip">Open 24/7</span>
-            </div>
-            <BookDemoWhatsApp message="Hi, I was on the forex training academy UAE page (/forex-training-academy-uae) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 22 }}>
-              <a href={whatsapp} className="btn btn-outline" target="_blank" rel="noopener noreferrer" data-wa-label="Book your free demo on WhatsApp">
-                WhatsApp +971 55 904 7030
+              <a
+                href="https://wa.me/971559047030"
+                className="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
               </a>
-              <a href="tel:+971559047030" className="btn btn-outline">
-                Call
-              </a>
-              <OpenChatLink className="btn btn-outline">Chat about a seat</OpenChatLink>
+              <Link href="/book-meeting" className="btn btn-outline">
+                Book a 1-to-1 meeting with the mentor
+              </Link>
             </div>
+          </div>
+        </section>
+
+        <section className="tight">
+          <div className="container prose-block">
+            <h2>Learn forex trading in the UAE</h2>
+            <p>
+              You can learn forex trading in the UAE with Equity Fin Academy in person in Dubai, UAE, or online across
+              the UAE. Students in Abu Dhabi, Sharjah, Ajman, and Ras Al Khaimah take the same live class on Gulf
+              Standard Time. The format is private 1-to-1 or a small group. Courses start from AED 2,000.{" "}
+              <Link href="/gopi-chandran">Gopi Chandran</Link> teaches. He has financial-institution experience, trades
+              full time, and is a UAE-licensed mentor.
+            </p>
           </div>
         </section>
 
@@ -153,7 +162,7 @@ export default function ForexTrainingAcademyUaePage() {
               <Link href="/blog-forex-trading-courses-dubai">how to read a forex course syllabus</Link>.
             </p>
             <p>
-              Lifetime WhatsApp with the instructor, after the course, belongs to the Advanced Institutional Strategies track only. Do not expect it on the beginner seat. Fees are quoted when you enquire. They are not printed here, because a number on a page goes stale and then looks like a promise.
+              Lifetime WhatsApp with the instructor, after the course, belongs to the Advanced Institutional Strategies track only. Do not expect it on the beginner seat. Courses start from AED 2,000. The fee for the format you name is quoted in AED when you enquire.
             </p>
             <p>
               Practical sessions use StarTrader, an SCA-regulated broker. You open the account on the academy&apos;s affiliate link:{" "}
@@ -266,16 +275,6 @@ export default function ForexTrainingAcademyUaePage() {
             <p>
               Read the track before you send the message. The lists are on <Link href="/courses">forex courses</Link>. The notes are the <Link href="/blog">blog</Link>. The window a live hour points at is <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>. A rota for a doctor, an engineer, or a banker is <Link href="/blog-forex-training-doctors-engineers-bankers-uae">forex training for those careers</Link>. If the word you want is a liquidity sweep, start with <Link href="/blog-smart-money-concepts">smart money concepts</Link>. Abu Dhabi students use the <Link href="/forex-course-abu-dhabi">Abu Dhabi course page</Link> for the drive or the screen. The Google listing is explained on the <Link href="/success-stories">reviews page</Link>.
             </p>
-            <BookDemoWhatsApp message="Hi, I finished the forex training academy UAE page (/forex-training-academy-uae) at Equity Fin Academy and would like to book a free demo class." />
-            <div className="cta-row">
-              <a href={whatsapp} className="btn btn-outline" target="_blank" rel="noopener noreferrer" data-wa-label="Book your free demo on WhatsApp">
-                WhatsApp +971 55 904 7030
-              </a>
-              <OpenChatLink className="btn btn-outline">Open the chat</OpenChatLink>
-              <a href="tel:+971559047030" className="btn btn-outline">
-                Call {SITE.telephoneDisplay}
-              </a>
-            </div>
           </div>
         </section>
 

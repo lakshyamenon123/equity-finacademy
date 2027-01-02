@@ -68,7 +68,7 @@ const LINKS = [
   { href: "/blog-how-to-start-forex-trading-dubai", label: "How to start forex trading in Dubai" },
   { href: "/blog-stock-market-course-dubai-first-weeks", label: "Stock market course: first weeks" },
   { href: "/forex-training-academy-dubai", label: "Forex training academy Dubai" },
-  { href: "/forex-training-academy-uae", label: "Forex training academy UAE" },
+  { href: "/forex-training-academy-uae", label: "Learn forex trading in the UAE" },
   { href: "/forex-academy-in-dubai", label: "Learning forex in Dubai" },
   { href: "/best-forex-course-dubai", label: "How to choose a forex course" },
   { href: "/stock-market-course-dubai", label: "Stock market course in Dubai" },
