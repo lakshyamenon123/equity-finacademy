@@ -248,6 +248,10 @@ export default function HomePage() {
               <Link href="/blog-how-to-start-forex-trading-dubai-busy-professional">how to start forex trading in Dubai as a busy professional</Link>.
               An online trading course in the UAE, compared with a recording library, is{" "}
               <Link href="/blog-online-forex-trading-course-uae-live-vs-recorded">private live mentorship versus recorded courses</Link>.
+              One-to-one forex coaching in the UAE, written as a personal trainer plan, is{" "}
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">how a personal forex trainer runs a private hour</Link>.
+              A first-month plan for a forex trading course across the UAE is{" "}
+              <Link href="/blog-forex-trading-course-uae-professionals">a forex trading course for UAE professionals</Link>.
             </p>
             <p>
               Before a private booking, three notes answer the questions that usually come first.{" "}
@@ -590,6 +594,10 @@ export default function HomePage() {
               <Link href="/blog-one-to-one-forex-mentor-review-results-abu-dhabi-difc" className="topic-chip">Review your results with a mentor</Link>
               <Link href="/blog-compare-one-to-one-forex-mentors-dubai" className="topic-chip">Compare mentors on a first call</Link>
               <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai" className="topic-chip">Private or group, when numbers stay private</Link>
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer" className="topic-chip">One-to-one forex coaching UAE</Link>
+              <Link href="/blog-forex-trading-course-uae-professionals" className="topic-chip">Forex trading course UAE</Link>
+              <Link href="/blog-forex-course-dubai-free-demo-to-live-trading" className="topic-chip">Free demo to live trading</Link>
+              <Link href="/blog-trading-classes-dubai-formats-fees" className="topic-chip">Trading classes in Dubai</Link>
               <Link href="/blog-private-forex-hour-room-difc-marina-palm" className="topic-chip">The room for a private forex hour</Link>
               <Link href="/blog-risk-budget-forex-wealth-growth-dubai" className="topic-chip">A risk budget before forex</Link>
               <Link href="/blog-forex-course-stocks-property-investors-dubai" className="topic-chip">Forex course if you hold stocks and property</Link>

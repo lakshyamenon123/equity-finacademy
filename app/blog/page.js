@@ -20,6 +20,32 @@ export const metadata = pageMetadata({
 
 const posts = [
   {
+    href: "/blog-one-to-one-forex-coaching-uae-personal-trainer",
+    icon: (
+      <>
+        <circle cx="9" cy="9" r="3" />
+        <path d="M4 18c.6-2.4 2.4-3.5 5-3.5s4.4 1.1 5 3.5" />
+      </>
+    ),
+    cat: "Mentor",
+    title: "One-to-One Forex Coaching in the UAE: How a Personal Forex Trainer Runs a Private Hour",
+    desc: "One-to-one forex coaching in the UAE, a personal forex trainer in Dubai, and forex mentorship online. Book a 1-to-1 meeting. From AED 2,000.",
+    time: "14 min read",
+  },
+  {
+    href: "/blog-forex-trading-course-uae-professionals",
+    icon: (
+      <>
+        <path d="M4 18V8l8-4 8 4v10" />
+        <path d="M9 18v-5h6v5" />
+      </>
+    ),
+    cat: "Course",
+    title: "Forex Trading Course in the UAE: A First-Month Plan for Professionals in Dubai, Abu Dhabi, and Sharjah",
+    desc: "A forex trading course for UAE professionals: one symbol, a live hour, a free demo, and training from AED 2,000. Mentor: Gopi Chandran.",
+    time: "14 min read",
+  },
+  {
     href: "/blog-private-forex-mentor-dubai-one-to-one-meeting",
     icon: (
       <>
@@ -1835,7 +1861,11 @@ export default function BlogIndexPage() {
             </p>
             <h2>A reading order, then the page that books the seat</h2>
             <p>
-              The notes for a narrower question sit at the top of the cards. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda of a single sitting. <Link href="/blog-private-one-to-one-forex-training-dubai">Private one-to-one forex training for a fortnight you can keep</Link> is the gap between sittings. <Link href="/blog-premium-executive-forex-mentorship-dubai">Premium executive forex mentorship in Dubai</Link> is the brief before you pay, when wealth is already arranged. <Link href="/blog-forex-education-senior-executives-dubai">Forex education for senior executives in Dubai</Link> is the weekly capital routine. <Link href="/blog-premium-forex-programme-dubai">What a premium forex programme in Dubai should include</Link> is the checklist before you pay, including from Jumeirah or Dubai Hills. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> separates money set aside to learn from capital that already has a job. <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">Forex classes for Palm Jumeirah, Emirates Hills and Business Bay</Link> is the commute, when home and desk are the question. <Link href="/blog-forex-mentorship-difc-professionals">Forex mentorship for DIFC professionals</Link> is the private hour when finance is already the job. <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">Private forex coaching for an irregular week</Link> is for founders who cannot promise the same evening. <Link href="/blog-forex-trading-business-owners-uae">Forex education for business owners in the UAE</Link> is the money and the short week beside a company. <Link href="/blog-executive-forex-study-schedule-dubai">How a full week places the private hour</Link> covers Downtown Dubai, DIFC, Business Bay, the Marina, and Palm Jumeirah. <Link href="/blog-private-forex-mentorship-abu-dhabi">Private forex mentorship in Abu Dhabi</Link> is a one-to-one hour for a professional week in the capital. <Link href="/blog-forex-training-doctors-engineers-bankers-uae">Forex training for doctors, engineers and bankers</Link> is the same problem when the constraint is a rota. <Link href="/blog-executive-forex-coaching-dubai">Executive forex coaching in Dubai</Link> is a private hour around a company week. <Link href="/blog-forex-portfolio-diversification-uae">Forex beside a portfolio</Link> is for investors who already hold capital. <Link href="/blog-stock-trading-classes-near-me-dubai">Stock trading classes near me in Dubai</Link> is for a share, an index, or gold. <Link href="/blog-choose-forex-mentor-dubai">How to choose a forex mentor in Dubai</Link> is about the teacher, not the brochure.
+              Two notes published on 2 January 2027 sit at the top of the cards.{" "}
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">One-to-one forex coaching in the UAE</Link>{" "}
+              is how a personal forex trainer in Dubai runs a private hour, including forex mentorship online.{" "}
+              <Link href="/blog-forex-trading-course-uae-professionals">A forex trading course for UAE professionals</Link>{" "}
+              is a first-month plan for Dubai, Abu Dhabi, and Sharjah. The notes for a narrower question sit at the top of the cards. <Link href="/blog-currency-exposure-abu-dhabi-professionals">Currency exposure for Abu Dhabi professionals</Link> is the list before a trading account. <Link href="/blog-private-forex-mentorship-hour-dubai">What one private mentorship hour contains</Link> is the agenda of a single sitting. <Link href="/blog-private-one-to-one-forex-training-dubai">Private one-to-one forex training for a fortnight you can keep</Link> is the gap between sittings. <Link href="/blog-premium-executive-forex-mentorship-dubai">Premium executive forex mentorship in Dubai</Link> is the brief before you pay, when wealth is already arranged. <Link href="/blog-forex-education-senior-executives-dubai">Forex education for senior executives in Dubai</Link> is the weekly capital routine. <Link href="/blog-premium-forex-programme-dubai">What a premium forex programme in Dubai should include</Link> is the checklist before you pay, including from Jumeirah or Dubai Hills. <Link href="/blog-forex-training-family-office-abu-dhabi">Forex training for family offices and investors in Abu Dhabi</Link> separates money set aside to learn from capital that already has a job. <Link href="/blog-forex-classes-palm-emirates-hills-business-bay">Forex classes for Palm Jumeirah, Emirates Hills and Business Bay</Link> is the commute, when home and desk are the question. <Link href="/blog-forex-mentorship-difc-professionals">Forex mentorship for DIFC professionals</Link> is the private hour when finance is already the job. <Link href="/blog-forex-coaching-entrepreneurs-flexible-week">Private forex coaching for an irregular week</Link> is for founders who cannot promise the same evening. <Link href="/blog-forex-trading-business-owners-uae">Forex education for business owners in the UAE</Link> is the money and the short week beside a company. <Link href="/blog-executive-forex-study-schedule-dubai">How a full week places the private hour</Link> covers Downtown Dubai, DIFC, Business Bay, the Marina, and Palm Jumeirah. <Link href="/blog-private-forex-mentorship-abu-dhabi">Private forex mentorship in Abu Dhabi</Link> is a one-to-one hour for a professional week in the capital. <Link href="/blog-forex-training-doctors-engineers-bankers-uae">Forex training for doctors, engineers and bankers</Link> is the same problem when the constraint is a rota. <Link href="/blog-executive-forex-coaching-dubai">Executive forex coaching in Dubai</Link> is a private hour around a company week. <Link href="/blog-forex-portfolio-diversification-uae">Forex beside a portfolio</Link> is for investors who already hold capital. <Link href="/blog-stock-trading-classes-near-me-dubai">Stock trading classes near me in Dubai</Link> is for a share, an index, or gold. <Link href="/blog-choose-forex-mentor-dubai">How to choose a forex mentor in Dubai</Link> is about the teacher, not the brochure.
             </p>
             <p>
               New to charts, and already in Dubai: <Link href="/blog-how-to-start-forex-trading-dubai">how to start forex trading in Dubai</Link> is the first month. The install steps stay in <Link href="/blog-start-forex-trading-uae-mt5">how to start with MT5</Link>. Which button to press on that chart is <Link href="/blog-forex-chart-timeframes-dubai">which timeframe to open before a class</Link>. The window you will be asked to read is <Link href="/blog-mt5-order-ticket-dubai">the MT5 order ticket</Link>. A stock or an index, rather than a currency pair, starts with <Link href="/blog-stock-market-course-dubai-first-weeks">the first weeks of a stock market course in Dubai</Link>. Then <Link href="/blog-currency-pairs-uae">how a pair is quoted</Link>, then <Link href="/blog-candlestick-patterns">candlesticks</Link>, then <Link href="/blog-market-structure">market structure</Link>. About to fund an account: <Link href="/blog-demo-vs-live-mt5-uae">demo versus live on MT5</Link>, then <Link href="/blog-forex-leverage-margin-mt5-uae">leverage and margin</Link>, then <Link href="/blog-forex-spreads-swaps-pip-value-uae">what a pip is worth</Link>. The advanced vocabulary, after you can point at a swing, is <Link href="/blog-smart-money-concepts">smart money concepts</Link>.
@@ -1856,6 +1886,14 @@ export default function BlogIndexPage() {
                   </tr>
                 </thead>
                 <tbody>
+                  <tr>
+                    <td>One-to-one forex coaching in the UAE, or a personal forex trainer in Dubai</td>
+                    <td><Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">One-to-one forex coaching in the UAE</Link></td>
+                  </tr>
+                  <tr>
+                    <td>A forex trading course for a professional in Dubai, Abu Dhabi, or Sharjah</td>
+                    <td><Link href="/blog-forex-trading-course-uae-professionals">Forex trading course in the UAE</Link></td>
+                  </tr>
                   <tr>
                     <td>A chart to send before a private hour, without the balance or the login</td>
                     <td><Link href="/blog-crop-forex-chart-before-mentor-dubai">Crop a forex chart before you send it</Link></td>

@@ -70,7 +70,7 @@ export default function PrivateForexMentorDubaiPage() {
           name: title,
           description,
           path,
-          dateModified: "2027-01-01",
+          dateModified: "2027-01-02",
         })}
       />
       <JsonLd
@@ -184,6 +184,10 @@ export default function PrivateForexMentorDubaiPage() {
               . After a free demo, the path into a paid month is{" "}
               <Link href="/blog-forex-course-dubai-free-demo-to-live-trading">
                 from your free demo class to live trading
+              </Link>
+              . One-to-one forex coaching in the UAE, written as a personal trainer plan, is{" "}
+              <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">
+                how a personal forex trainer runs a private hour
               </Link>
               .
             </p>

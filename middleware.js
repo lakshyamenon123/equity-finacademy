@@ -115,6 +115,8 @@ const PAGES = new Set([
   "/private-forex-mentor-dubai",
   "/blog",
   "/blog-forex-trading-course-dubai-serious-adults",
+  "/blog-one-to-one-forex-coaching-uae-personal-trainer",
+  "/blog-forex-trading-course-uae-professionals",
   "/blog-private-forex-mentor-dubai-one-to-one-meeting",
   "/blog-best-forex-academy-dubai-executive-checklist",
   "/blog-best-forex-academy-dubai-verification-checklist",

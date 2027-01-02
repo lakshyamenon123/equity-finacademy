@@ -52,7 +52,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-31",
+  dateModified: "2027-01-02",
   type: "BlogPosting",
 });
 
@@ -186,6 +186,7 @@ export default function PrivateOrGroupPrivacyPost() {
                 A discreet private hour for a business owner or investor is <Link href="/blog-executive-private-forex-mentorship-dubai-uae">executive private 1:1 forex mentorship in Dubai and the UAE</Link>.
                 An executive comparison of academies is <Link href="/blog-best-forex-academy-dubai-executive-checklist">an executive checklist for the best forex academy in Dubai</Link>.
                 The fee guide for the two rooms is <Link href="/blog-forex-course-fees-dubai-private-vs-group">forex course fees in Dubai: private 1:1 vs group</Link>.
+                One-to-one forex coaching in the UAE, written as a personal trainer plan, is <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">how a personal forex trainer runs a private hour</Link>.
               </p>
 
               <h2>The risk does not change with the room</h2>

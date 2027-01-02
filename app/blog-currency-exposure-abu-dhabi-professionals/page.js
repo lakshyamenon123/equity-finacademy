@@ -61,7 +61,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-31",
+  dateModified: "2027-01-02",
   type: "BlogPosting",
 });
 
@@ -187,7 +187,7 @@ export default function CurrencyExposureAbuDhabiPost() {
 
               <h2>Book a free demo class or a one-to-one meeting</h2>
               <p>
-                Ask for a free demo class, or a one-to-one meeting with Gopi, when the exposure list is written and you still want to study the chart. Say Abu Dhabi or a visit to Dubai, private or group, and the hours you can keep. Ask for the fee in AED. The academy is open 24/7. The rules of a booking are on the <Link href="/terms">terms page</Link>. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The agenda of a sitting, once you have decided to study, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When the numbers on that list cannot be said in a group, the room is <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Executives choosing the teacher can read <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>. Investors comparing the school can read <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
+                Ask for a free demo class, or a one-to-one meeting with Gopi, when the exposure list is written and you still want to study the chart. Say Abu Dhabi or a visit to Dubai, private or group, and the hours you can keep. Ask for the fee in AED. The academy is open 7 days a week. One-to-one forex coaching in the UAE is <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">how a personal forex trainer runs a private hour</Link>. A first-month plan for a forex trading course across the UAE is <Link href="/blog-forex-trading-course-uae-professionals">a forex trading course for UAE professionals</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>. The mentor profile is <Link href="/gopi-chandran">Gopi Chandran, forex mentor in Dubai</Link>. The school checklist is <Link href="/best-forex-academy-dubai">how to choose a forex academy in Dubai</Link>. The agenda of a sitting, once you have decided to study, is <Link href="/blog-private-forex-mentorship-hour-dubai">what one private mentorship hour contains</Link>. When the numbers on that list cannot be said in a group, the room is <Link href="/blog-private-or-group-when-the-numbers-are-private-dubai">private or group, when the numbers stay private</Link>. Executives choosing the teacher can read <Link href="/blog-best-forex-mentor-dubai-executives">how to choose a forex mentor in Dubai</Link>. Investors comparing the school can read <Link href="/blog-best-forex-training-academy-uae-investors">a practical guide to a forex training academy in the UAE</Link>.
               </p>
               <p>
                 Use the <Link href="/contact">contact page</Link>, the chat on this site, or{" "}

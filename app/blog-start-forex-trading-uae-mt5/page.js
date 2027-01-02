@@ -10,14 +10,16 @@ import { articleSchema, breadcrumbSchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
 import { MT5_URL, STARTRADER_LIVE_URL } from "../lib/whatsapp";
 import PostCta from "../components/PostCta";
+import PageLeadCta from "../components/PageLeadCta";
+import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
 
 const path = "/blog-start-forex-trading-uae-mt5";
 const headline = "How to Start Forex Trading in the UAE with MT5";
 
 export const metadata = pageMetadata({
-  title: "Start Forex Trading in the UAE with MT5 | Equity Fin Academy",
+  title: "How to Start Forex Trading in the UAE with MT5",
   description:
-    "The first sequence for forex in the UAE: what to learn, how to install MetaTrader 5, and how to open a StarTrader account before you trade.",
+    "Start forex trading in the UAE: learn the chart, install MetaTrader 5, then book a 1-to-1 meeting with Gopi Chandran. Free demo. From AED 2,000.",
   keywords:
     "how to start forex trading in the UAE, MetaTrader 5 tutorial UAE, forex for beginners Dubai, MT5 forex course, StarTrader account UAE",
   path,
@@ -27,10 +29,10 @@ export const metadata = pageMetadata({
 const postSchema = articleSchema({
   headline,
   description:
-    "The first sequence for forex in the UAE: what to learn, how to install MetaTrader 5, and how to open a StarTrader account before you trade.",
+    "Start forex trading in the UAE: learn the chart, install MetaTrader 5, then book a 1-to-1 meeting with Gopi Chandran. Free demo. From AED 2,000.",
   path,
   datePublished: "2026-10-24",
-  dateModified: "2026-11-10",
+  dateModified: "2027-01-02",
   type: "BlogPosting",
 });
 
@@ -61,7 +63,13 @@ export default function StartForexMt5Post() {
             <div className="blog-article">
               <span className="eyebrow">GETTING STARTED</span>
               <h1>How to Start Forex Trading in the UAE with MT5</h1>
-              <AuthorByline detail="24 Oct 2026 · 6 min read" />
+              <AuthorByline detail="24 Oct 2026 · updated 2 Jan 2027 · 6 min read" />
+              <PageLeadCta
+                path={path}
+                pageName="the start forex trading UAE MT5 guide"
+                message="Hi, I was on the start forex trading UAE MT5 guide (/blog-start-forex-trading-uae-mt5) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+              />
+              <BookDemoWhatsApp message="Hi, I was on the start forex trading UAE MT5 guide (/blog-start-forex-trading-uae-mt5) at Equity Fin Academy and would like to book a free demo class." />
 
               <p>
                 If you want to know how to start forex trading in the UAE, the work is a short sequence, not a stack

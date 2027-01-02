@@ -9,13 +9,14 @@ import { pageMetadata } from "../lib/seo";
 import { breadcrumbSchema, faqPageSchema, localAcademySchema } from "../lib/schema";
 import { VIDEOS } from "../lib/videos";
 import BookDemoWhatsApp from "../components/BookDemoWhatsApp";
+import PageLeadCta from "../components/PageLeadCta";
 
 const path = "/forex-course-sharjah";
 const pageDescription =
-  "Forex course for Sharjah: private and group classes online on Gulf Standard Time, or in person in Dubai, UAE. Free demo. From AED 2,000.";
+  "Forex course for Sharjah students: live online on Gulf Standard Time, or in person in Dubai. Book a 1-to-1 meeting with Gopi Chandran. From AED 2,000.";
 
 export const metadata = pageMetadata({
-  title: "Forex Course in Sharjah | Online or Dubai, Free Demo",
+  title: "Forex Course in Sharjah | Online or Dubai, 1-to-1 Meeting",
   description: pageDescription,
   keywords:
     "forex course Sharjah, forex training Sharjah, forex classes near Sharjah, learn forex Al Nahda, forex academy near Sharjah Dubai",
@@ -33,7 +34,7 @@ const pageFaq = [
   },
   {
     q: "Can I visit without an appointment?",
-    text: "The academy is open 24/7. Calling ahead means someone is free to walk you through the tracks, including private one-to-one lessons, in person.",
+    text: "The academy is open 7 days a week. Calling ahead means someone is free to walk you through the tracks, including private one-to-one lessons, in person.",
   },
   {
     q: "What time are classes for someone living in Sharjah?",
@@ -69,14 +70,16 @@ export default function ForexCourseSharjahPage() {
             <p className="hero-sub" style={{ marginTop: 18, maxWidth: "64ch" }}>
               Equity Fin Academy teaches in person in Dubai, UAE, a short trip from Sharjah, and online across the UAE. There is no second campus in Sharjah.
             </p>
+            <PageLeadCta
+              path={path}
+              pageName="the forex course Sharjah page"
+              message="Hi Gopi, I was on the forex course Sharjah page (/forex-course-sharjah) at Equity Fin Academy and would like to book a 1-to-1 meeting with the mentor."
+            />
             <BookDemoWhatsApp message="Hi Gopi, I was on the forex course Sharjah page (/forex-course-sharjah) at Equity Fin Academy and would like to book a free demo class." />
             <div className="cta-row" style={{ marginTop: 28 }}>
-              <Link href="/free-demo" className="btn btn-primary">
+              <Link href="/free-demo" className="btn btn-outline">
                 Free demo class
               </Link>
-              <a href="https://wa.me/971559047030" className="btn btn-outline" target="_blank" rel="noopener noreferrer">
-                WhatsApp +971 55 904 7030
-              </a>
               <a href="tel:+971559047030" className="btn btn-outline">
                 Call +971 55 904 7030
               </a>

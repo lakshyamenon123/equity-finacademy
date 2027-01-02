@@ -61,7 +61,7 @@ const postSchema = articleSchema({
   description,
   path,
   datePublished: "2026-11-26",
-  dateModified: "2026-12-31",
+  dateModified: "2027-01-02",
   type: "BlogPosting",
 });
 
@@ -240,7 +240,7 @@ export default function PrivateMentorshipHourPost() {
 
               <h2>Book a free demo class or a one-to-one meeting</h2>
               <p>
-                Ask for a free demo class, or a one-to-one meeting, when you want to see the teaching before you choose a track. Send the six lines. Ask for the fee in AED. The academy is open 24/7. The rules of a booking are on the <Link href="/terms">terms page</Link>.
+                Ask for a free demo class, or a one-to-one meeting, when you want to see the teaching before you choose a track. Send the six lines. Ask for the fee in AED. The academy is open 7 days a week. The coaching plan around this sitting is <Link href="/blog-one-to-one-forex-coaching-uae-personal-trainer">one-to-one forex coaching in the UAE</Link>. The rules of a booking are on the <Link href="/terms">terms page</Link>.
               </p>
               <p>
                 Use the <Link href="/contact">contact page</Link>, the chat on this site, or{" "}
