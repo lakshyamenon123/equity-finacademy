@@ -138,7 +138,8 @@ export default function CoursesPage() {
               <Link href="/online-forex-course-uae">online forex course for UAE learners</Link>. How to choose a
               course is the{" "}
               <Link href="/best-forex-course-dubai">forex course checklist</Link>. The academy itself is{" "}
-              <Link href="/">Equity Fin Academy</Link>.
+              <Link href="/">Equity Fin Academy</Link>. If you are comparing schools as well as tracks, read the{" "}
+              <Link href="/best-forex-academy-dubai">best forex academy in Dubai</Link> page.
             </p>
           </div>
         </section>
