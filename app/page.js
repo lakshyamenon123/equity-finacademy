@@ -141,7 +141,8 @@ export default function HomePage() {
               mentor in Dubai, the teacher here is <Link href="/gopi-chandran">Gopi Chandran</Link>. The two tracks are
               on <Link href="/courses">forex courses in Dubai</Link>. Private and group seats are on{" "}
               <Link href="/private-group-forex-training-dubai">private and group forex classes</Link>. The mentor page
-              is <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>.
+              is <Link href="/private-forex-mentor-dubai">forex mentor in Dubai</Link>. If you are choosing a school,
+              start with the <Link href="/best-forex-academy-dubai">best forex academy in Dubai</Link> page.
             </p>
           </div>
         </section>

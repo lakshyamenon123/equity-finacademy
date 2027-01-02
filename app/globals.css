@@ -31,6 +31,11 @@
 .prose-block table,.blog-article table{width:100%;border-collapse:collapse;margin:0;font-size:0.98rem;min-width:520px}
 .prose-block th,.prose-block td,.blog-article th,.blog-article td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top;color:var(--text-muted)}
 .prose-block th,.blog-article th{background:var(--bg-soft);color:var(--ink);font-weight:600}
+.prose-block .academy-compare table{min-width:0;table-layout:fixed}
+.prose-block .academy-compare caption{caption-side:top;text-align:left;font-weight:600;color:var(--ink);margin:0 0 8px}
+@media (max-width:600px){
+.prose-block .academy-compare th,.prose-block .academy-compare td{padding:8px;font-size:0.88rem;overflow-wrap:break-word}
+}
 .nav-links .dropdown-menu{min-width:280px}
 a.topic-chip:hover{background:var(--bg);border-color:var(--green)}
 @media (max-width:980px){.video-grid,.video-grid-2{grid-template-columns:1fr 1fr}}
